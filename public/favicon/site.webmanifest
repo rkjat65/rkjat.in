@@ -1,20 +1,26 @@
 {
   "name": "Radhakishan Jat",
   "short_name": "RK Jat",
+  "description": "Data stories on India's economy and its place in the world.",
   "start_url": "/",
   "icons": [
     {
-      "src": "/favicon/favicon-32x32.png",
-      "sizes": "32x32",
+      "src": "/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/favicon/apple-touch-icon.png",
-      "sizes": "180x180",
+      "src": "/favicon/android-chrome-512x512.png",
+      "sizes": "512x512",
       "type": "image/png"
+    },
+    {
+      "src": "/favicon/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ],
-  "theme_color": "#f7f8f5",
-  "background_color": "#f7f8f5",
+  "theme_color": "#f6f3ec",
+  "background_color": "#f6f3ec",
   "display": "browser"
 }

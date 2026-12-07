@@ -275,6 +275,21 @@ p{text-wrap:pretty}
 .portrait-frame::before{content:'';position:absolute;top:18px;left:18px;right:-18px;aspect-ratio:1/1;border-radius:24px;border:1px solid var(--line-strong);z-index:-1}
 .portrait-frame img{border-radius:24px;aspect-ratio:1/1;object-fit:cover;box-shadow:var(--shadow)}
 .portrait-frame figcaption{font-size:.8rem;margin-top:30px;color:var(--faint);letter-spacing:.04em}
+.profile-card{justify-self:end;width:min(100%,380px);background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.profile-card::before{content:'';position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--signal),var(--signal-bright) 60%,var(--teal))}
+.profile-head{display:flex;align-items:center;gap:18px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.profile-head img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--surface);box-shadow:0 0 0 1px var(--line-strong)}
+.profile-name{font-family:var(--serif);font-size:1.45rem;font-weight:500;letter-spacing:-.02em;line-height:1.2}
+.profile-role{font-size:.88rem;color:var(--muted);margin-top:4px}
+.profile-facts{display:grid;gap:14px;padding-block:20px;border-bottom:1px solid var(--line)}
+.profile-facts>div{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:baseline}
+.profile-facts dt{font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;font-weight:650;color:var(--faint)}
+.profile-facts dd{font-size:.94rem;line-height:1.5}
+.profile-facts a{color:var(--signal);font-weight:600}
+.profile-facts a:hover{text-decoration:underline;text-underline-offset:4px}
+.profile-links{list-style:none;padding:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.profile-links a{display:inline-block;padding:7px 14px;border:1px solid var(--line-strong);border-radius:999px;font-size:.86rem;font-weight:550}
+.profile-links a:hover{border-color:var(--ink);background:var(--tint)}
 .timeline{list-style:none;padding:0}
 .timeline li{padding:0 0 32px 32px;border-left:1px solid var(--line-strong);position:relative}
 .timeline li:last-child{padding-bottom:0}
@@ -387,6 +402,7 @@ p{text-wrap:pretty}
   .reading-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:36px}
   .subscribe-inner,.cta-panel{grid-template-columns:minmax(0,1fr);gap:28px;align-items:start}
   .portrait-frame{justify-self:start;max-width:300px}
+  .profile-card{justify-self:start}
   .footer-top{grid-template-columns:minmax(0,1fr);gap:40px}
   .visual-grid{columns:2}
 }

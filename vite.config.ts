@@ -30,7 +30,7 @@ export default defineConfig(async () => {
   const posts = feed.map((post, index) => ({ ...post, displayDate: formatDate(post.date), number: feed.length - index }));
   const person = {
     '@type': 'Person', '@id': 'https://rkjat.in/#person', name: site.name, url: 'https://rkjat.in/',
-    image: 'https://rkjat.in/images/profile-480.webp', jobTitle: 'Data storyteller', description: site.bio,
+    image: 'https://rkjat.in/images/rk-photo-400.webp', jobTitle: 'Data storyteller', description: site.bio,
     address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' },
     knowsAbout: ['India trade data', 'Energy markets', 'Data visualisation', 'Public policy research', 'EdTech products'],
     sameAs: [site.substack, site.x, site.linkedin, site.github],
