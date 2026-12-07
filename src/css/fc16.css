@@ -1,0 +1,51 @@
+/* 16th Finance Commission page: static, canvas-free charts built from HTML. */
+.fc-hero{padding-block:32px clamp(48px,6vw,80px)}
+.fc-hero h1{font-size:clamp(2.4rem,4.8vw,4.2rem);margin-bottom:24px;max-width:900px}
+.fc-hero .lead{max-width:760px}
+.fc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:40px 0 0;border-block:1px solid var(--line);background:var(--surface)}
+.fc-stats>div{padding:24px 22px;border-left:1px solid var(--line)}
+.fc-stats>div:first-child{border-left:0}
+.fc-stats dt{font-size:.8rem;color:var(--muted);line-height:1.45;margin-bottom:8px}
+.fc-stats dd{margin:0;font-family:var(--serif);font-size:clamp(1.7rem,2.6vw,2.3rem);font-weight:500;letter-spacing:-.02em;line-height:1.1;color:var(--ink)}
+.fc-stats>div:last-child dd{color:var(--signal)}
+.fc-stats p{font-size:.8rem;color:var(--faint);margin-top:6px}
+.fc-dates{margin-top:18px;font-size:.84rem;color:var(--faint)}
+.fc-legend{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;font-size:.84rem;color:var(--muted);margin-bottom:20px}
+.fc-key{display:inline-block;width:14px;height:14px;border-radius:3px;margin-left:12px}
+.fc-key:first-child{margin-left:0}
+.fc-key.fc-old,.fc-bar.fc-old{background:color-mix(in srgb,var(--ink) 22%,transparent)}
+.fc-key.fc-new,.fc-bar.fc-new{background:var(--signal)}
+.fc-weights{display:grid;gap:14px;max-width:960px}
+.fc-wrow{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr) 84px;align-items:center;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.fc-wlabel{font-weight:600;font-size:.95rem}
+.fc-wbars{display:grid;gap:5px}
+.fc-bar{position:relative;display:block;height:20px;width:max(var(--w),3px);border-radius:0 4px 4px 0;min-width:3px}
+.fc-bar b{position:absolute;left:calc(100% + 8px);top:50%;transform:translateY(-50%);font-size:.78rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.fc-bar.fc-new b{color:var(--signal)}
+.fc-wdelta{font-size:.85rem;font-weight:650;text-align:right;color:var(--faint)}
+.up{color:var(--teal)}
+.down{color:var(--signal)}
+.fc-note{margin-top:22px;font-size:.88rem;color:var(--muted);max-width:760px}
+.fc-diverging{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 48px}
+.fc-drow{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;align-items:center;gap:12px;padding:5px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.fc-dname{color:var(--ink)}
+.fc-dtrack{position:relative;height:16px;background:linear-gradient(to right,transparent calc(50% - .5px),var(--line-strong) calc(50% - .5px),var(--line-strong) calc(50% + .5px),transparent calc(50% + .5px))}
+.fc-dbar{position:absolute;top:2px;height:12px;width:var(--w);border-radius:3px}
+.fc-drow.up .fc-dbar{left:50%;background:var(--teal)}
+.fc-drow.down .fc-dbar{right:50%;background:var(--signal)}
+.fc-dval{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+.fc-drow.up .fc-dval{color:var(--teal)}
+.fc-drow.down .fc-dval{color:var(--signal)}
+.fc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.fc-table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;min-width:560px}
+.fc-table th,.fc-table td{padding:11px 16px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.fc-table th[scope=row],.fc-table thead th:first-child{text-align:left;font-weight:600;white-space:normal}
+.fc-table thead th{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:650;background:var(--tint)}
+.fc-table tbody tr:hover{background:var(--tint)}
+.fc-table tfoot th,.fc-table tfoot td{font-weight:700;border-bottom:0}
+.fc-table td.up,.fc-table td.down{font-weight:650}
+.fc-facts{list-style:none;padding:0;margin:0;display:grid;gap:18px}
+.fc-facts li{color:var(--muted);line-height:1.7;padding-left:18px;border-left:2px solid var(--line-strong)}
+.fc-facts strong{color:var(--ink)}
+@media(max-width:960px){.fc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.fc-stats>div:nth-child(3){border-left:0}.fc-stats>div:nth-child(n+3){border-top:1px solid var(--line)}.fc-diverging{grid-template-columns:1fr}}
+@media(max-width:640px){.fc-wrow{grid-template-columns:1fr 70px}.fc-wlabel{grid-column:1/-1}.fc-drow{grid-template-columns:118px minmax(0,1fr) 48px;font-size:.84rem}.fc-stats>div{padding:18px 14px}}
