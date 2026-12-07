@@ -48,6 +48,7 @@
 .gdp-key-agri{margin-left:0}
 .gdp-table td:last-child{color:var(--muted);text-align:left}
 .gdp-scroll{max-height:560px;overflow-y:auto}
-.gdp-scroll thead th{position:sticky;top:0}
+.gdp-scroll thead th{position:sticky;top:0;z-index:1;background:var(--surface)}
+.gdp-subhead{font-family:var(--sans);font-size:1rem;font-weight:650;margin:0 0 14px;color:var(--ink)}
 @media(max-width:960px){.gdp-two{grid-template-columns:1fr}}
 @media(max-width:640px){.gdp-sbar b{font-size:.68rem}.gdp-sectors li{grid-template-columns:64px minmax(0,1fr)}}
