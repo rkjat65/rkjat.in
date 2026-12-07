@@ -13,7 +13,7 @@ const research = {
   '/portfolio/indian-legislature-analysis/dashboard/': ['Indian Legislature — interactive dashboard', 'Interactive charts exploring the 2024 Lok Sabha candidate landscape.'],
   '/GyanGram/': ['GyanGram privacy policy', 'Privacy policy for GyanGram.'],
 };
-const pages = ['/', '/writing.html', '/work-with-me.html', '/platforms/', '/about.html', '/contact.html', '/gallery.html', '/portfolio/finance-commission/', '/portfolio/delimitation/', ...catalog.map((item) => item.path), ...Object.keys(research)];
+const pages = ['/', '/writing.html', '/work-with-me.html', '/platforms/', '/about.html', '/contact.html', '/gallery.html', '/portfolio/finance-commission/', '/portfolio/delimitation/', '/portfolio/india-gdp/', ...catalog.map((item) => item.path), ...Object.keys(research)];
 const escape = (text) => text.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;');
 const imageMetadata = new Map();
 const libraries = new Map();
