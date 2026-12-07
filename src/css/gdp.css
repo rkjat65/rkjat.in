@@ -1,0 +1,53 @@
+/* 75 years of GDP page: one static SVG bar chart and HTML bars. Colours mix the site tokens, so dark mode follows. */
+.gdp-figure{margin:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.gdp-svg{display:block;width:100%;min-width:720px;height:auto}
+.gdp-svg text{font-family:var(--sans);fill:var(--muted);font-size:11px}
+.gdp-era{fill:transparent}
+.gdp-era.alt{fill:color-mix(in srgb,var(--ink) 4%,transparent)}
+.gdp-svg .gdp-era-label{fill:var(--ink);font-weight:650;font-size:11.5px}
+.gdp-svg .gdp-era-avg{fill:var(--signal);font-weight:650;font-size:11px}
+.gdp-grid line{stroke:var(--line);stroke-width:1}
+.gdp-grid line.zero{stroke:var(--ink);stroke-width:1.2}
+.gdp-bars rect{fill:color-mix(in srgb,var(--ink) 55%,var(--surface))}
+.gdp-bars rect.new{fill:var(--teal)}
+.gdp-bars rect.neg{fill:var(--signal)}
+.gdp-bars rect:hover{fill:var(--ink)}
+.gdp-svg .gdp-notes text{fill:var(--signal);font-weight:600;font-size:10.5px}
+.gdp-key-old,.gdp-key-new,.gdp-key-neg{display:inline-block;width:14px;height:14px;border-radius:3px;margin-left:12px}
+.gdp-key-old{margin-left:0;background:color-mix(in srgb,var(--ink) 55%,var(--surface))}
+.gdp-key-new{background:var(--teal)}
+.gdp-key-neg{background:var(--signal)}
+/* Eras. */
+.gdp-eras-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.gdp-era-card{padding:20px 22px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.gdp-era-span{margin:0 0 6px;font-size:.78rem;color:var(--faint);font-variant-numeric:tabular-nums}
+.gdp-era-card h3{font-family:var(--serif);font-size:1.3rem;font-weight:500;margin:0 0 6px}
+.gdp-era-rate{margin:0 0 10px;font-family:var(--serif);font-size:1.9rem;line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.gdp-era-rate.down{color:var(--signal)}
+.gdp-era-card p:last-child{margin:0;font-size:.9rem;color:var(--muted);line-height:1.6}
+/* Decades. */
+.gdp-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:start}
+.gdp-decades{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.gdp-decades li{display:grid;grid-template-columns:64px minmax(0,1fr) 58px;gap:12px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.gdp-dname{font-weight:650;font-size:.92rem}
+.gdp-dtrack{display:block;height:16px}
+.gdp-dbar{display:block;height:100%;width:var(--w);border-radius:0 4px 4px 0;background:var(--signal)}
+.gdp-dval{text-align:right;font-weight:650;font-variant-numeric:tabular-nums}
+/* Sector shares. */
+.gdp-sectors{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.gdp-sectors li{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:center}
+.gdp-syear{font-weight:650;font-size:.9rem;line-height:1.15;font-variant-numeric:tabular-nums}
+.gdp-syear small{display:block;font-weight:400;font-size:.7rem;color:var(--faint)}
+.gdp-sbar{display:flex;height:30px;border-radius:6px;overflow:hidden}
+.gdp-sbar>span{display:flex;align-items:center;justify-content:center;width:var(--w);min-width:0}
+.gdp-sbar b{font-size:.76rem;font-weight:650;white-space:nowrap}
+.gdp-sbar .agri,.gdp-key-agri{background:color-mix(in srgb,var(--teal) 75%,var(--surface));color:#fff}
+.gdp-sbar .industry,.gdp-key-industry{background:color-mix(in srgb,var(--ink) 30%,var(--surface));color:var(--ink)}
+.gdp-sbar .services,.gdp-key-services{background:var(--signal);color:#fff}
+.gdp-key-agri,.gdp-key-industry,.gdp-key-services{display:inline-block;width:14px;height:14px;border-radius:3px;margin-left:12px}
+.gdp-key-agri{margin-left:0}
+.gdp-table td:last-child{color:var(--muted);text-align:left}
+.gdp-scroll{max-height:560px;overflow-y:auto}
+.gdp-scroll thead th{position:sticky;top:0}
+@media(max-width:960px){.gdp-two{grid-template-columns:1fr}}
+@media(max-width:640px){.gdp-sbar b{font-size:.68rem}.gdp-sectors li{grid-template-columns:64px minmax(0,1fr)}}
