@@ -1,0 +1,37 @@
+id,name,region,seats_now,pop2011,census_key
+AP,Andhra Pradesh,South,25,49577103,Andhra Pradesh (incl. Telangana)
+TG,Telangana,South,17,35003674,Andhra Pradesh (incl. Telangana)
+AR,Arunachal Pradesh,North-east,2,1383727,Arunachal Pradesh
+AS,Assam,North-east,14,31205576,Assam
+BR,Bihar,Heartland,40,104099452,Bihar
+CT,Chhattisgarh,Heartland,11,25545198,Chhattisgarh
+GA,Goa,West,2,1458545,Goa
+GJ,Gujarat,West,26,60439692,Gujarat
+HR,Haryana,North-west,10,25351462,Haryana
+HP,Himachal Pradesh,North-west,4,6864602,Himachal Pradesh
+JH,Jharkhand,Heartland,14,32988134,Jharkhand
+KA,Karnataka,South,28,61095297,Karnataka
+KL,Kerala,South,20,33406061,Kerala
+MP,Madhya Pradesh,Heartland,29,72626809,Madhya Pradesh
+MH,Maharashtra,West,48,112374333,Maharashtra
+MN,Manipur,North-east,2,2855794,Manipur
+ML,Meghalaya,North-east,2,2966889,Meghalaya
+MZ,Mizoram,North-east,1,1097206,Mizoram
+NL,Nagaland,North-east,1,1978502,Nagaland
+OD,Odisha,East,21,41974218,Odisha
+PB,Punjab,North-west,13,27743338,Punjab
+RJ,Rajasthan,Heartland,25,68548437,Rajasthan
+SK,Sikkim,North-east,1,610577,Sikkim
+TN,Tamil Nadu,South,39,72147030,Tamil Nadu
+TR,Tripura,North-east,2,3673917,Tripura
+UP,Uttar Pradesh,Heartland,80,199812341,Uttar Pradesh
+UK,Uttarakhand,Heartland,5,10086292,Uttarakhand
+WB,West Bengal,East,42,91276115,West Bengal
+AN,Andaman and Nicobar Islands,East,1,380581,A & N Islands
+CH,Chandigarh,North-west,1,1055450,Chandigarh
+DD,Dadra and Nagar Haveli and Daman and Diu,West,2,586956,D & N Haveli+Daman & Diu
+DL,Delhi,North-west,7,16787941,Delhi
+JK,Jammu and Kashmir,North-west,5,12267013,Jammu & Kashmir (incl. Ladakh)
+LA,Ladakh,North-west,1,274289,Jammu & Kashmir (incl. Ladakh)
+LD,Lakshadweep,South,1,64473,Lakshadweep
+PY,Puducherry,South,1,1247953,Puducherry

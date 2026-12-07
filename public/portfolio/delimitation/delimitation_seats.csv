@@ -1,0 +1,38 @@
+state_or_ut,type,region,seats_today,share_today_pct,seats_after_50pct_rise,seats_if_by_2011_population_at_543,population_2011,people_per_seat_2011,census_unit_1971,population_1971,people_per_seat_1971
+Uttar Pradesh,State,Heartland,80,14.73,120,89,199812341,2497654,Uttar Pradesh,83849000,1048112
+Maharashtra,State,West,48,8.84,72,50,112374333,2341132,Maharashtra,50412000,1050250
+West Bengal,State,East,42,7.73,63,41,91276115,2173241,West Bengal,44312000,1055048
+Bihar,State,Heartland,40,7.37,60,46,104099452,2602486,Bihar,42126000,1053150
+Tamil Nadu,State,South,39,7.18,58.5,32,72147030,1849924,Tamil Nadu,41199000,1056385
+Madhya Pradesh,State,Heartland,29,5.34,43.5,32,72626809,2504373,Madhya Pradesh,30017000,1035069
+Karnataka,State,South,28,5.16,42,27,61095297,2181975,Karnataka,29299000,1046393
+Gujarat,State,West,26,4.79,39,27,60439692,2324604,Gujarat,26697000,1026808
+Andhra Pradesh,State,South,25,4.60,37.5,22,49577103,1983084,Andhra Pradesh and Telangana,43503000,1035786
+Rajasthan,State,Heartland,25,4.60,37.5,30,68548437,2741937,Rajasthan,25766000,1030640
+Odisha,State,East,21,3.87,31.5,19,41974218,1998772,Odisha,21945000,1045000
+Kerala,State,South,20,3.68,30,15,33406061,1670303,Kerala,21347000,1067350
+Telangana,State,South,17,3.13,25.5,16,35003674,2059040,Andhra Pradesh and Telangana,43503000,1035786
+Assam,State,North-east,14,2.58,21,14,31205576,2228970,Assam,14625000,1044643
+Jharkhand,State,Heartland,14,2.58,21,15,32988134,2356295,Jharkhand,14227000,1016214
+Punjab,State,North-west,13,2.39,19.5,12,27743338,2134103,Punjab,13551000,1042385
+Chhattisgarh,State,Heartland,11,2.03,16.5,11,25545198,2322291,Chhattisgarh,11637000,1057909
+Haryana,State,North-west,10,1.84,15,11,25351462,2535146,Haryana,10036000,1003600
+Delhi,UT,North-west,7,1.29,10.5,7,16787941,2398277,Delhi,4066000,580857
+Uttarakhand,State,Heartland,5,0.92,7.5,4,10086292,2017258,Uttarakhand,4493000,898600
+Jammu and Kashmir,UT,North-west,5,0.92,7.5,5,12267013,2453403,Jammu and Kashmir and Ladakh,4617000,769500
+Himachal Pradesh,State,North-west,4,0.74,6,3,6864602,1716150,Himachal Pradesh,3460000,865000
+Arunachal Pradesh,State,North-east,2,0.37,3,2,1383727,691864,Arunachal Pradesh,468000,234000
+Goa,State,West,2,0.37,3,2,1458545,729272,Goa,795000,397500
+Manipur,State,North-east,2,0.37,3,2,2855794,1427897,Manipur,1073000,536500
+Meghalaya,State,North-east,2,0.37,3,2,2966889,1483444,Meghalaya,1012000,506000
+Tripura,State,North-east,2,0.37,3,2,3673917,1836958,Tripura,1556000,778000
+Dadra and Nagar Haveli and Daman and Diu,UT,West,2,0.37,3,2,586956,293478,Dadra and Nagar Haveli and Daman and Diu,137000,68500
+Mizoram,State,North-east,1,0.18,1.5,1,1097206,1097206,Mizoram,332000,332000
+Nagaland,State,North-east,1,0.18,1.5,1,1978502,1978502,Nagaland,516000,516000
+Sikkim,State,North-east,1,0.18,1.5,1,610577,610577,Sikkim,210000,210000
+Andaman and Nicobar Islands,UT,East,1,0.18,1.5,1,380581,380581,Andaman and Nicobar Islands,115000,115000
+Chandigarh,UT,North-west,1,0.18,1.5,1,1055450,1055450,Chandigarh,257000,257000
+Ladakh,UT,North-west,1,0.18,1.5,1,274289,274289,Jammu and Kashmir and Ladakh,4617000,769500
+Lakshadweep,UT,South,1,0.18,1.5,1,64473,64473,Lakshadweep,32000,32000
+Puducherry,UT,South,1,0.18,1.5,1,1247953,1247953,Puducherry,472000,472000
+All India,,,543,100.00,814.5,548,1210854977,2229936,India,548160000,1009503
