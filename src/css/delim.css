@@ -1,0 +1,66 @@
+/* Delimitation page: two SVG maps of India and an HTML region chart. Colours mix the site tokens, so dark mode follows. */
+.dm-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.dm-figure{margin:0}
+.dm-controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.dm-chip,.dm-play{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}
+.dm-chip[aria-pressed='true']{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.dm-play{border-color:var(--signal);color:var(--signal)}
+.dm-play[aria-pressed='true']{background:var(--signal);color:#fff}
+.dm-chip:focus-visible,.dm-play:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.dm-svg{display:block;width:100%;height:auto;max-height:78vh}
+.dm-svg [data-st]{fill:color-mix(in srgb,var(--ink) 10%,var(--surface));stroke:var(--surface);stroke-width:.8;stroke-linejoin:round;transition:fill .45s ease}
+.dm-svg .dm-dot{stroke:var(--ink);stroke-width:1}
+.dm-svg [data-st]:hover,.dm-svg [data-st].is-active{stroke:var(--ink);stroke-width:1.6}
+.dm-svg .dm-states [data-st]:hover,.dm-svg .dm-states .is-active{paint-order:stroke}
+/* Diverging: orange = more people per MP / gains seats, teal = fewer / loses seats. */
+.rp2,.cp2{fill:var(--signal)!important;background:var(--signal)}
+.rp1,.cp1{fill:color-mix(in srgb,var(--signal) 50%,var(--surface))!important;background:color-mix(in srgb,var(--signal) 50%,var(--surface))}
+.rp0,.rm0,.cp0,.cm0{fill:color-mix(in srgb,var(--ink) 12%,var(--surface))!important;background:color-mix(in srgb,var(--ink) 12%,var(--surface))}
+.rm1,.cm1{fill:color-mix(in srgb,var(--teal) 50%,var(--surface))!important;background:color-mix(in srgb,var(--teal) 50%,var(--surface))}
+.rm2,.cm2{fill:var(--teal)!important;background:var(--teal)}
+/* Sequential seat counts. */
+.sp0{fill:color-mix(in srgb,var(--ink) 8%,var(--surface))!important;background:color-mix(in srgb,var(--ink) 8%,var(--surface))}
+.sp1{fill:color-mix(in srgb,var(--signal) 22%,var(--surface))!important;background:color-mix(in srgb,var(--signal) 22%,var(--surface))}
+.sp2{fill:color-mix(in srgb,var(--signal) 45%,var(--surface))!important;background:color-mix(in srgb,var(--signal) 45%,var(--surface))}
+.sp3{fill:color-mix(in srgb,var(--signal) 70%,var(--surface))!important;background:color-mix(in srgb,var(--signal) 70%,var(--surface))}
+.sp4{fill:var(--signal)!important;background:var(--signal)}
+.dm-side{position:sticky;top:96px;display:grid;gap:20px}
+.dm-year{font-family:var(--serif);font-size:clamp(3rem,6vw,4.6rem);font-weight:500;line-height:1;letter-spacing:-.03em;color:var(--signal);margin:0;font-variant-numeric:tabular-nums}
+.dm-caption{font-family:var(--serif);font-size:1.25rem;line-height:1.4;color:var(--ink);margin:0}
+.dm-facts{margin:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.dm-facts>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.dm-facts dt{font-size:.84rem;color:var(--muted)}
+.dm-facts dd{margin:0;font-weight:650;text-align:right;font-variant-numeric:tabular-nums}
+.dm-legend{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.86rem;color:var(--muted)}
+.dm-legend li{display:flex;align-items:center;gap:10px}
+.dm-swatch{width:18px;height:14px;border-radius:3px;flex:none;border:1px solid var(--line)}
+.dm-info{margin:0;padding:14px 16px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--line);font-size:.92rem;line-height:1.55;min-height:4.4em}
+.dm-small{margin:0;font-size:.8rem;color:var(--faint);line-height:1.55}
+/* Region chart: share of seats vs share of population. */
+.dl-key-seat,.dl-rbar.seat{background:var(--ink)}
+.dl-key-pop,.dl-rbar.pop{background:var(--signal)}
+.dl-regions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.dl-region h3{font-family:var(--serif);font-size:1.3rem;font-weight:500;margin:0 0 4px}
+.dl-region>p{font-size:.8rem;color:var(--faint);margin:0 0 14px;min-height:2.6em}
+.dl-region ol{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.dl-rstep{display:grid;grid-template-columns:62px minmax(0,1fr);gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.dl-ryear{font-weight:650;font-size:.9rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.dl-ryear small{display:block;font-weight:400;font-size:.7rem;color:var(--faint)}
+.dl-rbars{display:grid;gap:4px}
+.dl-rbar{position:relative;display:block;height:12px;width:var(--w);min-width:3px;border-radius:0 3px 3px 0}
+.dl-rbar b{position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%);font-size:.72rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.dl-rbar.pop b{color:var(--signal)}
+.dl-rbar.seat{opacity:.75}
+/* Timeline. */
+.dl-timeline{list-style:none;padding:0;margin:0;display:grid;gap:0;border-left:2px solid var(--line-strong)}
+.dl-timeline li{display:grid;grid-template-columns:90px 70px minmax(0,1fr);gap:4px 16px;align-items:baseline;padding:12px 0 12px 20px;position:relative}
+.dl-timeline li::before{content:'';position:absolute;left:-7px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--line-strong)}
+.dl-timeline li.is-next::before{background:var(--signal);border-color:var(--signal)}
+.dl-tyear{font-weight:650;font-size:.9rem}
+.dl-tseats{font-family:var(--serif);font-size:1.5rem;font-weight:500;font-variant-numeric:tabular-nums}
+.dl-timeline .is-next .dl-tseats{color:var(--signal)}
+.dl-timeline p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+.dl-table td:nth-child(3){color:var(--muted)}
+@media(max-width:960px){.dm-layout{grid-template-columns:1fr}.dm-side{position:static}.dl-regions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.dl-regions{grid-template-columns:1fr}.dl-timeline li{grid-template-columns:76px minmax(0,1fr)}.dl-timeline p{grid-column:1/-1}.dm-year{font-size:2.6rem}}
+@media(prefers-reduced-motion:reduce){.dm-svg [data-st]{transition:none}}
