@@ -205,7 +205,7 @@ svg.append(f'<text class="axis" x="{(PAD_L + W - PAD_R) / 2:.0f}" y="{H - 6}" te
 svg.append(f'<text class="axis" transform="translate(14 {(PAD_T + H - PAD_B) / 2:.0f}) rotate(-90)" text-anchor="middle">Share of central money, 2024–25</text>')
 # Label placement for the larger states: side of the circle and text anchor, set by hand to avoid overlaps.
 LABELS = {'UP': 'right', 'MH': 'left', 'BR': 'right', 'TN': 'right', 'KA': 'below', 'GJ': 'left', 'MP': 'left',
-          'WB': 'right', 'RJ': 'below', 'KL': 'left', 'TG': 'right', 'HR': 'below', 'OD': 'left', 'AP': 'right'}
+          'WB': 'right', 'RJ': 'below', 'KL': 'above', 'TG': 'right', 'HR': 'below', 'OD': 'left', 'AP': 'right'}
 for s in sorted(states, key=lambda s: -s['seatsNow']):
     r = 2.2 * s['seatsNow'] ** 0.5
     cls = 'gets' if s['gapPts'] > 0 else 'gives'
