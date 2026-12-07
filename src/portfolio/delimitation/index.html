@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head>{{> head title="Delimitation: India's Lok Sabha seats, frozen since 1971" description="Lok Sabha seats are still shared on the 1971 Census. Explore 50 years of the freeze state by state, what the 132nd Amendment's 50% rise changes and what a population-based redraw would mean, with maps and open data." canonicalPath="/portfolio/delimitation/" image="/images/og/delimitation.png" imageAlt="Map of India: people per Lok Sabha seat in each state in 2011"}}<link rel="stylesheet" href="/css/fc16.css"><link rel="stylesheet" href="/css/delim.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a>{{> nav}}<main id="main-content">
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/platforms/">Projects</a><span aria-hidden="true">/</span><span aria-current="page">Delimitation</span></nav>
+<section class="wrap fc-hero">
+  <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Delimitation · Lok Sabha seats by State and UT</p>
+  <h1>543 seats, still counted on the <em>1971</em> Census.</h1>
+  <p class="lead">Lok Sabha seats were last shared among the states on the 1971 Census and frozen in 1976 so that states that slowed their population growth would not lose seats. By 2011 an MP from Rajasthan stood for 27.4 lakh people and one from Kerala for 16.7 lakh. The 132nd Amendment adds 50% more seats to every State and UT, which keeps those shares exactly where they are.</p>
+  <dl class="fc-stats">
+    <div><dt>Lok Sabha seats today</dt><dd>543</dd><p>Unchanged since 1977, apart from one seat in 1989</p></div>
+    <div><dt>After the 50% rise</dt><dd>≈815</dd><p>1.5 × 543 = 814.5; the cap is 850</p></div>
+    <div><dt>People per MP, 2011</dt><dd>22.3 lakh</dd><p>10.1 lakh in 1971</p></div>
+    <div><dt>Most vs fewest, big states</dt><dd>27.4 vs 16.7</dd><p>Lakh people per MP: Rajasthan vs Kerala</p></div>
+  </dl>
+  <p class="fc-dates">Status on 7 December 2026: passed by the Lok Sabha on 1 December and the Rajya Sabha on 3 December (177–65). It needs ratification by 14 of the 28 state legislatures; Bihar, Assam, Madhya Pradesh and Andhra Pradesh ratified on 7 December, as reported that day.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="freeze-title"><div class="wrap">
+  <div class="section-heading"><p class="eyebrow">The freeze, census by census</p><h2 id="freeze-title">People per MP against the <em>national average</em>.</h2><p class="lead">The seats stayed put while the people moved. In 1971 every large state was within 7% of the average. Press play to watch the south fall below it and the Hindi heartland rise above it.</p></div>
+  <div class="dm-layout">
+    <figure class="dm-figure">
+      <div class="dm-controls" role="group" aria-label="Census year"><button type="button" class="dm-chip" data-year="1971" aria-pressed="false">1971</button><button type="button" class="dm-chip" data-year="1981" aria-pressed="false">1981</button><button type="button" class="dm-chip" data-year="1991" aria-pressed="false">1991</button><button type="button" class="dm-chip" data-year="2001" aria-pressed="false">2001</button><button type="button" class="dm-chip" data-year="2011" aria-pressed="true">2011</button><button type="button" class="dm-play" data-freeze-play aria-pressed="false">Play 1971 → 2011</button></div>
+      {{> delim-map-freeze}}
+      <figcaption class="sr-only">Each state's population per Lok Sabha seat compared with the national average for the chosen census year. The table further down gives every figure.</figcaption>
+    </figure>
+    <aside class="dm-side" aria-live="polite">
+      <p class="dm-year" data-freeze-year>2011</p>
+      <dl class="dm-facts"><div><dt>National average</dt><dd data-freeze-avg>22.3 lakh</dd></div><div><dt>Most people per MP</dt><dd data-freeze-most>Rajasthan, 27.4 lakh</dd></div><div><dt>Fewest people per MP</dt><dd data-freeze-fewest>Kerala, 16.7 lakh</dd></div></dl>
+      <ul class="dm-legend" aria-label="Legend"><li><span class="dm-swatch rp2"></span>15% or more above average</li><li><span class="dm-swatch rp1"></span>7 to 15% above</li><li><span class="dm-swatch rp0"></span>Within 7%</li><li><span class="dm-swatch rm1"></span>7 to 15% below</li><li><span class="dm-swatch rm2"></span>15% or more below</li></ul>
+      <p class="dm-info" data-freeze-info>Tap or hover over a state.</p>
+      <p class="dm-small">Large states only (10+ seats) for most and fewest. Andhra Pradesh and Telangana, and Jammu and Kashmir and Ladakh, are shown together because the census counted them as one state until 2011.</p>
+    </aside>
+  </div>
+</div></section>
+
+<section class="section wrap" aria-labelledby="seats-title">
+  <div class="section-heading"><p class="eyebrow">Before and after</p><h2 id="seats-title">Today, after the rise, and <em>by population</em>.</h2><p class="lead">A 50% rise for everyone changes the size of the House, not its balance. If the same 543 seats followed the 2011 population instead, Uttar Pradesh would gain 9 and Bihar 6, while Tamil Nadu would lose 7 and Kerala 5.</p></div>
+  <div class="dm-layout">
+    <figure class="dm-figure">
+      <div class="dm-controls" role="group" aria-label="Map view"><button type="button" class="dm-chip" data-view="now" aria-pressed="true">Today</button><button type="button" class="dm-chip" data-view="after" aria-pressed="false">After +50%</button><button type="button" class="dm-chip" data-view="byPop" aria-pressed="false">By 2011 population</button></div>
+      {{> delim-map-seats}}
+      <figcaption class="sr-only">Lok Sabha seats by State and UT today, after the 50% rise, and the change if seats followed the 2011 population.</figcaption>
+    </figure>
+    <aside class="dm-side" aria-live="polite">
+      <p class="dm-caption" data-seats-caption>Seats today, fixed on the 1971 Census since 1976.</p>
+      <ul class="dm-legend" data-legend="seats" aria-label="Legend"><li><span class="dm-swatch sp4"></span>41 to 80 seats</li><li><span class="dm-swatch sp3"></span>21 to 40</li><li><span class="dm-swatch sp2"></span>11 to 20</li><li><span class="dm-swatch sp1"></span>3 to 10</li><li><span class="dm-swatch sp0"></span>1 or 2</li></ul>
+      <ul class="dm-legend" data-legend="change" aria-label="Legend" hidden><li><span class="dm-swatch cp2"></span>Gains 4 or more</li><li><span class="dm-swatch cp1"></span>Gains 1 to 3</li><li><span class="dm-swatch cp0"></span>No change</li><li><span class="dm-swatch cm1"></span>Loses 1 to 3</li><li><span class="dm-swatch cm2"></span>Loses 4 or more</li></ul>
+      <p class="dm-info" data-seats-info>Tap or hover over a state.</p>
+      <p class="dm-small">The population redraw follows PRS Legislative Research's method: the 524 state seats shared by 2011 population, states of 60 lakh or fewer and all UTs kept as they are. That gives 548 seats in all.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-tint" aria-labelledby="region-title"><div class="wrap">
+  <div class="section-heading"><p class="eyebrow">75 years by region</p><h2 id="region-title">Share of seats against share of <em>people</em>.</h2><p class="lead">Each pair of bars compares a region's share of Lok Sabha seats with its share of India's population at the census behind those seats. Today's row sets the frozen seats against the 2011 population: the heartland holds 37.6% of seats for 42.4% of the people, the south 24.1% for 20.9%.</p></div>
+  <div class="fc-legend" aria-hidden="true"><span class="fc-key dl-key-seat"></span>Share of seats<span class="fc-key dl-key-pop"></span>Share of population</div>
+  {{> delim-regions}}
+  <p class="fc-note">Regions use today's state boundaries throughout. The 1957 House had 494 elected seats; for comparison, the shares here also count the 9 seats for Jammu and Kashmir, NEFA and the islands, which were filled by nomination then.</p>
+</div></section>
+
+<section class="section wrap" aria-labelledby="timeline-title"><div class="reading-grid">
+  <div><p class="eyebrow">How we got here</p><h2 id="timeline-title">From 489 seats to <em>815</em>.</h2></div>
+  <ol class="dl-timeline">
+    <li><span class="dl-tyear">1952</span><span class="dl-tseats">489</span><p>First general election: 401 constituencies, 86 of them electing two members.</p></li>
+    <li><span class="dl-tyear">1957</span><span class="dl-tseats">494</span><p>Seats redrawn on the 1951 Census, after the states were reorganised in 1956.</p></li>
+    <li><span class="dl-tyear">1967</span><span class="dl-tseats">520</span><p>Redrawn on the 1961 Census.</p></li>
+    <li><span class="dl-tyear">1976</span><span class="dl-tseats">542</span><p>The 42nd Amendment freezes each state's seats on the 1971 Census until 2001, so that family planning would not cost a state seats. First used in the 1977 election.</p></li>
+    <li><span class="dl-tyear">1989</span><span class="dl-tseats">543</span><p>Daman and Diu gets its own seat.</p></li>
+    <li><span class="dl-tyear">2001</span><span class="dl-tseats">543</span><p>The 84th Amendment extends the freeze to 2026. Constituency boundaries inside states are later redrawn on the 2001 Census, in force from 2008.</p></li>
+    <li><span class="dl-tyear">Apr 2026</span><span class="dl-tseats">543</span><p>The 131st Amendment Bill falls short of a two-thirds majority in the Lok Sabha, 298 to 230.</p></li>
+    <li class="is-next"><span class="dl-tyear">Dec 2026</span><span class="dl-tseats">≈815</span><p>The 132nd Amendment: 50% more seats for every State and UT, shares frozen until 2051, and a third of seats reserved for women.</p></li>
+  </ol>
+</div></section>
+
+<section class="section section-tint" aria-labelledby="table-title"><div class="wrap">
+  <div class="section-heading heading-row"><div><p class="eyebrow">All 36 States and UTs</p><h2 id="table-title">Seats and people per <em>seat</em>.</h2></div><a class="button secondary" href="/portfolio/delimitation/delimitation_seats.csv" download>Download CSV</a></div>
+  <div class="fc-scroll">{{> delim-table}}</div>
+  <p class="fc-note">* Census figure for the combined state: Andhra Pradesh with Telangana, Jammu and Kashmir with Ladakh. Where 1.5 × today's seats is not a whole number, both possible counts are shown, because the bill sets no rounding rule.</p>
+</div></section>
+
+<section class="section wrap" aria-labelledby="bill-title"><div class="reading-grid">
+  <div><p class="eyebrow">The amendment</p><h2 id="bill-title">What changes, and what doesn't.</h2></div>
+  <div class="prose">
+    <ul class="fc-facts">
+      <li><strong>More seats, same shares.</strong> The first delimitation after the amendment raises every State's and UT's Lok Sabha seats by 50%. Each state's share of seats stays frozen until 2051.</li>
+      <li><strong>A bigger ceiling.</strong> The Lok Sabha can have up to 850 members, up to 815 from states and 35 from UTs, against 550 now. State assemblies can grow to 650 seats.</li>
+      <li><strong>New boundaries inside states.</strong> Constituencies are redrawn on the latest census published when the amendment comes into force, which also sets the seats reserved for Scheduled Castes and Scheduled Tribes.</li>
+      <li><strong>Women's reservation.</strong> One-third of seats in the Lok Sabha and the assemblies are reserved for women from the first delimitation after the amendment.</li>
+      <li><strong>What it leaves alone.</strong> The gap in people per MP between states. Kerala's MPs would still each stand for about three-fifths as many people as Rajasthan's.</li>
+    </ul>
+    <p class="coverage-note">Based on PRS Legislative Research's summary of the bill. The aim reported for the changes is the 2029 general election.</p>
+  </div>
+</div></section>
+
+<section class="section section-tint" aria-labelledby="method-title"><div class="wrap reading-grid">
+  <div><p class="eyebrow">Method and sources</p><h2 id="method-title">Where the numbers come from.</h2></div>
+  <div class="prose">
+    <p>Seats today are the Election Commission's allocation of 543 seats. Populations for 1951 to 2011 are the Registrar General's state figures, as reprinted in Table 8.7 of the Economic Survey's statistical appendix; 2011 uses the final census counts. People per seat compares each state's population with its seats today, which have not changed since 1977 except for Daman and Diu. Assam had no census in 1981 and Jammu and Kashmir none in 1991, so those years use the Registrar General's estimates.</p>
+    <p>Regional seat shares for 1957 and 1967 are summed from the Election Commission's results for those elections, regrouped onto today's state boundaries. The map is built from DataMeet's state boundaries (CC BY 4.0).</p>
+    <ul class="resource-links">
+      <li><a href="https://prsindia.org/files/bills_acts/bills_parliament/2026/Summary_Constitution_(132nd)_Amendment_Bill_2026.pdf" target="_blank" rel="noopener noreferrer">PRS summary of the 132nd Amendment Bill ↗</a></li>
+      <li><a href="https://prsindia.org/files/bills_acts/bills_parliament/2026/Issues_for_Consideration_Delimitation_Bills_Nov_2026.pdf" target="_blank" rel="noopener noreferrer">PRS: Issues for Consideration, Delimitation Bills ↗</a></li>
+      <li><a href="https://prsindia.org/billtrack/the-delimitation-second-bill-2026" target="_blank" rel="noopener noreferrer">The Delimitation (Second) Bill, 2026 ↗</a></li>
+      <li><a href="https://github.com/datameet/maps" target="_blank" rel="noopener noreferrer">DataMeet maps, CC BY 4.0 ↗</a></li>
+    </ul>
+    <p class="coverage-note">Ratification status checked on 7 December 2026. Analysis by Radhakishan Jat.</p>
+  </div>
+</div></section>
+</main>{{> footer}}<script type="module" src="/ts/site.ts"></script><script type="module" src="/ts/delimitation.ts"></script></body></html>
