@@ -1,0 +1,55 @@
+/* Seats, taxes and money page: static HTML and SVG charts. Colours mix the site tokens, so dark mode follows.
+   GDP = ink, central money = signal (orange), seats = teal. */
+.stm-key{display:inline-block;width:12px;height:12px;border-radius:50%;margin-left:12px;vertical-align:-1px}
+.stm-key:first-child{margin-left:0}
+.stm-key.gdp,.stm-dot.gdp{background:var(--ink)}
+.stm-key.money,.stm-dot.money{background:var(--signal)}
+.stm-key.seats,.stm-dot.seats{background:var(--teal)}
+.stm-shares{max-width:1000px}
+.stm-axis,.stm-row{display:grid;grid-template-columns:150px minmax(0,1fr) 150px;align-items:center;gap:16px}
+.stm-axis{padding-bottom:8px;border-bottom:1px solid var(--line-strong);font-size:.76rem;color:var(--faint)}
+.stm-ticks{position:relative;height:16px}
+.stm-ticks span{position:absolute;left:var(--x);transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.stm-ticks span:first-child{transform:none}
+.stm-ticks span:last-child{transform:translateX(-100%)}
+.stm-list{list-style:none;padding:0;margin:0}
+.stm-row{padding:7px 0;border-bottom:1px solid var(--line);font-size:.9rem}
+.stm-name{color:var(--ink);font-weight:500}
+.stm-track{position:relative;height:18px;background:repeating-linear-gradient(to right,var(--line) 0 1px,transparent 1px 25%)}
+.stm-span{position:absolute;top:8px;left:var(--a);width:calc(var(--b) - var(--a));height:2px;border-radius:2px}
+.stm-row.gets .stm-span{background:color-mix(in srgb,var(--signal) 45%,transparent)}
+.stm-row.gives .stm-span{background:color-mix(in srgb,var(--ink) 35%,transparent)}
+.stm-dot{position:absolute;top:3px;left:var(--x);width:12px;height:12px;margin-left:-6px;border-radius:50%;border:2px solid var(--surface)}
+.stm-dot.seats{width:10px;height:10px;margin-left:-5px;top:4px;border-radius:2px;transform:rotate(45deg)}
+.stm-vals{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-variant-numeric:tabular-nums;font-size:.82rem;text-align:right}
+.stm-vals b{font-weight:650}
+.stm-vals b.gdp{color:var(--ink)}
+.stm-vals b.money{color:var(--signal)}
+.stm-vals b.seats{color:var(--teal)}
+.stm-axis .stm-vals b{font-size:.7rem;text-transform:uppercase;letter-spacing:.06em}
+.stm-figure{margin:0;max-width:760px}
+.stm-scatter{display:block;width:100%;height:auto}
+.stm-scatter .grid{stroke:var(--line);stroke-width:1}
+.stm-scatter .tick{fill:var(--faint);font-size:12px;font-family:var(--sans)}
+.stm-scatter .axis{fill:var(--muted);font-size:13px;font-weight:600;font-family:var(--sans)}
+.stm-scatter .diag{stroke:var(--line-strong);stroke-width:1.5;stroke-dasharray:5 5}
+.stm-scatter .diag-label{fill:var(--faint);font-size:12px;font-style:italic;font-family:var(--sans)}
+.stm-scatter circle{stroke:var(--surface);stroke-width:1.5}
+.stm-scatter circle.gets{fill:color-mix(in srgb,var(--signal) 80%,transparent)}
+.stm-scatter circle.gives{fill:color-mix(in srgb,var(--ink) 70%,transparent)}
+.stm-scatter .lbl{fill:var(--ink);font-size:12px;font-weight:600;font-family:var(--sans);paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round}
+.stm-pgroups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}
+.stm-pgroup h3{font-family:var(--serif);font-size:1.3rem;font-weight:500;margin:0 0 12px}
+.stm-plist{list-style:none;padding:0;margin:0;position:relative}
+.stm-plist .fc-drow{grid-template-columns:150px minmax(0,1fr) 84px}
+.stm-ptrack{position:relative;height:16px;background:linear-gradient(to right,transparent calc(var(--avg) - .5px),var(--line-strong) calc(var(--avg) - .5px),var(--line-strong) calc(var(--avg) + .5px),transparent calc(var(--avg) + .5px))}
+.stm-pbar{position:absolute;left:0;top:2px;height:12px;width:var(--w);min-width:3px;border-radius:0 3px 3px 0}
+.stm-plist .fc-drow.up .stm-pbar{background:var(--signal)}
+.stm-plist .fc-drow.down .stm-pbar{background:color-mix(in srgb,var(--ink) 55%,transparent)}
+.stm-plist .fc-drow.up .fc-dval{color:var(--signal)}
+.stm-plist .fc-drow.down .fc-dval{color:var(--muted)}
+.stm-rtable th[scope=row] small{display:block;font-weight:400;font-size:.76rem;color:var(--faint);margin-top:2px}
+.stm-rtable td.up,.stm-ttable td.up{color:var(--signal)}
+.stm-rtable td.down,.stm-ttable td.down{color:var(--muted)}
+@media(max-width:960px){.stm-pgroups{grid-template-columns:1fr}}
+@media(max-width:640px){.stm-axis,.stm-row{grid-template-columns:96px minmax(0,1fr) 108px;gap:10px;font-size:.8rem}.stm-vals{font-size:.74rem;gap:4px}.stm-plist .fc-drow{grid-template-columns:110px minmax(0,1fr) 70px}}
