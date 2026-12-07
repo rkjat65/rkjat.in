@@ -75,20 +75,14 @@ jobs:
           path: dist/
           retention-days: 7
 
-  deploy:
-    name: Deploy to GitHub Pages
+  package:
+    name: Package for GitHub Pages
     runs-on: ubuntu-latest
     needs: build
     if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
 
     permissions:
       contents: read
-      pages: write
-      id-token: write
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
@@ -114,6 +108,23 @@ jobs:
         with:
           path: dist/
 
+  # Deploying in its own job gives GitHub time to list the uploaded artifact.
+  # In the same job, deploy-pages looked it up within a second of the upload
+  # and failed with "No artifacts named github-pages were found" (Dec 7, 2026).
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    needs: package
+
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
