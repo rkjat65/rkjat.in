@@ -1,0 +1,894 @@
+{
+ "meta": {
+  "prices": "2022-23",
+  "unit": "GDP in ₹ lakh crore at 2022-23 prices; per capita income in ₹ at 2022-23 prices",
+  "join": "2022-23",
+  "updated": "7 December 2026",
+  "backSeries": "MoSPI expects to release the 2022-23 base back series to 1950-51 by December 2026."
+ },
+ "headline": {
+  "gdpFirst": 8.03,
+  "gdpLast": 323.12,
+  "gdpMultiple": 40.3,
+  "avgGrowth": 5.05,
+  "pciFirst": 19901,
+  "pciLast": 193480,
+  "pciMultiple": 9.7,
+  "popFirst": 359,
+  "popLast": 1421,
+  "agriFirst": 51.6,
+  "agriLast": 19.9,
+  "servicesFirst": 33.8,
+  "servicesLast": 54.3,
+  "contractions": [
+   "1957-58",
+   "1965-66",
+   "1966-67",
+   "1972-73",
+   "1979-80",
+   "2020-21"
+  ],
+  "best": "2021-22",
+  "worst": "2020-21",
+  "oldGrowth2023_24": 9.2
+ },
+ "years": [
+  {
+   "year": "1950-51",
+   "gdp": 8.028,
+   "growth": null,
+   "pci": 19901,
+   "pop": 359.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1951-52",
+   "gdp": 8.264,
+   "growth": 2.95,
+   "pci": 20315,
+   "pop": 365.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1952-53",
+   "gdp": 8.481,
+   "growth": 2.63,
+   "pci": 20586,
+   "pop": 372.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1953-54",
+   "gdp": 9.003,
+   "growth": 6.15,
+   "pci": 21625,
+   "pop": 379.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1954-55",
+   "gdp": 9.436,
+   "growth": 4.81,
+   "pci": 22631,
+   "pop": 386.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1955-56",
+   "gdp": 9.741,
+   "growth": 3.24,
+   "pci": 23003,
+   "pop": 393.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1956-57",
+   "gdp": 10.285,
+   "growth": 5.58,
+   "pci": 23825,
+   "pop": 401.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1957-58",
+   "gdp": 10.242,
+   "growth": -0.41,
+   "pci": 23211,
+   "pop": 409.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1958-59",
+   "gdp": 10.999,
+   "growth": 7.39,
+   "pci": 24406,
+   "pop": 418.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1959-60",
+   "gdp": 11.288,
+   "growth": 2.62,
+   "pci": 24546,
+   "pop": 426.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1960-61",
+   "gdp": 11.908,
+   "growth": 5.5,
+   "pci": 25494,
+   "pop": 434.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1961-62",
+   "gdp": 12.352,
+   "growth": 3.72,
+   "pci": 25817,
+   "pop": 444.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1962-63",
+   "gdp": 12.714,
+   "growth": 2.93,
+   "pci": 25948,
+   "pop": 454.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1963-64",
+   "gdp": 13.476,
+   "growth": 5.99,
+   "pci": 26937,
+   "pop": 464.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1964-65",
+   "gdp": 14.48,
+   "growth": 7.45,
+   "pci": 28323,
+   "pop": 474.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1965-66",
+   "gdp": 14.099,
+   "growth": -2.64,
+   "pci": 26819,
+   "pop": 485.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1966-67",
+   "gdp": 14.091,
+   "growth": -0.06,
+   "pci": 26161,
+   "pop": 495.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1967-68",
+   "gdp": 15.193,
+   "growth": 7.83,
+   "pci": 27598,
+   "pop": 506.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1968-69",
+   "gdp": 15.708,
+   "growth": 3.39,
+   "pci": 27858,
+   "pop": 518.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1969-70",
+   "gdp": 16.736,
+   "growth": 6.54,
+   "pci": 29065,
+   "pop": 529.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1970-71",
+   "gdp": 17.599,
+   "growth": 5.16,
+   "pci": 29792,
+   "pop": 541.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1971-72",
+   "gdp": 17.888,
+   "growth": 1.64,
+   "pci": 29526,
+   "pop": 554.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1972-73",
+   "gdp": 17.789,
+   "growth": -0.55,
+   "pci": 28613,
+   "pop": 567.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1973-74",
+   "gdp": 18.375,
+   "growth": 3.3,
+   "pci": 28897,
+   "pop": 580.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1974-75",
+   "gdp": 18.593,
+   "growth": 1.19,
+   "pci": 28535,
+   "pop": 593.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1975-76",
+   "gdp": 20.294,
+   "growth": 9.15,
+   "pci": 30548,
+   "pop": 607.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1976-77",
+   "gdp": 20.632,
+   "growth": 1.66,
+   "pci": 30316,
+   "pop": 620.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1977-78",
+   "gdp": 22.128,
+   "growth": 7.25,
+   "pci": 31893,
+   "pop": 634.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1978-79",
+   "gdp": 23.392,
+   "growth": 5.71,
+   "pci": 33035,
+   "pop": 648.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1979-80",
+   "gdp": 22.167,
+   "growth": -5.24,
+   "pci": 30360,
+   "pop": 664.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1980-81",
+   "gdp": 23.66,
+   "growth": 6.74,
+   "pci": 31740,
+   "pop": 679.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1981-82",
+   "gdp": 25.081,
+   "growth": 6.01,
+   "pci": 33003,
+   "pop": 692.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1982-83",
+   "gdp": 25.953,
+   "growth": 3.48,
+   "pci": 33226,
+   "pop": 708.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1983-84",
+   "gdp": 27.845,
+   "growth": 7.29,
+   "pci": 34985,
+   "pop": 723.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1984-85",
+   "gdp": 28.909,
+   "growth": 3.82,
+   "pci": 35409,
+   "pop": 739.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1985-86",
+   "gdp": 30.428,
+   "growth": 5.25,
+   "pci": 36463,
+   "pop": 755.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1986-87",
+   "gdp": 31.881,
+   "growth": 4.78,
+   "pci": 37371,
+   "pop": 771.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1987-88",
+   "gdp": 33.145,
+   "growth": 3.97,
+   "pci": 37859,
+   "pop": 788.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1988-89",
+   "gdp": 36.336,
+   "growth": 9.63,
+   "pci": 40685,
+   "pop": 805.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1989-90",
+   "gdp": 38.497,
+   "growth": 5.95,
+   "pci": 42215,
+   "pop": 822.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1990-91",
+   "gdp": 40.628,
+   "growth": 5.53,
+   "pci": 43518,
+   "pop": 839.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1991-92",
+   "gdp": 41.057,
+   "growth": 1.06,
+   "pci": 42875,
+   "pop": 856.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1992-93",
+   "gdp": 43.308,
+   "growth": 5.48,
+   "pci": 44412,
+   "pop": 872.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1993-94",
+   "gdp": 45.365,
+   "growth": 4.75,
+   "pci": 45572,
+   "pop": 892.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1994-95",
+   "gdp": 48.386,
+   "growth": 6.66,
+   "pci": 47684,
+   "pop": 910.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1995-96",
+   "gdp": 52.051,
+   "growth": 7.57,
+   "pci": 50370,
+   "pop": 928.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1996-97",
+   "gdp": 55.981,
+   "growth": 7.55,
+   "pci": 53263,
+   "pop": 946.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1997-98",
+   "gdp": 58.248,
+   "growth": 4.05,
+   "pci": 54332,
+   "pop": 964.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1998-99",
+   "gdp": 61.85,
+   "growth": 6.18,
+   "pci": 56546,
+   "pop": 983.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "1999-00",
+   "gdp": 67.321,
+   "growth": 8.85,
+   "pci": 60482,
+   "pop": 1001.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2000-01",
+   "gdp": 69.907,
+   "growth": 3.84,
+   "pci": 61353,
+   "pop": 1019.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2001-02",
+   "gdp": 73.279,
+   "growth": 4.82,
+   "pci": 62997,
+   "pop": 1040.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2002-03",
+   "gdp": 76.067,
+   "growth": 3.8,
+   "pci": 64386,
+   "pop": 1056.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2003-04",
+   "gdp": 82.046,
+   "growth": 7.86,
+   "pci": 68490,
+   "pop": 1072.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2004-05",
+   "gdp": 88.546,
+   "growth": 7.92,
+   "pci": 72657,
+   "pop": 1089.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2005-06",
+   "gdp": 95.562,
+   "growth": 7.92,
+   "pci": 77079,
+   "pop": 1106.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2006-07",
+   "gdp": 103.265,
+   "growth": 8.06,
+   "pci": 81928,
+   "pop": 1122.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2007-08",
+   "gdp": 111.176,
+   "growth": 7.66,
+   "pci": 87054,
+   "pop": 1138.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2008-09",
+   "gdp": 114.608,
+   "growth": 3.09,
+   "pci": 87774,
+   "pop": 1154.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2009-10",
+   "gdp": 123.618,
+   "growth": 7.86,
+   "pci": 93097,
+   "pop": 1170.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2010-11",
+   "gdp": 134.123,
+   "growth": 8.5,
+   "pci": 99035,
+   "pop": 1186.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2011-12",
+   "gdp": 141.153,
+   "growth": 5.24,
+   "pci": 101093,
+   "pop": 1220.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2012-13",
+   "gdp": 148.855,
+   "growth": 5.46,
+   "pci": 104400,
+   "pop": 1235.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2013-14",
+   "gdp": 158.361,
+   "growth": 6.39,
+   "pci": 109233,
+   "pop": 1251.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2014-15",
+   "gdp": 170.095,
+   "growth": 7.41,
+   "pci": 115976,
+   "pop": 1267.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2015-16",
+   "gdp": 183.697,
+   "growth": 8.0,
+   "pci": 123709,
+   "pop": 1283.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2016-17",
+   "gdp": 198.863,
+   "growth": 8.26,
+   "pci": 132222,
+   "pop": 1299.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2017-18",
+   "gdp": 212.377,
+   "growth": 6.8,
+   "pci": 139522,
+   "pop": 1314.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2018-19",
+   "gdp": 226.083,
+   "growth": 6.45,
+   "pci": 146765,
+   "pop": 1327.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2019-20",
+   "gdp": 234.836,
+   "growth": 3.87,
+   "pci": 150409,
+   "pop": 1341.0,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2020-21",
+   "gdp": 221.268,
+   "growth": -5.78,
+   "pci": 137050,
+   "pop": 1355.4,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2021-22",
+   "gdp": 242.708,
+   "growth": 9.69,
+   "pci": 149826,
+   "pop": 1368.6,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2022-23",
+   "gdp": 261.176,
+   "growth": 7.61,
+   "pci": 159557,
+   "pop": 1382.9,
+   "series": "2011-12 base",
+   "status": "Final"
+  },
+  {
+   "year": "2023-24",
+   "gdp": 280.008,
+   "growth": 7.21,
+   "pci": 170153,
+   "pop": 1395.0,
+   "series": "2022-23 base",
+   "status": "Revised"
+  },
+  {
+   "year": "2024-25",
+   "gdp": 299.886,
+   "growth": 7.1,
+   "pci": 181172,
+   "pop": 1408.0,
+   "series": "2022-23 base",
+   "status": "First revised"
+  },
+  {
+   "year": "2025-26",
+   "gdp": 323.12,
+   "growth": 7.75,
+   "pci": 193480,
+   "pop": 1421.0,
+   "series": "2022-23 base",
+   "status": "Provisional"
+  }
+ ],
+ "eras": [
+  {
+   "id": "slow",
+   "name": "The slow decades",
+   "first": "1951-52",
+   "last": "1979-80",
+   "years": 29,
+   "avg": 3.56,
+   "text": "Planned industry, frequent droughts and the 1965 and 1979 shocks. Economist Raj Krishna called it the \"Hindu rate of growth\"."
+  },
+  {
+   "id": "eighties",
+   "name": "The eighties pick-up",
+   "first": "1980-81",
+   "last": "1990-91",
+   "years": 11,
+   "avg": 5.66,
+   "text": "Some early easing of controls and more public spending lifted growth, but borrowing ran up to the 1991 crisis."
+  },
+  {
+   "id": "reform",
+   "name": "After 1991",
+   "first": "1991-92",
+   "last": "2002-03",
+   "years": 12,
+   "avg": 5.37,
+   "text": "The balance-of-payments crisis brought the rupee devaluation, delicensing and trade opening."
+  },
+  {
+   "id": "boom",
+   "name": "The boom",
+   "first": "2003-04",
+   "last": "2007-08",
+   "years": 5,
+   "avg": 7.89,
+   "text": "Five straight years of close to 8% growth, carried by investment, credit and exports."
+  },
+  {
+   "id": "crisis",
+   "name": "Crisis to slowdown",
+   "first": "2008-09",
+   "last": "2019-20",
+   "years": 12,
+   "avg": 6.43,
+   "text": "The global financial crisis cut growth to 3.1% in 2008-09. A long run near 7% followed, slowing to 3.9% by 2019-20."
+  },
+  {
+   "id": "covid",
+   "name": "COVID-19",
+   "first": "2020-21",
+   "last": "2020-21",
+   "years": 1,
+   "avg": -5.78,
+   "text": "The only contraction since 1979-80, and the deepest since Independence."
+  },
+  {
+   "id": "recovery",
+   "name": "After COVID",
+   "first": "2021-22",
+   "last": "2025-26",
+   "years": 5,
+   "avg": 7.87,
+   "text": "A 9.7% rebound in 2021-22, then growth of 7% to 8% a year, on the new 2022-23 base from 2023-24."
+  }
+ ],
+ "decades": [
+  {
+   "name": "1950s",
+   "first": "1951-52",
+   "last": "1959-60",
+   "avg": 3.86
+  },
+  {
+   "name": "1960s",
+   "first": "1960-61",
+   "last": "1969-70",
+   "avg": 4.02
+  },
+  {
+   "name": "1970s",
+   "first": "1970-71",
+   "last": "1979-80",
+   "avg": 2.85
+  },
+  {
+   "name": "1980s",
+   "first": "1980-81",
+   "last": "1989-90",
+   "avg": 5.67
+  },
+  {
+   "name": "1990s",
+   "first": "1990-91",
+   "last": "1999-00",
+   "avg": 5.75
+  },
+  {
+   "name": "2000s",
+   "first": "2000-01",
+   "last": "2009-10",
+   "avg": 6.27
+  },
+  {
+   "name": "2010s",
+   "first": "2010-11",
+   "last": "2019-20",
+   "avg": 6.63
+  },
+  {
+   "name": "2020s",
+   "first": "2020-21",
+   "last": "2025-26",
+   "avg": 5.46
+  }
+ ],
+ "sectors": [
+  {
+   "year": "1950-51",
+   "agri": 51.6,
+   "industry": 14.6,
+   "services": 33.8,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "1960-61",
+   "agri": 42.0,
+   "industry": 19.5,
+   "services": 38.5,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "1970-71",
+   "agri": 42.4,
+   "industry": 21.3,
+   "services": 36.3,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "1980-81",
+   "agri": 37.8,
+   "industry": 25.6,
+   "services": 36.6,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "1990-91",
+   "agri": 32.3,
+   "industry": 27.1,
+   "services": 40.6,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "2000-01",
+   "agri": 26.2,
+   "industry": 27.2,
+   "services": 46.6,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "2010-11",
+   "agri": 21.9,
+   "industry": 29.6,
+   "services": 48.5,
+   "series": "2011-12 base"
+  },
+  {
+   "year": "2025-26",
+   "agri": 19.9,
+   "industry": 25.8,
+   "services": 54.3,
+   "series": "2022-23 base"
+  }
+ ]
+}
