@@ -48,12 +48,22 @@ for (const path of [...pages, '/404.html']) {
   }
 }
 
-for (const path of ['/', '/platforms/']) {
-  const file = resolve(root, '.' + path, 'index.html');
-  const doc = new JSDOM(await readFile(file, 'utf8')).window.document;
+{
+  const doc = new JSDOM(await readFile(resolve(root, 'platforms/index.html'), 'utf8')).window.document;
   const cards = [...doc.querySelectorAll('.platform-card')];
-  check(cards.length === catalog.length, `${path}: every platform appears equally in the initial HTML`);
-  for (const item of catalog) check(cards.some((card) => card.dataset.name === item.name && [...card.querySelectorAll('a')].some((a) => a.getAttribute('href') === item.url)), `${path}: missing ${item.name} or destination`);
+  check(cards.length === catalog.length, '/platforms/: every platform appears equally in the initial HTML');
+  for (const item of catalog) check(cards.some((card) => card.dataset.name === item.name && [...card.querySelectorAll('a')].some((a) => a.getAttribute('href') === item.url)), `/platforms/: missing ${item.name} or destination`);
+}
+{
+  const doc = new JSDOM(await readFile(resolve(root, 'index.html'), 'utf8')).window.document;
+  const names = new Set(catalog.map((item) => item.name));
+  const cards = [...doc.querySelectorAll('.platform-card')];
+  check(cards.length > 0 && cards.every((card) => names.has(card.dataset.name)), '/: selected data work cards come from the platform catalog');
+  check(doc.querySelectorAll('.post-card').length > 0 && doc.querySelector('.latest-issue'), '/: latest writing is in the initial HTML');
+  for (const path of ['writing.html', 'work-with-me.html']) {
+    const page = new JSDOM(await readFile(resolve(root, path), 'utf8')).window.document;
+    check(page.querySelector('a[href^="https://rkjat65.substack.com/p/"]'), `/${path}: links to at least one Substack essay`);
+  }
 }
 for (const [path, target] of Object.entries(aliases)) {
   const file = resolve(root, '.' + (path.endsWith('/') ? path + 'index.html' : path));

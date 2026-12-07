@@ -2,23 +2,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{title}} | Radhakishan Jat</title>
 <meta name="description" content="{{description}}">
-<meta name="theme-color" content="#0b2f5b">
+<meta name="author" content="Radhakishan Jat">
+<meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 {{#if noindex}}<meta name="robots" content="noindex,follow">{{/if}}
 <link rel="canonical" href="https://rkjat.in{{canonicalPath}}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{{#if ogType}}{{ogType}}{{else}}website{{/if}}">
 <meta property="og:site_name" content="Radhakishan Jat">
+<meta property="og:locale" content="en_IN">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{description}}">
 <meta property="og:url" content="https://rkjat.in{{canonicalPath}}">
-<meta property="og:image" content="https://rkjat.in{{#if image}}{{image}}{{else}}/images/profile.webp{{/if}}">
+<meta property="og:image" content="https://rkjat.in{{#if image}}{{image}}{{else}}/images/og/rkjat-card.png{{/if}}">
+<meta property="og:image:alt" content="{{#if imageAlt}}{{imageAlt}}{{else}}Radhakishan Jat: data storyteller on India's economy and its place in the world{{/if}}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@rkjat65">
+<meta name="twitter:creator" content="@rkjat65">
 <meta name="twitter:title" content="{{title}}">
 <meta name="twitter:description" content="{{description}}">
-<meta name="twitter:image" content="https://rkjat.in{{#if image}}{{image}}{{else}}/images/profile.webp{{/if}}">
+<meta name="twitter:image" content="https://rkjat.in{{#if image}}{{image}}{{else}}/images/og/rkjat-card.png{{/if}}">
+<link rel="alternate" type="application/rss+xml" title="Signals &amp; Systems" href="https://rkjat65.substack.com/feed">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
 <link rel="manifest" href="/favicon/site.webmanifest">
+<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{const t=localStorage.getItem('theme');document.documentElement.dataset.theme=t==='dark'||t==='light'?t:matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}catch{}</script>
 <link rel="stylesheet" href="/css/site.css">
 {{{structuredData}}}

@@ -3,37 +3,66 @@ import { resolve } from 'node:path';
 import handlebars from 'vite-plugin-handlebars';
 import catalog from './src/data/platforms.json';
 import visuals from './src/data/visuals.json';
+import { loadPosts, formatDate } from './src/data/posts';
+
+const site = {
+  name: 'Radhakishan Jat',
+  identity: "Data storyteller on India's economy and its place in the world.",
+  bio: "Radhakishan Jat, data storyteller on India's economy and its place in the world. Writes Signals & Systems; builds GyanGram and Crickrida.",
+  email: 'radhakishanjat65@gmail.com',
+  substack: 'https://rkjat65.substack.com/',
+  subscribe: 'https://rkjat65.substack.com/subscribe',
+  x: 'https://x.com/rkjat65',
+  linkedin: 'https://www.linkedin.com/in/rkjat65',
+  github: 'https://github.com/rkjat65',
+};
 
 const platforms = catalog.map((item) => ({
   ...item,
   external: item.url.startsWith('https://'),
   features: item.features.map((feature, index) => ({ ...feature, number: index + 1 })),
 }));
-const pages = ['index.html', 'about.html', 'contact.html', 'gallery.html', '404.html', 'platforms/index.html', ...catalog.map((item) => item.path.slice(1))];
+const pages = ['index.html', 'about.html', 'contact.html', 'gallery.html', 'writing.html', 'work-with-me.html', '404.html', 'platforms/index.html', ...catalog.map((item) => item.path.slice(1))];
 
-export default defineConfig({
-  root: 'src', base: '/', publicDir: '../public',
-  build: {
-    outDir: '../dist', emptyOutDir: true, sourcemap: false,
-    rollupOptions: { input: Object.fromEntries(pages.map((page) => [page.replace(/[^a-z0-9]/gi, '-'), resolve(__dirname, 'src', page)])) },
-  },
-  plugins: [handlebars({
-    partialDirectory: resolve(__dirname, 'src/components'),
-    context(pagePath) {
-      const platform = platforms.find((item) => pagePath.endsWith(item.path));
-      const path = platform?.path ?? pagePath.replace(/index\.html$/, '');
-      const schema = platform
-        ? { '@context': 'https://schema.org', '@type': 'WebPage', name: platform.name, description: platform.description, url: `https://rkjat.in${platform.path}`, about: { '@type': 'CreativeWork', name: platform.name, url: platform.url.startsWith('/') ? `https://rkjat.in${platform.url}` : platform.url }, isPartOf: { '@id': 'https://rkjat.in/#website' } }
-        : { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': 'https://rkjat.in/#website', url: 'https://rkjat.in/', name: 'Radhakishan Jat', author: { '@id': 'https://rkjat.in/#person' } }, { '@type': 'Person', '@id': 'https://rkjat.in/#person', name: 'Radhakishan Jat', url: 'https://rkjat.in/', sameAs: ['https://github.com/rkjat65', 'https://linkedin.com/in/rkjat65', 'https://rkjat65.substack.com/'] }] };
-      return {
-        year: new Date().getFullYear(), analyticsId: 'G-4V7XW1QPZ8',
-        canonicalPath: path, platforms, platform, platformCount: platforms.length,
-        relatedPlatforms: platforms.filter((item) => item.id !== platform?.id).slice(0, 3),
-        visuals, featuredVisuals: [visuals[0], visuals[11], visuals[7]],
-        structuredData: `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`,
-      };
+export default defineConfig(async () => {
+  const { posts: feed, source } = await loadPosts(__dirname);
+  console.log(`Signals & Systems: ${feed.length} posts from the ${source}.`);
+  const posts = feed.map((post, index) => ({ ...post, displayDate: formatDate(post.date), number: feed.length - index }));
+  const person = {
+    '@type': 'Person', '@id': 'https://rkjat.in/#person', name: site.name, url: 'https://rkjat.in/',
+    image: 'https://rkjat.in/images/profile-480.webp', jobTitle: 'Data storyteller', description: site.bio,
+    address: { '@type': 'PostalAddress', addressLocality: 'Bengaluru', addressCountry: 'IN' },
+    knowsAbout: ['India trade data', 'Energy markets', 'Data visualisation', 'Public policy research', 'EdTech products'],
+    sameAs: [site.substack, site.x, site.linkedin, site.github],
+  };
+
+  return {
+    root: 'src', base: '/', publicDir: '../public',
+    build: {
+      outDir: '../dist', emptyOutDir: true, sourcemap: false,
+      rollupOptions: { input: Object.fromEntries(pages.map((page) => [page.replace(/[^a-z0-9]/gi, '-'), resolve(__dirname, 'src', page)])) },
     },
-  })],
-  resolve: { alias: { '@': resolve(__dirname, 'src'), '@modules': resolve(__dirname, 'src/ts/modules'), '@css': resolve(__dirname, 'src/css'), '@components': resolve(__dirname, 'src/components') } },
-  server: { port: 3000, open: false }, preview: { port: 4173, open: false },
+    plugins: [handlebars({
+      partialDirectory: resolve(__dirname, 'src/components'),
+      context(pagePath: string) {
+        const platform = platforms.find((item) => pagePath.endsWith(item.path));
+        const path = platform?.path ?? pagePath.replace(/index\.html$/, '');
+        const schema = platform
+          ? { '@context': 'https://schema.org', '@type': 'WebPage', name: platform.name, description: platform.description, url: `https://rkjat.in${platform.path}`, about: { '@type': 'CreativeWork', name: platform.name, url: platform.url.startsWith('/') ? `https://rkjat.in${platform.url}` : platform.url }, author: { '@id': 'https://rkjat.in/#person' }, isPartOf: { '@id': 'https://rkjat.in/#website' } }
+          : { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': 'https://rkjat.in/#website', url: 'https://rkjat.in/', name: site.name, description: site.identity, publisher: { '@id': 'https://rkjat.in/#person' } }, person] };
+        return {
+          site, year: new Date().getFullYear(), analyticsId: 'G-4V7XW1QPZ8',
+          canonicalPath: path, platforms, platform, platformCount: platforms.length,
+          relatedPlatforms: platforms.filter((item) => item.id !== platform?.id).slice(0, 3),
+          dataProjects: platforms.filter((item) => ['fiscal-federalism', 'legislature', 'healthcare', 't20-india'].includes(item.id)),
+          builds: platforms.filter((item) => ['gyangram', 'crickrida'].includes(item.id)),
+          posts, latestPost: posts[0], recentPosts: posts.slice(1, 4), postCount: posts.length,
+          visuals, featuredVisuals: [visuals[9], visuals[7], visuals[6], visuals[10]],
+          structuredData: `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`,
+        };
+      },
+    })],
+    resolve: { alias: { '@': resolve(__dirname, 'src'), '@modules': resolve(__dirname, 'src/ts/modules'), '@css': resolve(__dirname, 'src/css'), '@components': resolve(__dirname, 'src/components') } },
+    server: { port: 3000, open: false }, preview: { port: 4173, open: false },
+  };
 });

@@ -25,11 +25,11 @@
   },
   {
     "id":"signals-systems", "name":"Signals & Systems", "category":"Writing", "label":"Independent publication", "path":"/platforms/signals-systems.html", "url":"https://rkjat65.substack.com/", "action":"Read on Substack", "image":"/images/platforms/signals-systems.webp", "alt":"Signals & Systems publication artwork showing a connected world map", "imageClass":"publication-art",
-    "description":"Essays on geopolitics, trade, technology, and the systems shaping global power. Published on Substack.",
-    "intro":"Signals & Systems is where I write about the forces behind the headlines: incentives, dependencies, institutions, and the way they shape decisions across countries and industries.",
-    "tags":["Geopolitics", "Trade", "Technology"],
-    "features":[{"title":"Global power", "text":"Explore the relationships between geography, state capacity, trade routes, and strategic choices."},{"title":"Technology in context", "text":"Think through the institutions, coordination problems, and economic incentives around emerging technologies."},{"title":"Connected arguments", "text":"Read essays and shorter notes that connect individual developments to wider systems."}],
-    "sections":[{"title":"A place for longer thinking", "text":"The publication brings together my interests in policy, economics, and technology. Read the archive or subscribe directly on Substack."}], "links":[], "note":"Published independently by Radhakishan Jat."
+    "description":"India in the global economy, from the source: energy, trade and supply chains, read from India's own data. A free newsletter on Substack.",
+    "intro":"Signals & Systems is my newsletter on India in the global economy. Each piece starts from a primary source, such as the Commerce Ministry's trade tables, and follows a global story to the India number behind it.",
+    "tags":["Trade data", "Energy", "Supply chains"],
+    "features":[{"title":"Trade tables, read closely", "text":"Follow what India buys and sells, from whom, and how a shock elsewhere shows up in the monthly numbers."},{"title":"Energy and chokepoints", "text":"Oil, fuel exports, sanctions and shipping routes, explained through what they mean for India."},{"title":"Industrial policy and technology", "text":"How subsidies, supply chains and new technology change what India makes and trades."}],
+    "sections":[{"title":"From the source", "text":"Every figure is tied to a named source and date, and geopolitics always comes with an India number attached. Read the archive or subscribe free on Substack."}], "links":[{"label":"Read the archive", "url":"https://rkjat65.substack.com/archive"},{"label":"Subscribe free", "url":"https://rkjat65.substack.com/subscribe"}], "note":"Published independently by Radhakishan Jat."
   },
   {
     "id":"fiscal-federalism", "name":"India's Fiscal Federalism", "category":"Public data", "label":"Centre–state finances", "path":"/platforms/fiscal-federalism.html", "url":"/portfolio/tax-devolution/index.html", "action":"Explore fiscal flows", "image":"/images/platforms/fiscal-federalism.webp", "alt":"India's Fiscal Federalism dashboard preview", "imageClass":"",
