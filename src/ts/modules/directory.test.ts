@@ -32,7 +32,7 @@ describe('Platform directory enhancement', () => {
     input.value = '  IPL  ';
     input.dispatchEvent(new Event('input'));
     expect(visibleCards().map((item) => item.textContent)).toEqual(['Crickrida international cricket and IPL analytics']);
-    expect(document.querySelector('.results-count')?.textContent).toBe('1 of 3 platforms and publications');
+    expect(document.querySelector('.results-count')?.textContent).toBe('1 of 3 projects');
   });
   it('recovers from no results and returns focus to search', () => {
     initDirectory();

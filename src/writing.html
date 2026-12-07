@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head>{{> head title="Writing: Signals & Systems" description="Essays by Radhakishan Jat on India in the global economy: trade tables, energy, chokepoints, sanctions and industrial policy, read from primary sources." canonicalPath="/writing.html"}}</head>
+<body><a class="skip-link" href="#main-content">Skip to content</a>{{> nav}}
+<main id="main-content">
+<header class="page-intro wrap intro-split">
+  <div><p class="eyebrow">Signals &amp; Systems</p><h1>India in the global economy, <em>from the source.</em></h1><p class="lead">My newsletter on energy, trade and supply chains, read from India's own data for people who need to understand it. Free on Substack.</p><div class="button-row"><a class="button primary" href="{{site.subscribe}}" target="_blank" rel="noopener noreferrer">Subscribe free <span aria-hidden="true">↗</span><span class="sr-only"> (opens on Substack)</span></a><a class="text-link" href="{{site.substack}}" target="_blank" rel="noopener noreferrer">Open on Substack ↗</a></div></div>
+  <aside class="intro-note" aria-label="How I write"><p class="eyebrow">How each piece is built</p><ul class="check-list"><li>Starts from a primary source: a trade table, a ruling, a release</li><li>Puts an India number on every global story</li><li>Names the source and the date for every figure</li></ul></aside>
+</header>
+<section class="section wrap writing-list" aria-labelledby="archive-heading">
+  <h2 id="archive-heading" class="sr-only">All essays</h2>
+  {{#with latestPost}}<article class="post-feature"><p class="post-meta"><span class="post-no">Latest · No. {{number}}</span><time datetime="{{date}}">{{displayDate}}</time></p><h3><a href="{{url}}" target="_blank" rel="noopener noreferrer">{{title}}<span class="sr-only"> (opens on Substack)</span></a></h3><p class="post-summary">{{summary}}</p><span class="post-link" aria-hidden="true">Read on Substack ↗</span></article>{{/with}}
+  <div class="post-grid">{{#each posts}}{{#unless @first}}{{> post-card}}{{/unless}}{{/each}}</div>
+</section>
+{{> subscribe-band}}
+</main>{{> footer}}<script type="module" src="/ts/site.ts"></script></body></html>

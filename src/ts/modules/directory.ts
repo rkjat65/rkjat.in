@@ -26,7 +26,7 @@ export function initDirectory(): void {
       button.setAttribute('aria-pressed', String(selected));
       button.classList.toggle('active', selected);
     });
-    count.textContent = `${visible} of ${cards.length} platforms and publications`;
+    count.textContent = `${visible} of ${cards.length} projects`;
     empty.hidden = visible > 0;
   };
   buttons.forEach((button) => {
