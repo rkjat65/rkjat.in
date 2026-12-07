@@ -120,7 +120,7 @@ data = {
 OUT_JSON.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n')
 
 with open(OUT_CSV, 'w', newline='') as f:
-    w = csv.writer(f)
+    w = csv.writer(f, lineterminator='\n')
     w.writerow(['state', 'region', 'gdp_share_pct_2024_25', 'gst_share_pct_apr_nov_2026', 'transfers_share_pct_2024_25_re',
                 'fc16_share_pct_2026_31', 'seat_share_pct', 'population_share_pct_2026', 'lok_sabha_seats_today',
                 'lok_sabha_seats_after_132nd_amendment', 'gsdp_2024_25_rs_crore', 'gst_post_settlement_sgst_apr_nov_2026_rs_crore',
