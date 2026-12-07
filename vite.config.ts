@@ -22,7 +22,7 @@ const platforms = catalog.map((item) => ({
   external: item.url.startsWith('https://'),
   features: item.features.map((feature, index) => ({ ...feature, number: index + 1 })),
 }));
-const pages = ['index.html', 'about.html', 'contact.html', 'gallery.html', 'writing.html', 'work-with-me.html', '404.html', 'platforms/index.html', 'portfolio/finance-commission/index.html', 'portfolio/delimitation/index.html', ...catalog.map((item) => item.path.slice(1))];
+const pages = ['index.html', 'about.html', 'contact.html', 'gallery.html', 'writing.html', 'work-with-me.html', '404.html', 'platforms/index.html', 'portfolio/finance-commission/index.html', 'portfolio/delimitation/index.html', 'portfolio/seats-taxes-money/index.html', ...catalog.map((item) => item.path.slice(1))];
 
 export default defineConfig(async () => {
   const { posts: feed, source } = await loadPosts(__dirname);
