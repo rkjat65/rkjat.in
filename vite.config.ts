@@ -4,7 +4,7 @@ import handlebars from 'vite-plugin-handlebars';
 import catalog from './src/data/platforms.json';
 import visuals from './src/data/visuals.json';
 import { loadPosts, formatDate, numberPosts } from './src/data/posts';
-import { dataProjects, products, sitePages, sourceFile } from './scripts/site-pages.mjs';
+import { dataProjects, products, sitePages, sourceFile, storyNav } from './scripts/site-pages.mjs';
 
 const site = {
   name: 'Radhakishan Jat',
@@ -49,6 +49,7 @@ export default defineConfig(async () => {
       context(pagePath: string) {
         const platform = platforms.find((item) => pagePath.endsWith(item.path));
         const path = platform?.path ?? pagePath.replace(/index\.html$/, '');
+        const story = platforms.find((item) => item.story && pagePath.endsWith(sourceFile(item.story)));
         const schema = platform
           ? { '@context': 'https://schema.org', '@type': 'WebPage', name: platform.name, description: platform.description, url: `https://rkjat.in${platform.path}`, about: { '@type': 'CreativeWork', name: platform.name, url: platform.url.startsWith('/') ? `https://rkjat.in${platform.url}` : platform.url }, author: { '@id': 'https://rkjat.in/#person' }, isPartOf: { '@id': 'https://rkjat.in/#website' } }
           : { '@context': 'https://schema.org', '@graph': [{ '@type': 'WebSite', '@id': 'https://rkjat.in/#website', url: 'https://rkjat.in/', name: site.name, description: site.identity, publisher: { '@id': 'https://rkjat.in/#person' } }, person] };
@@ -57,6 +58,8 @@ export default defineConfig(async () => {
           canonicalPath: path, platforms, platform, platformCount: platforms.length,
           relatedPlatforms: platforms.filter((item) => item.id !== platform?.id).slice(0, 3),
           dataProjects: dataProjects(platforms),
+          featuredStory: dataProjects(platforms)[0], moreStories: dataProjects(platforms).slice(1),
+          storyNav: story ? storyNav(platforms, story.story!) : null,
           builds: products(platforms),
           posts, latestPost: posts[0], recentPosts: posts.slice(1, 4), postCount: posts.length,
           visuals, featuredVisuals: [visuals[9], visuals[7], visuals[6], visuals[10]],

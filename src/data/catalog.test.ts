@@ -2,11 +2,13 @@ import { describe, expect, it } from 'vitest';
 import catalog from './platforms.json';
 // The page list is shared with the Node build scripts, so it lives in plain JavaScript.
 import {
+  COMPANION_PAGES,
   STATIC_PAGES,
   dataProjects,
   products,
   sitePages,
   sourceFile,
+  storyNav,
 } from '../../scripts/site-pages.mjs';
 
 describe('one list of projects and data stories', () => {
@@ -51,6 +53,26 @@ describe('one list of projects and data stories', () => {
       }
     }
     expect(pages).toContain('/portfolio/seats-taxes-money/');
+    for (const page of COMPANION_PAGES) expect(pages).toContain(page);
+  });
+
+  it('gives every story a download for the foot of its page', () => {
+    for (const item of catalog.filter((entry) => 'story' in entry)) {
+      expect(item).toHaveProperty('data');
+      expect(item).toHaveProperty('dataLabel');
+    }
+  });
+
+  it('links each story to the next newer and older story', () => {
+    const first = storyNav(catalog, '/portfolio/seats-taxes-money/');
+    expect(first?.newer).toBeNull();
+    expect(first?.older?.id).toBe('india-gdp');
+    const middle = storyNav(catalog, '/portfolio/india-gdp/');
+    expect(middle?.newer?.id).toBe('seats-taxes-money');
+    expect(middle?.older?.id).toBe('delimitation');
+    const last = storyNav(catalog, '/portfolio/indian-healthcare-analysis/');
+    expect(last?.older).toBeNull();
+    expect(storyNav(catalog, '/portfolio/tax-devolution/')).toBeNull();
   });
 
   it('maps a page address to its source file under src/', () => {
