@@ -1,62 +1,42 @@
-# rkjat.in — Personal Portfolio Website
+# rkjat.in
 
-> Portfolio of Radhakishan Jat — Research & Content Analyst, Data Storyteller, EdTech Builder.
+The personal site of Radhakishan Jat: data stories on Indian public finance and politics, the Signals & Systems essays, and the products he builds.
 
-[![Visit Site](https://img.shields.io/badge/Live%20Site-rkjat.in-blue?style=flat-square)](https://rkjat.in)
-[![Stack](https://img.shields.io/badge/Stack-Vite%20%7C%20TypeScript%20%7C%20HTML%20%7C%20CSS-yellow?style=flat-square)]()
+Live at [rkjat.in](https://rkjat.in).
 
----
+## How the site is built
 
-## About
+- **Stack:** Vite, TypeScript and Handlebars partials. No front-end framework.
+- **Source:** pages live in `src/`, shared partials in `src/components/`, styles in `src/css/site.css`. Files in `public/` are copied as they are.
+- **Hosting:** GitHub Pages. `.github/workflows/ci.yml` lints, tests and builds every push, deploys `master`, and rebuilds once a day at 06:00 IST so new essays appear.
+- **Essays:** pulled from the Substack feed at build time and merged with `src/data/posts.json`, which keeps older essays the feed no longer carries. Essay numbers count from the oldest essay, so they never change when the feed moves.
 
-Personal portfolio and project showcase at [rkjat.in](https://rkjat.in).
+```sh
+npm ci
+npm run dev        # local server
+npm test           # unit tests
+npm run lint
+npm run build      # type check, build, finalize and run the site checks
+OFFLINE_POSTS=1 npm run build   # build without the Substack feed
+```
 
-Built with Vite + TypeScript, static HTML/CSS/JS. No framework dependencies — clean, fast, and maintainable with AI-assisted tooling.
+`npm run build` ends with `scripts/check-site.mjs`, which fails the build when a page loses its title, description or canonical link, a link points nowhere, or a data project is missing from the home page or Work with me.
 
----
+## Adding a data story
 
-## What's On the Site
+All projects are listed once, in `src/data/platforms.json`. The home page, Work with me, the platforms page, the sitemap and the site checks all read from it.
 
-| Page | What It Contains |
-|---|---|
-| [Home](https://rkjat.in) | Hero, featured work, contact |
-| [My Work](https://rkjat.in/portfolio/) | All five case studies |
-| [GyanGram Case Study](https://rkjat.in/portfolio/gyangram.html) | Product case study — Flutter EdTech app |
-| [IPL Analytics](https://rkjat.in/portfolio/ipl-analytics.html) | Data case study — 17 seasons, ball-by-ball |
-| [Fiscal Federalism](https://rkjat.in/portfolio/fiscal-federalism.html) | Policy research case study |
-| [Economic Pulse](https://rkjat.in/portfolio/economic-pulse.html) | Macroeconomic dashboard case study |
-| [Healthcare Analysis](https://rkjat.in/portfolio/healthcare.html) | Public health data case study |
-| [About](https://rkjat.in/about.html) | Background, timeline, philosophy |
+1. Add an entry near the top: data stories are kept newest first.
+   - `kind`: `data` for a data story, `product` for an app, `writing` for the essay series.
+   - `story`: the path of the story page, when it has one (for example `/portfolio/india-gdp/`).
+2. Add the story page under `src/portfolio/<name>/index.html` and its platform page under `src/platforms/<name>.html`.
+3. If the story has a Python build, put it in `scripts/data/<name>/`. Each script writes the JSON in `src/data/` and the chart partials the page uses.
 
----
+## Folders
 
-## Featured Projects
-
-**[GyanGram](https://rkjat.in/portfolio/gyangram.html)** — Flutter-based UPSC prep app. Solo-built as a non-coder product owner using AI-augmented development (Cursor, Claude Code). 108+ cards, interactive markdown articles, 4-tab architecture.
-
-**[IPL Analytics Platform](https://github.com/rkjat65/ipl-analytics_new)** — End-to-end IPL analysis. 17 seasons · 1,169+ matches · DuckDB + FastAPI + React.
-
-**[India's Fiscal Federalism](https://rkjat.in/portfolio/fiscal-federalism.html)** — Interactive visualization of ₹111 lakh crore centre-state financial flows across 28 states.
-
-**[India Economic Pulse](https://github.com/rkjat65/India-Economic-Pulse)** — Macroeconomic indicator dashboard tracking 8 key indicators from 2012–2025.
-
----
-
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Build tool | Vite + TypeScript |
-| Frontend | HTML · CSS · JavaScript |
-| Data visualization | Chart.js · Plotly |
-| Hosting | GitHub Pages / Netlify |
-
----
-
-## Author
-
-**Radhakishan Jat** — Research & Content Analyst
-
-- Portfolio: [rkjat.in](https://rkjat.in)
-- LinkedIn: [linkedin.com/in/rkjat65](https://linkedin.com/in/rkjat65)
-- Email: [radhakishanjat65@gmail.com](mailto:radhakishanjat65@gmail.com)
+| Folder | What it holds |
+| --- | --- |
+| `src/` | Site pages, partials, styles and data |
+| `public/` | Files served as they are, including the older Legislature, Healthcare and Tax devolution pages |
+| `scripts/` | Build helpers and the Python builds for each data story |
+| `analysis/` | Notebooks, raw data and notes behind the older projects. Kept in the repo, not published on the site |
