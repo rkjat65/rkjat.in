@@ -1,6 +1,7 @@
 import { readFile, access, readdir } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { JSDOM } from 'jsdom';
+import { dataProjects } from './site-pages.mjs';
 
 const root = resolve('dist');
 const catalog = JSON.parse(await readFile('src/data/platforms.json', 'utf8'));
@@ -60,10 +61,13 @@ for (const path of [...pages, '/404.html']) {
   const cards = [...doc.querySelectorAll('.platform-card')];
   check(cards.length > 0 && cards.every((card) => names.has(card.dataset.name)), '/: selected data work cards come from the platform catalog');
   check(doc.querySelectorAll('.post-card').length > 0 && doc.querySelector('.latest-issue'), '/: latest writing is in the initial HTML');
+  for (const item of dataProjects(catalog)) check(cards.some((card) => card.dataset.name === item.name), `/: data project ${item.name} is on the home page`);
   for (const path of ['writing.html', 'work-with-me.html']) {
     const page = new JSDOM(await readFile(resolve(root, path), 'utf8')).window.document;
     check(page.querySelector('a[href^="https://rkjat65.substack.com/p/"]'), `/${path}: links to at least one Substack essay`);
+    if (path === 'work-with-me.html') for (const item of dataProjects(catalog)) check(page.querySelector(`a[href="${item.path}"]`), `/${path}: data project ${item.name} is listed`);
   }
+  for (const meta of doc.querySelectorAll('.post-meta')) check(/^No\. \d+ · \d{1,2} [A-Z][a-z]{2} \d{4}$/.test(meta.textContent.trim()), `/: essay label reads "${meta.textContent.trim()}"`);
 }
 for (const [path, target] of Object.entries(aliases)) {
   const file = resolve(root, '.' + (path.endsWith('/') ? path + 'index.html' : path));

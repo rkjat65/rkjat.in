@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { decode, formatDate, parseFeed } from './posts';
+import { decode, formatDate, mergePosts, numberPosts, parseFeed, type Post } from './posts';
 
 const feed = `<rss><channel>
 <item><title><![CDATA[Older piece]]></title><link>https://rkjat65.substack.com/p/older?utm_source=rss</link><pubDate>Fri, 19 Sep 2026 06:00:00 GMT</pubDate><description><![CDATA[Oil &amp; trade — a <b>table</b>]]></description></item>
@@ -34,5 +34,60 @@ describe('decode', () => {
 describe('formatDate', () => {
   it('formats an ISO date as day, short month and year', () => {
     expect(formatDate('2026-11-24')).toBe('24 Nov 2026');
+  });
+});
+
+describe('mergePosts and numberPosts', () => {
+  const snapshot: Post[] = [
+    {
+      title: 'Third',
+      url: 'https://rkjat65.substack.com/p/third',
+      date: '2026-10-05',
+      summary: 'old summary',
+    },
+    {
+      title: 'Second',
+      url: 'https://rkjat65.substack.com/p/second',
+      date: '2026-09-25',
+      summary: '',
+    },
+    {
+      title: 'First',
+      url: 'https://rkjat65.substack.com/p/first',
+      date: '2026-09-20',
+      summary: '',
+    },
+  ];
+
+  it('keeps essays that have dropped off the feed, so numbers do not drift', () => {
+    const feedNow: Post[] = [
+      {
+        title: 'Fourth',
+        url: 'https://rkjat65.substack.com/p/fourth',
+        date: '2026-11-24',
+        summary: '',
+      },
+      {
+        title: 'Third',
+        url: 'https://rkjat65.substack.com/p/third',
+        date: '2026-10-05',
+        summary: 'new summary',
+      },
+    ];
+    const numbered = numberPosts(mergePosts(feedNow, snapshot));
+    expect(numbered.map((p) => [p.title, p.number])).toEqual([
+      ['Fourth', 4],
+      ['Third', 3],
+      ['Second', 2],
+      ['First', 1],
+    ]);
+    expect(numbered[1].summary).toBe('new summary');
+  });
+
+  it('gives the same essay the same number whatever the feed holds', () => {
+    const fromSnapshot = numberPosts(mergePosts([], snapshot));
+    const fromFeed = numberPosts(mergePosts(snapshot.slice(0, 1), snapshot));
+    expect(fromFeed).toEqual(fromSnapshot);
+    expect(fromSnapshot[0].number).toBe(3);
   });
 });

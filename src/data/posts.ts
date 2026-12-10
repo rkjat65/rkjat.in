@@ -1,7 +1,9 @@
 /**
  * Latest Signals & Systems posts for the static build.
- * The Substack feed is read at build time; if it can't be reached, the committed
- * snapshot in posts.json is used so a build never fails on the network.
+ * The Substack feed is read at build time and joined with the committed archive in
+ * posts.json, so essays that have dropped off the feed stay listed with the same
+ * number. If the feed can't be reached, the archive alone is used, so a build never
+ * fails on the network. Add each new essay to posts.json from time to time.
  */
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -65,13 +67,32 @@ export async function loadPosts(root: string): Promise<{ posts: Post[]; source: 
       });
       if (response.ok) {
         const posts = parseFeed(await response.text());
-        if (posts.length) return { posts, source: 'Substack feed' };
+        if (posts.length)
+          return { posts: mergePosts(posts, snapshot), source: 'Substack feed and archive' };
       }
     } catch {
       // Fall back to the committed snapshot below.
     }
   }
-  return { posts: snapshot, source: 'committed snapshot' };
+  return { posts: mergePosts([], snapshot), source: 'committed snapshot' };
+}
+
+/**
+ * Join the live feed with the committed archive in posts.json, newest first.
+ * The feed lists only recent essays, so older ones come from the archive and keep
+ * their place. Where both have an essay, the feed's copy wins.
+ */
+export function mergePosts(feed: Post[], archive: Post[]): Post[] {
+  const byUrl = new Map<string, Post>();
+  for (const post of [...archive, ...feed]) byUrl.set(post.url, post);
+  return [...byUrl.values()].sort(
+    (a, b) => b.date.localeCompare(a.date) || a.url.localeCompare(b.url)
+  );
+}
+
+/** Number essays from the oldest (No. 1), given a newest-first list. */
+export function numberPosts<T extends Post>(posts: T[]): (T & { number: number })[] {
+  return posts.map((post, index) => ({ ...post, number: posts.length - index }));
 }
 
 const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];

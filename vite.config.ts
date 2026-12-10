@@ -3,7 +3,8 @@ import { resolve } from 'node:path';
 import handlebars from 'vite-plugin-handlebars';
 import catalog from './src/data/platforms.json';
 import visuals from './src/data/visuals.json';
-import { loadPosts, formatDate } from './src/data/posts';
+import { loadPosts, formatDate, numberPosts } from './src/data/posts';
+import { dataProjects, products, sitePages, sourceFile } from './scripts/site-pages.mjs';
 
 const site = {
   name: 'Radhakishan Jat',
@@ -22,12 +23,13 @@ const platforms = catalog.map((item) => ({
   external: item.url.startsWith('https://'),
   features: item.features.map((feature, index) => ({ ...feature, number: index + 1 })),
 }));
-const pages = ['index.html', 'about.html', 'contact.html', 'gallery.html', 'writing.html', 'work-with-me.html', '404.html', 'platforms/index.html', 'portfolio/finance-commission/index.html', 'portfolio/delimitation/index.html', 'portfolio/india-gdp/index.html', 'portfolio/seats-taxes-money/index.html', ...catalog.map((item) => item.path.slice(1))];
+// Every page comes from one list shared with the post-build step; see scripts/site-pages.mjs.
+const pages = [...sitePages(catalog).map(sourceFile), '404.html'];
 
 export default defineConfig(async () => {
   const { posts: feed, source } = await loadPosts(__dirname);
   console.log(`Signals & Systems: ${feed.length} posts from the ${source}.`);
-  const posts = feed.map((post, index) => ({ ...post, displayDate: formatDate(post.date), number: feed.length - index }));
+  const posts = numberPosts(feed).map((post) => ({ ...post, displayDate: formatDate(post.date) }));
   const person = {
     '@type': 'Person', '@id': 'https://rkjat.in/#person', name: site.name, url: 'https://rkjat.in/',
     image: 'https://rkjat.in/images/rk-photo-400.webp', jobTitle: 'Data storyteller', description: site.bio,
@@ -54,8 +56,8 @@ export default defineConfig(async () => {
           site, year: new Date().getFullYear(), analyticsId: 'G-4V7XW1QPZ8',
           canonicalPath: path, platforms, platform, platformCount: platforms.length,
           relatedPlatforms: platforms.filter((item) => item.id !== platform?.id).slice(0, 3),
-          dataProjects: platforms.filter((item) => ['fiscal-federalism', 'legislature', 'healthcare', 't20-india'].includes(item.id)),
-          builds: platforms.filter((item) => ['gyangram', 'crickrida'].includes(item.id)),
+          dataProjects: dataProjects(platforms),
+          builds: products(platforms),
           posts, latestPost: posts[0], recentPosts: posts.slice(1, 4), postCount: posts.length,
           visuals, featuredVisuals: [visuals[9], visuals[7], visuals[6], visuals[10]],
           structuredData: `<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, '\\u003c')}</script>`,
