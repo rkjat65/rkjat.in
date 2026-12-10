@@ -8,10 +8,6 @@ const root = resolve('dist');
 const catalog = JSON.parse(await readFile('src/data/platforms.json', 'utf8'));
 const aliases = JSON.parse(await readFile('src/data/redirects.json', 'utf8'));
 const research = {
-  '/portfolio/tax-devolution/': ['India’s Fiscal Federalism — dashboard', 'Explore historical centre–state transfers, tax devolution, and state comparisons for FY 2020–21 to FY 2024–25.'],
-  '/portfolio/indian-healthcare-analysis/': ['Indian Healthcare — analysis', 'Explore regional healthcare infrastructure, access, utilisation, and outcomes using historical public-health datasets.'],
-  '/portfolio/indian-legislature-analysis/': ['Indian Legislature — analysis', 'Explore public declarations from the 2024 Lok Sabha election, including candidate education, assets, and criminal-case declarations.'],
-  '/portfolio/indian-legislature-analysis/dashboard/': ['Indian Legislature — interactive dashboard', 'Interactive charts exploring the 2024 Lok Sabha candidate landscape.'],
   '/GyanGram/': ['GyanGram privacy policy', 'Privacy policy for GyanGram.'],
 };
 const pages = [...sitePages(catalog), ...Object.keys(research)];

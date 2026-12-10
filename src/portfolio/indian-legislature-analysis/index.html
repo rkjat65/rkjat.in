@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head>{{> head title="Who ran for the Lok Sabha in 2024" description="8,338 candidates' own affidavits from the 2024 Lok Sabha election: parties, education, declared assets and criminal cases, with the cleaned data to download." canonicalPath="/portfolio/indian-legislature-analysis/" image="/images/platforms/legislature.webp" imageAlt="Charts of 2024 Lok Sabha candidates by party, education and declared assets"}}<link rel="stylesheet" href="/css/fc16.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a>{{> nav}}<main id="main-content">
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/platforms/">Projects</a><span aria-hidden="true">/</span><a href="/platforms/legislature.html">Indian Legislature</a><span aria-hidden="true">/</span><span aria-current="page">Lok Sabha 2024 candidates</span></nav>
+<section class="wrap fc-hero">
+  <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Lok Sabha election · 2024</p>
+  <h1>8,338 candidates, in their <em>own declarations</em>.</h1>
+  <p class="lead">Every Lok Sabha candidate files an affidavit listing their education, assets and pending criminal cases. Read together, the 2024 affidavits show a field where nearly half the candidates stood as independents, half held a degree, and one in five declared a criminal case.</p>
+  <dl class="fc-stats">
+    <div><dt>Candidates</dt><dd>8,338</dd><p>In 540 of the 543 constituencies in the data</p></div>
+    <div><dt>Independents</dt><dd>3,907</dd><p>47% of all candidates</p></div>
+    <div><dt>Graduates or above</dt><dd>50.5%</dd><p>4,212 candidates</p></div>
+    <div><dt>Declared a criminal case</dt><dd>19.7%</dd><p>1,645 candidates</p></div>
+  </dl>
+  <p class="fc-dates">Source: candidate affidavits compiled by MyNeta and the Association for Democratic Reforms. A declared case is a pending case, not a conviction.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="parties-title"><div class="wrap">
+  <div class="section-heading"><p class="eyebrow">Parties</p><h2 id="parties-title">The BSP fielded more candidates than the <em>BJP</em>.</h2><p class="lead">Candidates fielded by each party, largest first. The 3,907 independents are left out of the chart, since they are not one party; on their own they would be eight times the BSP's count.</p></div>
+  {{> leg-parties}}
+  <p class="fc-note">Party names as given in the affidavits. Two parties tie at 40 candidates, so the chart shows eleven.</p>
+</div></section>
+
+<section class="section wrap" aria-labelledby="education-title">
+  <div class="section-heading"><p class="eyebrow">Education</p><h2 id="education-title">Half the field held a <em>degree</em>.</h2><p class="lead">Highest qualification each candidate declared. 4,212 candidates, or 50.5%, were graduates or held a postgraduate degree or doctorate; 121 declared they could not read or write.</p></div>
+  {{> leg-education}}
+  <p class="fc-note">Graduate includes the affidavits' "graduate professional" category. "Other or not given" covers the 295 candidates who wrote "others" and the 14 who left the field blank.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="crime-title"><div class="wrap">
+  <div class="section-heading"><p class="eyebrow">Criminal cases</p><h2 id="crime-title">One in three national-party candidates declared a <em>case</em>.</h2><p class="lead">Share of candidates declaring at least one pending criminal case, by type of party. Candidates of national parties declared cases more than twice as often as independents.</p></div>
+  {{> leg-crime}}
+  <p class="fc-note">A declared case is one the candidate reports as pending against them. It is not a finding of guilt.</p>
+</div></section>
+
+<section class="section wrap" aria-labelledby="assets-title">
+  <div class="section-heading heading-row"><div><p class="eyebrow">Declared assets</p><h2 id="assets-title">The 10 richest candidates, by their <em>own count</em>.</h2><p class="lead">The typical candidate who declared a criminal case reported assets of ₹23.4 lakh, five times the ₹4.6 lakh of the typical candidate who declared none. These are medians, so a few very rich candidates do not skew them.</p></div><a class="button secondary" href="/portfolio/indian-legislature-analysis/data/processed/lok_sabha_2024_cleaned.csv" download>Download CSV</a></div>
+  <div class="fc-scroll">{{> leg-richest}}</div>
+  <p class="fc-note">Total assets of the candidate, spouse and dependants, as declared. Figures are rounded to the nearest crore.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="method-title"><div class="wrap reading-grid">
+  <div><p class="eyebrow">Method and sources</p><h2 id="method-title">Where the numbers come from.</h2></div>
+  <div class="prose">
+    <p>The candidate list, qualifications, assets and criminal-case declarations were collected from MyNeta, which publishes the affidavits candidates file with the Election Commission. The data was scraped with Python and Selenium and cleaned with pandas: education levels were grouped, asset figures in rupees were turned into numbers, and each party was tagged as national, regional or independent.</p>
+    <p>Every figure on this page is computed from the cleaned file you can download above. The notebooks and raw data are in the <a href="https://github.com/rkjat65/rkjat.in/tree/master/analysis/indian-legislature" target="_blank" rel="noopener noreferrer">analysis folder on GitHub ↗</a>.</p>
+    <ul class="resource-links">
+      <li><a href="https://myneta.info/" target="_blank" rel="noopener noreferrer">MyNeta ↗</a></li>
+      <li><a href="https://adrindia.org/" target="_blank" rel="noopener noreferrer">Association for Democratic Reforms ↗</a></li>
+    </ul>
+    <p class="coverage-note">Analysis by Radhakishan Jat.</p>
+  </div>
+</div></section>
+{{> story-nav}}
+</main>{{> footer}}<script type="module" src="/ts/site.ts"></script></body></html>

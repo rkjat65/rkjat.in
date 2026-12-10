@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head>{{> head title="How India's district health indicators changed, NFHS-4 to NFHS-5" description="72% of district health readings improved between NFHS-4 (2015-16) and NFHS-5 (2019-21). Which states and regions moved most, the biggest gains in maternal care, and where indicators fell." canonicalPath="/portfolio/indian-healthcare-analysis/" image="/images/platforms/healthcare.webp" imageAlt="Power BI dashboard of health improvement rates by Indian state"}}<link rel="stylesheet" href="/css/fc16.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a>{{> nav}}<main id="main-content">
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/platforms/">Projects</a><span aria-hidden="true">/</span><a href="/platforms/healthcare.html">Indian Healthcare</a><span aria-hidden="true">/</span><span aria-current="page">NFHS-4 to NFHS-5</span></nav>
+<section class="wrap fc-hero">
+  <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Public health · NFHS-4 (2015-16) to NFHS-5 (2019-21)</p>
+  <h1>Most district health indicators got <em>better</em>.</h1>
+  <p class="lead">The National Family Health Survey measures the same indicators in every district, from births in hospital to child nutrition. Comparing the 2015-16 and 2019-21 rounds district by district, 101,619 readings improved and 28,426 got worse. The biggest gains came in care around childbirth; child nutrition lagged.</p>
+  <dl class="fc-stats">
+    <div><dt>Readings that improved</dt><dd>72.3%</dd><p>101,619 of 140,608 district readings</p></div>
+    <div><dt>Readings that got worse</dt><dd>28,426</dd><p>Improvements outnumber them more than three to one</p></div>
+    <div><dt>Districts surveyed</dt><dd>707</dd><p>In 36 states and union territories</p></div>
+    <div><dt>Child nutrition indicators improved</dt><dd>47%</dd><p>The weakest area</p></div>
+  </dl>
+  <p class="fc-dates">Source: National Family Health Survey district fact sheets, rounds 4 and 5. A reading is one indicator in one district.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="findings-title"><div class="wrap reading-grid">
+  <div><p class="eyebrow">What changed</p><h2 id="findings-title">Gains around childbirth, gaps in <em>nutrition</em>.</h2></div>
+  <div class="prose">
+    <ul class="fc-facts">
+      <li><strong>Births in hospitals rose from 68% to 89%.</strong> Early antenatal care rose from 51% to 72%, and four or more antenatal visits from 44% to 60%.</li>
+      <li><strong>Delhi, Tripura and Telangana improved most.</strong> Delhi improved on 94.2% of its readings, Tripura on 87.8% and Telangana on 84.7%.</li>
+      <li><strong>The north-east led the regions</strong> at 76.4% of readings improved. The south came last, at 69.9%.</li>
+      <li><strong>Some districts went backwards.</strong> In Jabalpur (Madhya Pradesh) and Rupnagar (Punjab), more than 40% of readings declined.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="section wrap" aria-labelledby="dashboard-title">
+  <div class="section-heading"><p class="eyebrow">The dashboard</p><h2 id="dashboard-title">Three views, from the country to the <em>district</em>.</h2><p class="lead">The analysis was built as a three-page Power BI dashboard. These are its pages; the full write-up is in the PDF report.</p></div>
+  <div class="story-shots">
+    <figure><img src="/portfolio/indian-healthcare-analysis/images/page1-national-overview.png" alt="Dashboard page with a map of India shaded by each state's improvement rate, the 10 best states and the rate by region" width="1292" height="728" loading="lazy" decoding="async"><figcaption><strong>National overview.</strong> Improvement rate by state on a map, the 10 best states and the rate by region.</figcaption></figure>
+    <figure><img src="/portfolio/indian-healthcare-analysis/images/page2-state-deepdive.png" alt="Dashboard page listing the districts of a selected state with their improvement rates" width="1294" height="723" loading="lazy" decoding="async"><figcaption><strong>State deep dive.</strong> Every district in a chosen state, with its best and worst performers.</figcaption></figure>
+    <figure><img src="/portfolio/indian-healthcare-analysis/images/page3-health-indicators.png" alt="Dashboard page comparing individual health indicators across states between the two survey rounds" width="1298" height="729" loading="lazy" decoding="async"><figcaption><strong>Health indicators.</strong> Each indicator across states, NFHS-4 against NFHS-5.</figcaption></figure>
+  </div>
+  <div class="button-row"><a class="button primary" href="/portfolio/indian-healthcare-analysis/indian-healthcare-analysis.pdf" download>Download the PDF report</a></div>
+</section>
+
+<section class="section section-tint" aria-labelledby="method-title"><div class="wrap reading-grid">
+  <div><p class="eyebrow">Method and sources</p><h2 id="method-title">How it was built.</h2></div>
+  <div class="prose">
+    <p>District data from NFHS-4 and NFHS-5 was cleaned with Python and pandas and loaded into a SQLite database with four dimension tables and one fact table: 140,608 records in all. SQL views with window functions and common table expressions rank states and districts; the Power BI dashboard adds the maps, filters by region, state and indicator, and the drill-down from country to district.</p>
+    <ul class="resource-links">
+      <li><a href="https://rchiips.org/nfhs/" target="_blank" rel="noopener noreferrer">National Family Health Survey ↗</a></li>
+      <li><a href="https://github.com/SaiSiddhardhaKalla/NFHS" target="_blank" rel="noopener noreferrer">NFHS district data compiled by Sai Siddhardha Kalla, CC BY 4.0 ↗</a></li>
+      <li><a href="https://github.com/rkjat65/rkjat.in/tree/master/analysis/indian-healthcare" target="_blank" rel="noopener noreferrer">Code and SQL on GitHub ↗</a></li>
+    </ul>
+    <p class="coverage-note">Analysis by Radhakishan Jat.</p>
+  </div>
+</div></section>
+{{> story-nav}}
+</main>{{> footer}}<script type="module" src="/ts/site.ts"></script></body></html>

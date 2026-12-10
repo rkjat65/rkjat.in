@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>{{> head title="Who pays in, who gets back: tax and devolution by state" description="Each state's share of the tax collected in India against its share of tax devolution, FY 2020–21 to 2024–25. 7 states pay in more than they get back and 21 receive more, with the data to download." canonicalPath="/portfolio/tax-devolution/" image="/images/platforms/fiscal-federalism.webp" imageAlt="Chart of each state's share of tax paid against its share of devolution"}}<link rel="stylesheet" href="/css/fc16.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a>{{> nav}}<main id="main-content">
+<nav class="breadcrumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/platforms/">Projects</a><span aria-hidden="true">/</span><a href="/platforms/fiscal-federalism.html">India's Fiscal Federalism</a><span aria-hidden="true">/</span><span aria-current="page">Contribution vs devolution</span></nav>
+<section class="wrap fc-hero">
+  <p class="eyebrow"><span class="pulse" aria-hidden="true"></span>Centre–state finances · FY 2020–21 to 2024–25</p>
+  <h1>7 states pay in more than they <em>get back</em>.</h1>
+  <p class="lead">Over five years, ₹111.75 lakh crore of tax was collected from the 28 states and ₹75.10 lakh crore was handed back to them as their share of central taxes. Maharashtra paid 36% of the tax and received under 7% of the devolution. Uttar Pradesh paid under 5% and received 16%.</p>
+  <dl class="fc-stats">
+    <div><dt>Tax collected from the 28 states</dt><dd>₹111.75 lakh cr</dd><p>Direct taxes and GST, FY 2020–21 to 2024–25</p></div>
+    <div><dt>Devolved to the states</dt><dd>₹75.10 lakh cr</dd><p>67.2% of the tax collected</p></div>
+    <div><dt>Net contributors</dt><dd>7</dd><p>Pay a larger share than they receive</p></div>
+    <div><dt>Net beneficiaries</dt><dd>21</dd><p>Receive a larger share than they pay</p></div>
+  </dl>
+  <p class="fc-dates">Ministry of Finance reply to Rajya Sabha Unstarred Question 236, 2 December 2025. For the new formula, see <a href="/portfolio/finance-commission/">the 16th Finance Commission update</a>.</p>
+</section>
+
+<section class="section section-tint" aria-labelledby="gap-title"><div class="wrap">
+  <div class="section-heading"><p class="eyebrow">All 28 states</p><h2 id="gap-title">Share of tax paid minus share of devolution, <em>in points</em>.</h2><p class="lead">A positive gap means a state paid a larger share of the tax than it got back. Maharashtra's gap of +29.42 points is larger than the other six contributors' gaps combined.</p></div>
+  <div class="fc-legend" aria-hidden="true"><span class="fc-key" style="background:var(--teal)"></span>Net contributor<span class="fc-key" style="background:var(--signal)"></span>Net beneficiary</div>
+  {{> td-gap}}
+</div></section>
+
+<section class="section wrap" aria-labelledby="formula-title"><div class="reading-grid">
+  <div><p class="eyebrow">Why the gap exists</p><h2 id="formula-title">The 15th Finance Commission <em>formula</em>.</h2></div>
+  <div class="prose">
+    <p>The gap is redistribution by design. Under Article 280 of the Constitution, the Finance Commission decides how the states' share of central taxes is split, balancing equity across states. For 2021–26, the 15th Finance Commission weighted the split like this:</p>
+    <ul class="fc-facts">
+      <li><strong>Income distance, 45%.</strong> The gap between a state's income per person and the richest state's.</li>
+      <li><strong>Population, 15%,</strong> as counted in the 2011 Census, <strong>and area, 15%.</strong></li>
+      <li><strong>Demographic performance, 12.5%.</strong> Rewards states that brought their fertility rate down.</li>
+      <li><strong>Forest and ecology, 10%, and tax effort, 2.5%.</strong></li>
+    </ul>
+    <p>The question is not whether to redistribute but how far. The 16th Finance Commission keeps the states' share at 41% and adds a 10% weight for each state's contribution to GDP.</p>
+    <a class="text-link" href="/portfolio/finance-commission/">See what changes for 2026–31 →</a>
+  </div>
+</div></section>
+
+<section class="section section-tint" aria-labelledby="table-title"><div class="wrap">
+  <div class="section-heading heading-row"><div><p class="eyebrow">The full table</p><h2 id="table-title">Tax paid and devolution received, <em>by state</em>.</h2></div><a class="button secondary" href="/portfolio/tax-devolution/fiscal_federalism_data.csv" download>Download CSV</a></div>
+  <div class="fc-scroll">{{> td-table}}</div>
+  <p class="fc-note">"Received per share paid" divides a state's share of devolution by its share of tax. Bihar paid 0.68% of the tax and received 8.66% of devolution, or 12.74 times. North-eastern states with tiny tax bases show the largest ratios.</p>
+</div></section>
+
+<section class="section wrap" aria-labelledby="method-title"><div class="reading-grid">
+  <div><p class="eyebrow">Method and sources</p><h2 id="method-title">Where the numbers come from.</h2></div>
+  <div class="prose">
+    <p>State-wise tax collection (direct taxes and GST) and tax devolution for FY 2020–21 to 2024–25 come from the Ministry of Finance's reply to Rajya Sabha Unstarred Question 236 on 2 December 2025. Shares are each state's part of the 28-state total. Union territories are not in the data.</p>
+    <ul class="resource-links">
+      <li><a href="/portfolio/tax-devolution/fiscal_federalism_analysis.py" download>Python analysis script</a></li>
+      <li><a href="https://github.com/rkjat65/rkjat.in/tree/master/analysis/tax-devolution" target="_blank" rel="noopener noreferrer">Notes on GitHub ↗</a></li>
+    </ul>
+    <p class="coverage-note">This is an independent analysis and does not represent any official position. Analysis by Radhakishan Jat.</p>
+  </div>
+</div></section>
+</main>{{> footer}}<script type="module" src="/ts/site.ts"></script></body></html>

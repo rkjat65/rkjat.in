@@ -10,5 +10,6 @@
   "/portfolio/fiscal-federalism.html": "/platforms/fiscal-federalism.html",
   "/portfolio/healthcare.html": "/platforms/healthcare.html",
   "/portfolio/t20-cricket-india.html": "/platforms/t20-india.html",
-  "/blog/": "/writing.html"
+  "/blog/": "/writing.html",
+  "/portfolio/indian-legislature-analysis/dashboard/": "/portfolio/indian-legislature-analysis/"
 }

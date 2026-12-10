@@ -47,8 +47,8 @@
 </section>
 
 <section class="section wrap" aria-labelledby="data-heading">
-  <div class="section-heading heading-row"><div><p class="eyebrow">Selected data work</p><h2 id="data-heading">Public data, <em>made explorable.</em></h2><p>Interactive analysis built from Finance Commission documents, NFHS-5, election affidavits and ball-by-ball records.</p></div><a class="text-link" href="/platforms/">All projects →</a></div>
-  <div class="platform-grid data-grid">{{#each dataProjects}}{{> platform-card}}{{/each}}</div>
+  <div class="section-heading heading-row"><div><p class="eyebrow">Data stories</p><h2 id="data-heading">Public data, <em>made explorable.</em></h2><p>Built from national accounts and the Census, Finance Commission reports, election affidavits, NFHS surveys and ball-by-ball cricket records, most with the data to download.</p></div><a class="text-link" href="/platforms/">All projects →</a></div>
+  <div class="platform-grid data-grid">{{#each dataProjects}}{{> platform-card featured=@first}}{{/each}}</div>
 </section>
 
 <section class="section section-tint" aria-labelledby="charts-heading">

@@ -1,0 +1,5 @@
+{{#with storyNav}}<nav class="section story-nav" aria-label="Data and more stories"><div class="wrap story-nav-grid">
+  <div class="story-nav-data"><p class="eyebrow">Behind this story</p><p>Free to download, check and reuse.</p><a class="button primary" href="{{current.data}}" download>{{current.dataLabel}}</a></div>
+  {{#if newer}}<a class="story-nav-link newer" href="{{newer.story}}"><span class="eyebrow">Newer story</span><strong>{{newer.name}}</strong><span>{{newer.label}}</span></a>{{/if}}
+  {{#if older}}<a class="story-nav-link older" href="{{older.story}}"><span class="eyebrow">Older story</span><strong>{{older.name}}</strong><span>{{older.label}}</span></a>{{/if}}
+</div><div class="wrap"><a class="text-link" href="/platforms/">All projects →</a></div></nav>{{/with}}
