@@ -1,0 +1,62 @@
+import { describe, expect, it } from 'vitest';
+import catalog from './platforms.json';
+// The page list is shared with the Node build scripts, so it lives in plain JavaScript.
+import {
+  STATIC_PAGES,
+  dataProjects,
+  products,
+  sitePages,
+  sourceFile,
+} from '../../scripts/site-pages.mjs';
+
+describe('one list of projects and data stories', () => {
+  it('shows every data project on the home page and Work with me, not a fixed few', () => {
+    const ids = dataProjects(catalog).map((item: { id: string }) => item.id);
+    expect(ids).toEqual(catalog.filter((item) => item.kind === 'data').map((item) => item.id));
+    for (const id of [
+      'seats-taxes-money',
+      'india-gdp',
+      'delimitation',
+      'fiscal-federalism',
+      'legislature',
+      'healthcare',
+      't20-india',
+    ]) {
+      expect(ids).toContain(id);
+    }
+  });
+
+  it('lists the newest data stories first', () => {
+    const ids = dataProjects(catalog).map((item: { id: string }) => item.id);
+    expect(ids.slice(0, 3)).toEqual(['seats-taxes-money', 'india-gdp', 'delimitation']);
+  });
+
+  it('gives every project a known kind', () => {
+    for (const item of catalog) expect(['data', 'product', 'writing']).toContain(item.kind);
+    expect(products(catalog).map((item: { id: string }) => item.id)).toEqual([
+      'gyangram',
+      'crickrida',
+    ]);
+  });
+
+  it('builds every story page named in the catalog, plus each project page, once', () => {
+    const pages = sitePages(catalog);
+    expect(new Set(pages).size).toBe(pages.length);
+    for (const page of STATIC_PAGES) expect(pages).toContain(page);
+    for (const item of catalog) {
+      expect(pages).toContain(item.path);
+      if (item.story) {
+        expect(item.story).toBe(item.url);
+        expect(pages).toContain(item.story);
+      }
+    }
+    expect(pages).toContain('/portfolio/seats-taxes-money/');
+  });
+
+  it('maps a page address to its source file under src/', () => {
+    expect(sourceFile('/')).toBe('index.html');
+    expect(sourceFile('/platforms/')).toBe('platforms/index.html');
+    expect(sourceFile('/portfolio/india-gdp/')).toBe('portfolio/india-gdp/index.html');
+    expect(sourceFile('/writing.html')).toBe('writing.html');
+  });
+});

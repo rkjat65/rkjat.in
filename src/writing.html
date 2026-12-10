@@ -8,7 +8,7 @@
 </header>
 <section class="section wrap writing-list" aria-labelledby="archive-heading">
   <h2 id="archive-heading" class="sr-only">All essays</h2>
-  {{#with latestPost}}<article class="post-feature"><p class="post-meta"><span class="post-no">Latest · No. {{number}}</span><time datetime="{{date}}">{{displayDate}}</time></p><h3><a href="{{url}}" target="_blank" rel="noopener noreferrer">{{title}}<span class="sr-only"> (opens on Substack)</span></a></h3><p class="post-summary">{{summary}}</p><span class="post-link" aria-hidden="true">Read on Substack ↗</span></article>{{/with}}
+  {{#with latestPost}}<article class="post-feature"><p class="post-meta"><span class="post-no">Latest · No. {{number}}</span><span class="post-sep" aria-hidden="true"> · </span><time datetime="{{date}}">{{displayDate}}</time></p><h3><a href="{{url}}" target="_blank" rel="noopener noreferrer">{{title}}<span class="sr-only"> (opens on Substack)</span></a></h3><p class="post-summary">{{summary}}</p><span class="post-link" aria-hidden="true">Read on Substack ↗</span></article>{{/with}}
   <div class="post-grid">{{#each posts}}{{#unless @first}}{{> post-card}}{{/unless}}{{/each}}</div>
 </section>
 {{> subscribe-band}}

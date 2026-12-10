@@ -130,6 +130,8 @@ p{text-wrap:pretty}
 .post-card h3 a::after,.post-feature h3 a::after{content:'';position:absolute;inset:0;border-radius:inherit}
 .post-meta{display:flex;justify-content:space-between;gap:12px;font-size:.74rem;text-transform:uppercase;letter-spacing:.11em;font-weight:600;color:var(--faint);margin-bottom:18px}
 .post-no{color:var(--signal)}
+/* Keeps "No. 6 · 24 Nov 2026" readable in page text and search results; the layout already spaces them. */
+.post-sep{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .post-card h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;line-height:1.2;letter-spacing:-.015em;margin-bottom:12px}
 .post-summary{color:var(--muted);font-size:.94rem;line-height:1.65;margin-bottom:22px}
 .post-link{margin-top:auto;font-size:.86rem;font-weight:600;color:var(--ink)}
