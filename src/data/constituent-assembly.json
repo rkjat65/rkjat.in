@@ -1,0 +1,401 @@
+{
+ "source": "https://github.com/rkjat65/constituent-assembly-debates",
+ "commit": "f44d99052b1feb3e50bb3147110bf3cc77ca9dc9",
+ "record_publisher": "Parliament Digital Library, Lok Sabha Secretariat",
+ "record_collection": "https://eparlib.sansad.in/handle/123456789/760448",
+ "english_records": 168,
+ "sittings": 32,
+ "first_sitting": "1946-12-09",
+ "last_sitting": "1950-01-24",
+ "granular_sittings": 13,
+ "granular_first": "1946-12-13",
+ "granular_last": "1947-04-28",
+ "interventions": 350,
+ "members_heard": 85,
+ "profiles": 17,
+ "volumes": {
+  "Vol. I": 11,
+  "Vol. II": 5,
+  "Vol. III": 5,
+  "Vol. IV": 1,
+  "Vol. V": 2,
+  "Vol. VII": 4,
+  "Vol. IX": 1,
+  "Vol. XI": 2,
+  "Vol. XII": 1
+ },
+ "most_heard": [
+  {
+   "name": "Jawaharlal Nehru",
+   "interventions": 19,
+   "sittings": 5
+  },
+  {
+   "name": "K. M. Munshi",
+   "interventions": 13,
+   "sittings": 3
+  },
+  {
+   "name": "Somnath Lahiri",
+   "interventions": 12,
+   "sittings": 6
+  },
+  {
+   "name": "K. Santhanam",
+   "interventions": 8,
+   "sittings": 7
+  },
+  {
+   "name": "Govind Ballabh Pant",
+   "interventions": 7,
+   "sittings": 4
+  },
+  {
+   "name": "N. Gopalaswami Ayyangar",
+   "interventions": 7,
+   "sittings": 4
+  },
+  {
+   "name": "Satyanarayan Sinha",
+   "interventions": 7,
+   "sittings": 3
+  },
+  {
+   "name": "N. V. Gadgil",
+   "interventions": 6,
+   "sittings": 4
+  },
+  {
+   "name": "R. K. Sidhwa",
+   "interventions": 6,
+   "sittings": 5
+  },
+  {
+   "name": "Syamanandan Sahaya",
+   "interventions": 6,
+   "sittings": 4
+  }
+ ],
+ "sitting_list": [
+  {
+   "date": "1946-12-09",
+   "volume": "Vol. I",
+   "title": "First Meeting of the Constituent Assembly",
+   "kind": "prepared",
+   "route": "sessions/1946-12-09.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762978?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1946-12-10",
+   "volume": "Vol. I",
+   "title": "The Assembly Makes Its Rules",
+   "kind": "prepared",
+   "route": "sessions/1946-12-10.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762976?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1946-12-11",
+   "volume": "Vol. I",
+   "title": "A Permanent President Is Elected",
+   "kind": "prepared",
+   "route": "sessions/1946-12-11.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762975?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1946-12-12",
+   "volume": "Vol. I",
+   "title": "Before the Objectives Resolution",
+   "kind": "prepared",
+   "route": "sessions/1946-12-12.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762974?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1946-12-13",
+   "volume": "Vol. I",
+   "title": "The Objectives Resolution",
+   "kind": "granular",
+   "route": "sessions/1946-12-13.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762969?view_type=browse",
+   "interventions": 11,
+   "voices": 3
+  },
+  {
+   "date": "1946-12-16",
+   "volume": "Vol. I",
+   "title": "Postpone or Proceed?",
+   "kind": "granular",
+   "route": "sessions/1946-12-16.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762971?view_type=browse",
+   "interventions": 29,
+   "voices": 17
+  },
+  {
+   "date": "1946-12-17",
+   "volume": "Vol. I",
+   "title": "Competing Paths to Unity",
+   "kind": "granular",
+   "route": "sessions/1946-12-17.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762964?view_type=browse",
+   "interventions": 15,
+   "voices": 7
+  },
+  {
+   "date": "1946-12-18",
+   "volume": "Vol. I",
+   "title": "Rules, Minorities and the States",
+   "kind": "granular",
+   "route": "sessions/1946-12-18.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762966?view_type=browse",
+   "interventions": 20,
+   "voices": 13
+  },
+  {
+   "date": "1946-12-19",
+   "volume": "Vol. I",
+   "title": "Rights, Representation and the Assembly's Authority",
+   "kind": "granular",
+   "route": "sessions/1946-12-19.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762970?view_type=browse",
+   "interventions": 28,
+   "voices": 19
+  },
+  {
+   "date": "1946-12-21",
+   "volume": "Vol. I",
+   "title": "States, Sovereignty and the Rules of the Assembly",
+   "kind": "granular",
+   "route": "sessions/1946-12-21.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762965?view_type=search",
+   "interventions": 35,
+   "voices": 17
+  },
+  {
+   "date": "1946-12-23",
+   "volume": "Vol. I",
+   "title": "Rules Adopted, Committees Elected — Volume I Closes",
+   "kind": "granular",
+   "route": "sessions/1946-12-23.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762979?view_type=browse",
+   "interventions": 20,
+   "voices": 5
+  },
+  {
+   "date": "1947-01-20",
+   "volume": "Vol. II",
+   "title": "Who Does the Assembly Represent?",
+   "kind": "granular",
+   "route": "sessions/1947-01-20.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762950?view_type=browse",
+   "interventions": 22,
+   "voices": 11
+  },
+  {
+   "date": "1947-01-21",
+   "volume": "Vol. II",
+   "title": "Minorities, the Common Citizen and the End of Postponement",
+   "kind": "granular",
+   "route": "sessions/1947-01-21.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762980?view_type=browse",
+   "interventions": 41,
+   "voices": 21
+  },
+  {
+   "date": "1947-01-22",
+   "volume": "Vol. II",
+   "title": "The Objectives Resolution Is Adopted",
+   "kind": "granular",
+   "route": "sessions/1947-01-22.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762967?view_type=browse",
+   "interventions": 27,
+   "voices": 13
+  },
+  {
+   "date": "1947-01-24",
+   "volume": "Vol. II",
+   "title": "Rights, Minorities and the Advisory Committee",
+   "kind": "granular",
+   "route": "sessions/1947-01-24.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762963?view_type=browse",
+   "interventions": 42,
+   "voices": 22
+  },
+  {
+   "date": "1947-01-25",
+   "volume": "Vol. II",
+   "title": "Vice-President, Union Subjects and the Close of Volume II",
+   "kind": "granular",
+   "route": "sessions/1947-01-25.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762961?view_type=browse",
+   "interventions": 35,
+   "voices": 21
+  },
+  {
+   "date": "1947-04-28",
+   "volume": "Vol. III",
+   "title": "The States Enter the Assembly",
+   "kind": "granular",
+   "route": "sessions/1947-04-28.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762977?view_type=browse",
+   "interventions": 25,
+   "voices": 14
+  },
+  {
+   "date": "1947-04-29",
+   "volume": "Vol. III",
+   "title": "Fundamental Rights Enter the House",
+   "kind": "prepared",
+   "route": "sessions/1947-04-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762962?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-04-30",
+   "volume": "Vol. III",
+   "title": "Equality, Freedom and the Next Constitutional Machinery",
+   "kind": "prepared",
+   "route": "sessions/1947-04-30.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762960?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-05-01",
+   "volume": "Vol. III",
+   "title": "Where Rights Meet Their Boundaries",
+   "kind": "prepared",
+   "route": "sessions/1947-05-01.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762959?view_type=browse",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-05-02",
+   "volume": "Vol. III",
+   "title": "Constitutional Remedies & Rights Report Adopted",
+   "kind": "prepared",
+   "route": "sessions/1947-05-02.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-07-22",
+   "volume": "Vol. IV",
+   "title": "Adoption of the National Flag of India",
+   "kind": "prepared",
+   "route": "sessions/1947-07-22.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-08-14",
+   "volume": "Vol. V",
+   "title": "The Midnight Session: Independence & Sovereign Power",
+   "kind": "prepared",
+   "route": "sessions/1947-08-14.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1947-08-29",
+   "volume": "Vol. V",
+   "title": "Appointment of the Drafting Committee",
+   "kind": "prepared",
+   "route": "sessions/1947-08-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1948-11-04",
+   "volume": "Vol. VII",
+   "title": "Dr. Ambedkar Introduces the Draft Constitution",
+   "kind": "prepared",
+   "route": "sessions/1948-11-04.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1948-11-15",
+   "volume": "Vol. VII",
+   "title": "India, that is Bharat: Article 1 Debates",
+   "kind": "prepared",
+   "route": "sessions/1948-11-15.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760464",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1948-11-29",
+   "volume": "Vol. VII",
+   "title": "Abolition of Untouchability (Article 17)",
+   "kind": "prepared",
+   "route": "sessions/1948-11-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760475",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1948-12-09",
+   "volume": "Vol. VII",
+   "title": "Freedom of Religion & Uniform Civil Code",
+   "kind": "prepared",
+   "route": "sessions/1948-12-09.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760485",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1949-09-14",
+   "volume": "Vol. IX",
+   "title": "The Munshi-Ayyangar Language Settlement",
+   "kind": "prepared",
+   "route": "sessions/1949-09-14.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760548",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1949-11-25",
+   "volume": "Vol. XI",
+   "title": "The Grammar of Anarchy: Dr. Ambedkar's Final Address",
+   "kind": "prepared",
+   "route": "sessions/1949-11-25.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1949-11-26",
+   "volume": "Vol. XI",
+   "title": "The Constitution of India is Adopted & Enacted",
+   "kind": "prepared",
+   "route": "sessions/1949-11-26.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448",
+   "interventions": null,
+   "voices": null
+  },
+  {
+   "date": "1950-01-24",
+   "volume": "Vol. XII",
+   "title": "The Final Sitting & Signing of the Constitution",
+   "kind": "prepared",
+   "route": "sessions/1950-01-24.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760604",
+   "interventions": null,
+   "voices": null
+  }
+ ]
+}

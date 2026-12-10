@@ -1,0 +1,2077 @@
+{
+ "source": "https://github.com/rkjat65/constituent-assembly-debates",
+ "commit": "f44d99052b1feb3e50bb3147110bf3cc77ca9dc9",
+ "record": {
+  "publisher": "Parliament Digital Library, Lok Sabha Secretariat",
+  "collectionUrl": "https://eparlib.sansad.in/handle/123456789/760448",
+  "englishChronologyUrl": "https://eparlib.sansad.in/handle/123456789/760448/browse?order=ASC&rpp=20&type=language&value=English",
+  "englishRecordCount": 168,
+  "scope": "Structured archive coverage beginning with the earliest English Constituent Assembly debate records"
+ },
+ "profiles": [
+  "alladi-krishnaswami-ayyar",
+  "begum-aizaz-rasul",
+  "br-ambedkar",
+  "dakshayani-velayudhan",
+  "frank-anthony",
+  "g-durgabai",
+  "hansa-mehta",
+  "jaipal-singh",
+  "jawaharlal-nehru",
+  "jb-kripalani",
+  "km-munshi",
+  "maulana-abul-kalam-azad",
+  "rajendra-prasad",
+  "sachchidananda-sinha",
+  "sarvepalli-radhakrishnan",
+  "syama-prasad-mookerjee",
+  "vallabhbhai-patel"
+ ],
+ "sittings": [
+  {
+   "date": "1946-12-09",
+   "volume": "Vol. I",
+   "title": "First Meeting of the Constituent Assembly",
+   "kind": "prepared",
+   "route": "sessions/1946-12-09.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762978?view_type=browse"
+  },
+  {
+   "date": "1946-12-10",
+   "volume": "Vol. I",
+   "title": "The Assembly Makes Its Rules",
+   "kind": "prepared",
+   "route": "sessions/1946-12-10.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762976?view_type=browse"
+  },
+  {
+   "date": "1946-12-11",
+   "volume": "Vol. I",
+   "title": "A Permanent President Is Elected",
+   "kind": "prepared",
+   "route": "sessions/1946-12-11.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762975?view_type=browse"
+  },
+  {
+   "date": "1946-12-12",
+   "volume": "Vol. I",
+   "title": "Before the Objectives Resolution",
+   "kind": "prepared",
+   "route": "sessions/1946-12-12.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762974?view_type=browse"
+  },
+  {
+   "date": "1946-12-13",
+   "volume": "Vol. I",
+   "title": "The Objectives Resolution",
+   "kind": "granular",
+   "route": "sessions/1946-12-13.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762969?view_type=browse",
+   "interventions": 11,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Purushottam Das Tandon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Purushottam Das Tandon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-16",
+   "volume": "Vol. I",
+   "title": "Postpone or Proceed?",
+   "kind": "granular",
+   "route": "sessions/1946-12-16.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762971?view_type=browse",
+   "interventions": 29,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "M. R. Jayakar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. Pattabhi Sitaramayya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Mohan Lal Saksena",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "M. R. Jayakar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sardar Vallabhbhai Patel",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Suresh Chandra Banerjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "M. R. Jayakar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Hari Singh Gour",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "B. Pattabhi Sitaramayya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Diwan Chaman Lall",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unnamed Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. G. Ranga",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Uday Chand Mahtab",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Shri Krishna Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Sardar Vallabhbhai Patel",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-17",
+   "volume": "Vol. I",
+   "title": "Competing Paths to Unity",
+   "kind": "granular",
+   "route": "sessions/1946-12-17.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762964?view_type=browse",
+   "interventions": 15,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "M. R. Masani",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "M. R. Masani",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Frank Anthony",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syama Prasad Mookerjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syama Prasad Mookerjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. B. R. Ambedkar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. B. R. Ambedkar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. B. R. Ambedkar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. B. R. Ambedkar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sardar Ujjal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sardar Ujjal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Seth Govind Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Seth Govind Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-18",
+   "volume": "Vol. I",
+   "title": "Rules, Minorities and the States",
+   "kind": "granular",
+   "route": "sessions/1946-12-18.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762966?view_type=browse",
+   "interventions": 20,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Ananthasayanam Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Hriday Nath Kunzru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dhirendra Nath Datta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. J. M. Nichols-Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Debi Prasad Khaitan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Mohan Lal Saksena",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sardar Vallabhbhai Patel",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Purushottam Das Tandon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. J. M. Nichols-Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sri Biswanath Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Hriday Nath Kunzru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dhirendra Nath Datta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-19",
+   "volume": "Vol. I",
+   "title": "Rights, Representation and the Assembly's Authority",
+   "kind": "granular",
+   "route": "sessions/1946-12-19.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762970?view_type=browse",
+   "interventions": 28,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Frank Anthony",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Kiron Sankar Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. G. Kher",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syama Prasad Mookerjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Rajkrushna Bose",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Vishwambhar Dayal Tripathi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unnamed Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. V. Kamath",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Hansa Mehta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. R. Thakur",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Alladi Krishnaswami Ayyar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jaipal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Suresh Chandra Banerjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Debi Prasad Khaitan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Damber Singh Gurung",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Hari Singh Gour",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dakshayani Velayudhan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-21",
+   "volume": "Vol. I",
+   "title": "States, Sovereignty and the Rules of the Assembly",
+   "kind": "granular",
+   "route": "sessions/1946-12-21.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762965?view_type=search",
+   "interventions": 35,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sri Prakasa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Sachchidananda Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. R. Thakur",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dhirendra Nath Datta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jaipal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. G. Kher",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Ajit Prasad Jain",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. S. Deshmukh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Diwan Chaman Lall",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unnamed Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "P. R. Thakur",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "G. Durgabai",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. Shiva Rao",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Ananthasayanam Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1946-12-23",
+   "volume": "Vol. I",
+   "title": "Rules Adopted, Committees Elected — Volume I Closes",
+   "kind": "granular",
+   "route": "sessions/1946-12-23.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762979?view_type=browse",
+   "interventions": 20,
+   "speakers": [
+    {
+     "name": "Ananthasayanam Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. Subbarayan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Ananthasayanam Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Expunged Proceedings",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-01-20",
+   "volume": "Vol. II",
+   "title": "Who Does the Assembly Represent?",
+   "kind": "granular",
+   "route": "sessions/1947-01-20.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762950?view_type=browse",
+   "interventions": 22,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Mohan Lal Saksena",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "S. Radhakrishnan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Radhakrishnan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Radhakrishnan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Radhakrishnan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Vijayalakshmi Pandit",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. G. Ranga",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. G. Ranga",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. K. Sen",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Nagappa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Nagappa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jagat Narain Lal",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Algu Rai Shastri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Algu Rai Shastri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-01-21",
+   "volume": "Vol. II",
+   "title": "Minorities, the Common Citizen and the End of Postponement",
+   "kind": "granular",
+   "route": "sessions/1947-01-21.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762980?view_type=browse",
+   "interventions": 41,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Rajkumar Chakravarty",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "K. Madhava Menon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Devendranath Samanta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Devendranath Samanta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Devendranath Samanta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Jerome D'Souza",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jerome D'Souza",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. J. Khandekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. J. Khandekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. V. Dhulekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Deshbandhu Gupta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "R. V. Dhulekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. V. Dhulekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. C. Mookherjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. R. Thakur",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Balkrishna Sharma",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "H. V. Pataskar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. H. Prater",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "M. R. Jayakar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unnamed Assembly Voice",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "M. R. Jayakar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. S. Deshmukh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "C. M. Poonacha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Vishwambhar Dayal Tripathi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Vishwambhar Dayal Tripathi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-01-22",
+   "volume": "Vol. II",
+   "title": "The Objectives Resolution Is Adopted",
+   "kind": "granular",
+   "route": "sessions/1947-01-22.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762967?view_type=browse",
+   "interventions": 27,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "H. J. Khandekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Mohan Lal Saksena",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "H. V. Kamath",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. G. Ranga",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sri Biswanath Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "B. G. Kher",
+     "presiding": false,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-01-24",
+   "volume": "Vol. II",
+   "title": "Rights, Minorities and the Advisory Committee",
+   "kind": "granular",
+   "route": "sessions/1947-01-24.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762963?view_type=browse",
+   "interventions": 42,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Sardar Harnam Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Damber Singh Gurung",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. J. M. Nichols-Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. B. Kripalani",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. J. M. Nichols-Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jaipal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Kiron Sankar Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jaipal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Munshi",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Frank Anthony",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Damber Singh Gurung",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Syamanandan Sahaya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dakshayani Velayudhan",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Lakshminarayan Sahu",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jairamdas Daulatram",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "S. Nagappa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "J. J. M. Nichols-Roy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unidentified Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "B. Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Govind Ballabh Pant",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "N. V. Gadgil",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unidentified Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Deshbandhu Gupta",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-01-25",
+   "volume": "Vol. II",
+   "title": "Vice-President, Union Subjects and the Close of Volume II",
+   "kind": "granular",
+   "route": "sessions/1947-01-25.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762961?view_type=browse",
+   "interventions": 35,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "B. Pattabhi Sitaramayya",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "B. Gopala Reddy",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. E. Gibbon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. E. Gibbon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. R. Thakur",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jaipal Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sardar Harnam Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. G. Ranga",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Unnamed Member",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. Santhanam",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Mohan Lal Saksena",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Seth Govind Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. V. Kamath",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "C. Rajagopalachari",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Seth Govind Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Satyanarayan Sinha",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Jerome D'Souza",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Sri Biswanath Das",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. J. Khandekar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Joseph Alban D'Souza",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. C. Mookherjee",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. V. Kamath",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-04-28",
+   "volume": "Vol. III",
+   "title": "The States Enter the Assembly",
+   "kind": "granular",
+   "route": "sessions/1947-04-28.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762977?view_type=browse",
+   "interventions": 25,
+   "speakers": [
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "B. L. Mitter",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "K. M. Panikkar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "P. Govinda Menon",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "T. Vijayaraghavachariar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jai Narain Vyas",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Raja Lal Shiva Bahadur Singh",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Jawaharlal Nehru",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Somnath Lahiri",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Kailas Nath Katju",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "G. Durgabai",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "H. V. Kamath",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "N. Gopalaswami Ayyangar",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Several Members",
+     "presiding": false,
+     "collective": true
+    },
+    {
+     "name": "R. K. Sidhwa",
+     "presiding": false,
+     "collective": false
+    },
+    {
+     "name": "Dr. Rajendra Prasad",
+     "presiding": true,
+     "collective": false
+    }
+   ]
+  },
+  {
+   "date": "1947-04-29",
+   "volume": "Vol. III",
+   "title": "Fundamental Rights Enter the House",
+   "kind": "prepared",
+   "route": "sessions/1947-04-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762962?view_type=browse"
+  },
+  {
+   "date": "1947-04-30",
+   "volume": "Vol. III",
+   "title": "Equality, Freedom and the Next Constitutional Machinery",
+   "kind": "prepared",
+   "route": "sessions/1947-04-30.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762960?view_type=browse"
+  },
+  {
+   "date": "1947-05-01",
+   "volume": "Vol. III",
+   "title": "Where Rights Meet Their Boundaries",
+   "kind": "prepared",
+   "route": "sessions/1947-05-01.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/762959?view_type=browse"
+  },
+  {
+   "date": "1947-05-02",
+   "volume": "Vol. III",
+   "title": "Constitutional Remedies & Rights Report Adopted",
+   "kind": "prepared",
+   "route": "sessions/1947-05-02.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1947-07-22",
+   "volume": "Vol. IV",
+   "title": "Adoption of the National Flag of India",
+   "kind": "prepared",
+   "route": "sessions/1947-07-22.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1947-08-14",
+   "volume": "Vol. V",
+   "title": "The Midnight Session: Independence & Sovereign Power",
+   "kind": "prepared",
+   "route": "sessions/1947-08-14.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1947-08-29",
+   "volume": "Vol. V",
+   "title": "Appointment of the Drafting Committee",
+   "kind": "prepared",
+   "route": "sessions/1947-08-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1948-11-04",
+   "volume": "Vol. VII",
+   "title": "Dr. Ambedkar Introduces the Draft Constitution",
+   "kind": "prepared",
+   "route": "sessions/1948-11-04.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1948-11-15",
+   "volume": "Vol. VII",
+   "title": "India, that is Bharat: Article 1 Debates",
+   "kind": "prepared",
+   "route": "sessions/1948-11-15.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760464"
+  },
+  {
+   "date": "1948-11-29",
+   "volume": "Vol. VII",
+   "title": "Abolition of Untouchability (Article 17)",
+   "kind": "prepared",
+   "route": "sessions/1948-11-29.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760475"
+  },
+  {
+   "date": "1948-12-09",
+   "volume": "Vol. VII",
+   "title": "Freedom of Religion & Uniform Civil Code",
+   "kind": "prepared",
+   "route": "sessions/1948-12-09.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760485"
+  },
+  {
+   "date": "1949-09-14",
+   "volume": "Vol. IX",
+   "title": "The Munshi-Ayyangar Language Settlement",
+   "kind": "prepared",
+   "route": "sessions/1949-09-14.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760548"
+  },
+  {
+   "date": "1949-11-25",
+   "volume": "Vol. XI",
+   "title": "The Grammar of Anarchy: Dr. Ambedkar's Final Address",
+   "kind": "prepared",
+   "route": "sessions/1949-11-25.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1949-11-26",
+   "volume": "Vol. XI",
+   "title": "The Constitution of India is Adopted & Enacted",
+   "kind": "prepared",
+   "route": "sessions/1949-11-26.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760448"
+  },
+  {
+   "date": "1950-01-24",
+   "volume": "Vol. XII",
+   "title": "The Final Sitting & Signing of the Constitution",
+   "kind": "prepared",
+   "route": "sessions/1950-01-24.html",
+   "source_url": "https://eparlib.sansad.in/handle/123456789/760604"
+  }
+ ]
+}
