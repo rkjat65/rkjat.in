@@ -1,0 +1,3617 @@
+{
+ "source": "RBI Database on Indian Economy: reference rates (FBIL since July 2018) and weekly foreign exchange reserves",
+ "rates_first_day": "1998-08-25",
+ "rates_last_day": "2025-11-13",
+ "reserves_first_week": "2001-04-06",
+ "reserves_last_week": "2026-05-15",
+ "rate_first": 42.5007,
+ "rate_last": 88.716,
+ "weakest": {
+  "date": "2025-11-03",
+  "usd": 88.7932
+ },
+ "largest_day_fall": {
+  "date": "2013-08-28",
+  "from": 65.6675,
+  "to": 68.3611,
+  "pct": 4.1
+ },
+ "reserves_first_bn": 42.7,
+ "reserves_last_bn": 688.9,
+ "reserves_peak": {
+  "date": "2026-02-27",
+  "bn": 728.5
+ },
+ "reserves_2021_high": {
+  "date": "2021-09-03",
+  "bn": 642.5
+ },
+ "reserves_2022_low": {
+  "date": "2022-10-21",
+  "bn": 524.5
+ },
+ "gold_share_last_pct": 14.8,
+ "gold_last_bn": 102.0,
+ "currencies_since": [
+  {
+   "currency": "US dollar",
+   "key": "usd",
+   "from_year": 2000,
+   "from": 44.95,
+   "to_year": 2025,
+   "to": 86.77,
+   "rise_pct": 93.0
+  },
+  {
+   "currency": "Pound sterling",
+   "key": "gbp",
+   "from_year": 2000,
+   "from": 68.06,
+   "to_year": 2025,
+   "to": 114.27,
+   "rise_pct": 67.9
+  },
+  {
+   "currency": "Euro",
+   "key": "eur",
+   "from_year": 2000,
+   "from": 41.49,
+   "to_year": 2025,
+   "to": 97.61,
+   "rise_pct": 135.3
+  },
+  {
+   "currency": "100 Japanese yen",
+   "key": "jpy",
+   "from_year": 2000,
+   "from": 41.73,
+   "to_year": 2025,
+   "to": 58.37,
+   "rise_pct": 39.8
+  }
+ ],
+ "years": [
+  {
+   "year": 1998,
+   "usd_avg": 42.45,
+   "usd_low": 42.26,
+   "usd_high": 42.63,
+   "usd_change_pct": null,
+   "rate_days": 80,
+   "rate_part_year": true
+  },
+  {
+   "year": 1999,
+   "usd_avg": 43.07,
+   "usd_low": 42.39,
+   "usd_high": 43.61,
+   "usd_change_pct": 1.5,
+   "rate_days": 240,
+   "rate_part_year": false
+  },
+  {
+   "year": 2000,
+   "usd_avg": 44.95,
+   "usd_low": 43.48,
+   "usd_high": 46.89,
+   "usd_change_pct": 4.3,
+   "rate_days": 244,
+   "rate_part_year": false
+  },
+  {
+   "year": 2001,
+   "usd_avg": 47.19,
+   "usd_low": 46.35,
+   "usd_high": 48.34,
+   "usd_change_pct": 5.0,
+   "rate_days": 239,
+   "rate_part_year": false,
+   "reserves_end_bn": 48.0,
+   "fca_end_bn": 45.2,
+   "gold_end_bn": 2.9,
+   "gold_share_pct": 6.0,
+   "reserves_week": "2001-12-28",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2002,
+   "usd_avg": 48.6,
+   "usd_low": 47.96,
+   "usd_high": 49.06,
+   "usd_change_pct": 3.0,
+   "rate_days": 247,
+   "rate_part_year": false,
+   "reserves_end_bn": 71.0,
+   "fca_end_bn": 67.0,
+   "gold_end_bn": 3.3,
+   "gold_share_pct": 4.7,
+   "reserves_week": "2002-12-27",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2003,
+   "usd_avg": 46.56,
+   "usd_low": 45.27,
+   "usd_high": 48.02,
+   "usd_change_pct": -4.2,
+   "rate_days": 244,
+   "rate_part_year": false,
+   "reserves_end_bn": 101.9,
+   "fca_end_bn": 96.5,
+   "gold_end_bn": 4.0,
+   "gold_share_pct": 4.0,
+   "reserves_week": "2003-12-26",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2004,
+   "usd_avg": 45.33,
+   "usd_low": 43.39,
+   "usd_high": 46.46,
+   "usd_change_pct": -2.6,
+   "rate_days": 245,
+   "rate_part_year": false,
+   "reserves_end_bn": 131.2,
+   "fca_end_bn": 125.2,
+   "gold_end_bn": 4.6,
+   "gold_share_pct": 3.5,
+   "reserves_week": "2004-12-31",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2005,
+   "usd_avg": 44.11,
+   "usd_low": 43.3,
+   "usd_high": 46.33,
+   "usd_change_pct": -2.7,
+   "rate_days": 243,
+   "rate_part_year": false,
+   "reserves_end_bn": 137.2,
+   "fca_end_bn": 131.0,
+   "gold_end_bn": 5.3,
+   "gold_share_pct": 3.8,
+   "reserves_week": "2005-12-30",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2006,
+   "usd_avg": 45.33,
+   "usd_low": 44.07,
+   "usd_high": 46.95,
+   "usd_change_pct": 2.8,
+   "rate_days": 246,
+   "rate_part_year": false,
+   "reserves_end_bn": 177.3,
+   "fca_end_bn": 170.2,
+   "gold_end_bn": 6.5,
+   "gold_share_pct": 3.7,
+   "reserves_week": "2006-12-29",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2007,
+   "usd_avg": 41.29,
+   "usd_low": 39.27,
+   "usd_high": 44.61,
+   "usd_change_pct": -8.9,
+   "rate_days": 244,
+   "rate_part_year": false,
+   "reserves_end_bn": 275.6,
+   "fca_end_bn": 266.8,
+   "gold_end_bn": 8.4,
+   "gold_share_pct": 3.0,
+   "reserves_week": "2007-12-28",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2008,
+   "usd_avg": 43.42,
+   "usd_low": 39.27,
+   "usd_high": 50.52,
+   "usd_change_pct": 5.1,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 254.6,
+   "fca_end_bn": 245.9,
+   "gold_end_bn": 7.9,
+   "gold_share_pct": 3.1,
+   "reserves_week": "2008-12-26",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2009,
+   "usd_avg": 48.35,
+   "usd_low": 45.91,
+   "usd_high": 52.06,
+   "usd_change_pct": 11.4,
+   "rate_days": 237,
+   "rate_part_year": false,
+   "reserves_end_bn": 283.5,
+   "fca_end_bn": 258.7,
+   "gold_end_bn": 18.2,
+   "gold_share_pct": 6.4,
+   "reserves_week": "2009-12-25",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2010,
+   "usd_avg": 45.74,
+   "usd_low": 44.03,
+   "usd_high": 47.57,
+   "usd_change_pct": -5.4,
+   "rate_days": 246,
+   "rate_part_year": false,
+   "reserves_end_bn": 297.3,
+   "fca_end_bn": 267.8,
+   "gold_end_bn": 22.5,
+   "gold_share_pct": 7.6,
+   "reserves_week": "2010-12-31",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2011,
+   "usd_avg": 46.67,
+   "usd_low": 43.95,
+   "usd_high": 54.24,
+   "usd_change_pct": 2.0,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 296.7,
+   "fca_end_bn": 262.9,
+   "gold_end_bn": 26.6,
+   "gold_share_pct": 9.0,
+   "reserves_week": "2011-12-30",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2012,
+   "usd_avg": 53.49,
+   "usd_low": 48.68,
+   "usd_high": 57.22,
+   "usd_change_pct": 14.6,
+   "rate_days": 242,
+   "rate_part_year": false,
+   "reserves_end_bn": 296.6,
+   "fca_end_bn": 262.0,
+   "gold_end_bn": 27.8,
+   "gold_share_pct": 9.4,
+   "reserves_week": "2012-12-28",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2013,
+   "usd_avg": 58.63,
+   "usd_low": 52.97,
+   "usd_high": 68.36,
+   "usd_change_pct": 9.6,
+   "rate_days": 245,
+   "rate_part_year": false,
+   "reserves_end_bn": 295.7,
+   "fca_end_bn": 268.6,
+   "gold_end_bn": 20.6,
+   "gold_share_pct": 7.0,
+   "reserves_week": "2013-12-27",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2014,
+   "usd_avg": 61.03,
+   "usd_low": 58.43,
+   "usd_high": 63.75,
+   "usd_change_pct": 4.1,
+   "rate_days": 236,
+   "rate_part_year": false,
+   "reserves_end_bn": 319.7,
+   "fca_end_bn": 295.4,
+   "gold_end_bn": 19.0,
+   "gold_share_pct": 5.9,
+   "reserves_week": "2014-12-26",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2015,
+   "usd_avg": 64.15,
+   "usd_low": 61.41,
+   "usd_high": 67.04,
+   "usd_change_pct": 5.1,
+   "rate_days": 241,
+   "rate_part_year": false,
+   "reserves_end_bn": 352.0,
+   "fca_end_bn": 329.2,
+   "gold_end_bn": 17.5,
+   "gold_share_pct": 5.0,
+   "reserves_week": "2015-12-25",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2016,
+   "usd_avg": 67.21,
+   "usd_low": 66.18,
+   "usd_high": 68.78,
+   "usd_change_pct": 4.8,
+   "rate_days": 241,
+   "rate_part_year": false,
+   "reserves_end_bn": 360.3,
+   "fca_end_bn": 336.6,
+   "gold_end_bn": 20.0,
+   "gold_share_pct": 5.5,
+   "reserves_week": "2016-12-30",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2017,
+   "usd_avg": 65.12,
+   "usd_low": 63.63,
+   "usd_high": 68.23,
+   "usd_change_pct": -3.1,
+   "rate_days": 242,
+   "rate_part_year": false,
+   "reserves_end_bn": 409.4,
+   "fca_end_bn": 385.1,
+   "gold_end_bn": 20.7,
+   "gold_share_pct": 5.1,
+   "reserves_week": "2017-12-29",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2018,
+   "usd_avg": 68.36,
+   "usd_low": 63.35,
+   "usd_high": 74.39,
+   "usd_change_pct": 5.0,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 393.4,
+   "fca_end_bn": 368.1,
+   "gold_end_bn": 21.2,
+   "gold_share_pct": 5.4,
+   "reserves_week": "2018-12-28",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2019,
+   "usd_avg": 70.41,
+   "usd_low": 68.37,
+   "usd_high": 72.19,
+   "usd_change_pct": 3.0,
+   "rate_days": 242,
+   "rate_part_year": false,
+   "reserves_end_bn": 457.5,
+   "fca_end_bn": 424.9,
+   "gold_end_bn": 27.4,
+   "gold_share_pct": 6.0,
+   "reserves_week": "2019-12-27",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2020,
+   "usd_avg": 74.07,
+   "usd_low": 70.81,
+   "usd_high": 76.81,
+   "usd_change_pct": 5.2,
+   "rate_days": 243,
+   "rate_part_year": false,
+   "reserves_end_bn": 580.8,
+   "fca_end_bn": 537.5,
+   "gold_end_bn": 36.7,
+   "gold_share_pct": 6.3,
+   "reserves_week": "2020-12-25",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2021,
+   "usd_avg": 73.93,
+   "usd_low": 72.29,
+   "usd_high": 76.25,
+   "usd_change_pct": -0.2,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 633.6,
+   "fca_end_bn": 569.9,
+   "gold_end_bn": 39.4,
+   "gold_share_pct": 6.2,
+   "reserves_week": "2021-12-31",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2022,
+   "usd_avg": 78.65,
+   "usd_low": 73.93,
+   "usd_high": 83.2,
+   "usd_change_pct": 6.4,
+   "rate_days": 243,
+   "rate_part_year": false,
+   "reserves_end_bn": 562.9,
+   "fca_end_bn": 498.2,
+   "gold_end_bn": 41.3,
+   "gold_share_pct": 7.3,
+   "reserves_week": "2022-12-30",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2023,
+   "usd_avg": 82.61,
+   "usd_low": 81.22,
+   "usd_high": 83.39,
+   "usd_change_pct": 5.0,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 623.2,
+   "fca_end_bn": 551.6,
+   "gold_end_bn": 48.3,
+   "gold_share_pct": 7.8,
+   "reserves_week": "2023-12-29",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2024,
+   "usd_avg": 83.68,
+   "usd_low": 82.68,
+   "usd_high": 85.62,
+   "usd_change_pct": 1.3,
+   "rate_days": 240,
+   "rate_part_year": false,
+   "reserves_end_bn": 640.3,
+   "fca_end_bn": 551.9,
+   "gold_end_bn": 66.3,
+   "gold_share_pct": 10.3,
+   "reserves_week": "2024-12-27",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2025,
+   "usd_avg": 86.77,
+   "usd_low": 83.86,
+   "usd_high": 88.79,
+   "usd_change_pct": 3.7,
+   "rate_days": 210,
+   "rate_part_year": true,
+   "reserves_end_bn": 696.6,
+   "fca_end_bn": 569.8,
+   "gold_end_bn": 103.1,
+   "gold_share_pct": 14.8,
+   "reserves_week": "2025-12-26",
+   "reserves_part_year": false
+  },
+  {
+   "year": 2026,
+   "reserves_end_bn": 688.9,
+   "fca_end_bn": 563.5,
+   "gold_end_bn": 102.0,
+   "gold_share_pct": 14.8,
+   "reserves_week": "2026-05-15",
+   "reserves_part_year": true
+  }
+ ],
+ "import_cover": [
+  {
+   "fy": "2001-02",
+   "reserves_bn": 54.2,
+   "week": "2002-03-29",
+   "imports_bn": 50.75,
+   "months": 12.8
+  },
+  {
+   "fy": "2002-03",
+   "reserves_bn": 75.5,
+   "week": "2003-03-28",
+   "imports_bn": 60.19,
+   "months": 15.0
+  },
+  {
+   "fy": "2003-04",
+   "reserves_bn": 111.6,
+   "week": "2004-03-26",
+   "imports_bn": 78.25,
+   "months": 17.1
+  },
+  {
+   "fy": "2004-05",
+   "reserves_bn": 140.9,
+   "week": "2005-03-25",
+   "imports_bn": 111.74,
+   "months": 15.1
+  },
+  {
+   "fy": "2005-06",
+   "reserves_bn": 151.6,
+   "week": "2006-03-31",
+   "imports_bn": 147.88,
+   "months": 12.3
+  },
+  {
+   "fy": "2006-07",
+   "reserves_bn": 199.2,
+   "week": "2007-03-30",
+   "imports_bn": 185.74,
+   "months": 12.9
+  },
+  {
+   "fy": "2007-08",
+   "reserves_bn": 309.2,
+   "week": "2008-03-28",
+   "imports_bn": 250.52,
+   "months": 14.8
+  },
+  {
+   "fy": "2008-09",
+   "reserves_bn": 252.3,
+   "week": "2009-03-27",
+   "imports_bn": 303.7,
+   "months": 10.0
+  },
+  {
+   "fy": "2009-10",
+   "reserves_bn": 277.0,
+   "week": "2010-03-26",
+   "imports_bn": 288.37,
+   "months": 11.5
+  },
+  {
+   "fy": "2010-11",
+   "reserves_bn": 303.5,
+   "week": "2011-03-25",
+   "imports_bn": 369.77,
+   "months": 9.8
+  },
+  {
+   "fy": "2011-12",
+   "reserves_bn": 294.4,
+   "week": "2012-03-30",
+   "imports_bn": 489.32,
+   "months": 7.2
+  },
+  {
+   "fy": "2012-13",
+   "reserves_bn": 292.6,
+   "week": "2013-03-29",
+   "imports_bn": 490.74,
+   "months": 7.2
+  },
+  {
+   "fy": "2013-14",
+   "reserves_bn": 303.7,
+   "week": "2014-03-28",
+   "imports_bn": 450.21,
+   "months": 8.1
+  },
+  {
+   "fy": "2014-15",
+   "reserves_bn": 341.4,
+   "week": "2015-03-27",
+   "imports_bn": 448.03,
+   "months": 9.1
+  },
+  {
+   "fy": "2015-16",
+   "reserves_bn": 355.6,
+   "week": "2016-03-25",
+   "imports_bn": 381.01,
+   "months": 11.2
+  },
+  {
+   "fy": "2016-17",
+   "reserves_bn": 370.0,
+   "week": "2017-03-31",
+   "imports_bn": 384.36,
+   "months": 11.6
+  },
+  {
+   "fy": "2017-18",
+   "reserves_bn": 424.4,
+   "week": "2018-03-30",
+   "imports_bn": 464.71,
+   "months": 11.0
+  },
+  {
+   "fy": "2018-19",
+   "reserves_bn": 411.9,
+   "week": "2019-03-29",
+   "imports_bn": 514.05,
+   "months": 9.6
+  },
+  {
+   "fy": "2019-20",
+   "reserves_bn": 475.6,
+   "week": "2020-03-27",
+   "imports_bn": 474.71,
+   "months": 12.0
+  },
+  {
+   "fy": "2020-21",
+   "reserves_bn": 579.3,
+   "week": "2021-03-26",
+   "imports_bn": 394.44,
+   "months": 17.6
+  },
+  {
+   "fy": "2021-22",
+   "reserves_bn": 617.6,
+   "week": "2022-03-25",
+   "imports_bn": 613.05,
+   "months": 12.1
+  },
+  {
+   "fy": "2022-23",
+   "reserves_bn": 578.4,
+   "week": "2023-03-31",
+   "imports_bn": 715.97,
+   "months": 9.7
+  },
+  {
+   "fy": "2023-24",
+   "reserves_bn": 645.6,
+   "week": "2024-03-29",
+   "imports_bn": 673.99,
+   "months": 11.5
+  },
+  {
+   "fy": "2024-25",
+   "reserves_bn": 665.4,
+   "week": "2025-03-28",
+   "imports_bn": 720.24,
+   "months": 11.1
+  },
+  {
+   "fy": "2025-26",
+   "reserves_bn": 696.4,
+   "week": "2026-03-27",
+   "imports_bn": 771.83,
+   "months": 10.8
+  }
+ ],
+ "months": [
+  {
+   "year": 1998,
+   "month": 8,
+   "days": 3,
+   "usd": 42.5236,
+   "gbp": 69.9834,
+   "eur": null,
+   "jpy": 29.6341
+  },
+  {
+   "year": 1998,
+   "month": 9,
+   "days": 18,
+   "usd": 42.5178,
+   "gbp": 71.51,
+   "eur": null,
+   "jpy": 31.5014
+  },
+  {
+   "year": 1998,
+   "month": 10,
+   "days": 17,
+   "usd": 42.3318,
+   "gbp": 71.4773,
+   "eur": null,
+   "jpy": 35.0997
+  },
+  {
+   "year": 1998,
+   "month": 11,
+   "days": 20,
+   "usd": 42.3815,
+   "gbp": 70.4448,
+   "eur": null,
+   "jpy": 35.1596
+  },
+  {
+   "year": 1998,
+   "month": 12,
+   "days": 22,
+   "usd": 42.5493,
+   "gbp": 71.108,
+   "eur": null,
+   "jpy": 36.2835
+  },
+  {
+   "year": 1999,
+   "month": 1,
+   "days": 19,
+   "usd": 42.5066,
+   "gbp": 70.1321,
+   "eur": 49.3857,
+   "jpy": 37.5837
+  },
+  {
+   "year": 1999,
+   "month": 2,
+   "days": 18,
+   "usd": 42.4604,
+   "gbp": 69.3296,
+   "eur": 47.7387,
+   "jpy": 36.5888
+  },
+  {
+   "year": 1999,
+   "month": 3,
+   "days": 19,
+   "usd": 42.4474,
+   "gbp": 68.763,
+   "eur": 46.2362,
+   "jpy": 35.4736
+  },
+  {
+   "year": 1999,
+   "month": 4,
+   "days": 17,
+   "usd": 42.727,
+   "gbp": 68.7743,
+   "eur": 45.7882,
+   "jpy": 35.7007
+  },
+  {
+   "year": 1999,
+   "month": 5,
+   "days": 21,
+   "usd": 42.7709,
+   "gbp": 69.0604,
+   "eur": 45.4857,
+   "jpy": 35.1503
+  },
+  {
+   "year": 1999,
+   "month": 6,
+   "days": 22,
+   "usd": 43.1371,
+   "gbp": 68.8648,
+   "eur": 44.8048,
+   "jpy": 35.7264
+  },
+  {
+   "year": 1999,
+   "month": 7,
+   "days": 22,
+   "usd": 43.2864,
+   "gbp": 68.1267,
+   "eur": 44.8149,
+   "jpy": 36.1845
+  },
+  {
+   "year": 1999,
+   "month": 8,
+   "days": 22,
+   "usd": 43.4609,
+   "gbp": 69.8272,
+   "eur": 46.1127,
+   "jpy": 38.3398
+  },
+  {
+   "year": 1999,
+   "month": 9,
+   "days": 19,
+   "usd": 43.5375,
+   "gbp": 70.6564,
+   "eur": 45.7065,
+   "jpy": 40.6969
+  },
+  {
+   "year": 1999,
+   "month": 10,
+   "days": 20,
+   "usd": 43.4515,
+   "gbp": 72.0074,
+   "eur": 46.5365,
+   "jpy": 40.9719
+  },
+  {
+   "year": 1999,
+   "month": 11,
+   "days": 19,
+   "usd": 43.3981,
+   "gbp": 70.4784,
+   "eur": 44.926,
+   "jpy": 41.4086
+  },
+  {
+   "year": 1999,
+   "month": 12,
+   "days": 22,
+   "usd": 43.4845,
+   "gbp": 70.1786,
+   "eur": 44.0149,
+   "jpy": 42.3829
+  },
+  {
+   "year": 2000,
+   "month": 1,
+   "days": 20,
+   "usd": 43.5503,
+   "gbp": 71.4279,
+   "eur": 44.3055,
+   "jpy": 41.5035
+  },
+  {
+   "year": 2000,
+   "month": 2,
+   "days": 21,
+   "usd": 43.6124,
+   "gbp": 69.9236,
+   "eur": 42.9148,
+   "jpy": 39.8796
+  },
+  {
+   "year": 2000,
+   "month": 3,
+   "days": 21,
+   "usd": 43.5885,
+   "gbp": 68.9279,
+   "eur": 42.0762,
+   "jpy": 40.8674
+  },
+  {
+   "year": 2000,
+   "month": 4,
+   "days": 18,
+   "usd": 43.6403,
+   "gbp": 69.0687,
+   "eur": 41.3297,
+   "jpy": 41.4658
+  },
+  {
+   "year": 2000,
+   "month": 5,
+   "days": 21,
+   "usd": 43.985,
+   "gbp": 66.3753,
+   "eur": 39.9137,
+   "jpy": 40.6944
+  },
+  {
+   "year": 2000,
+   "month": 6,
+   "days": 21,
+   "usd": 44.691,
+   "gbp": 67.4674,
+   "eur": 42.4127,
+   "jpy": 42.0852
+  },
+  {
+   "year": 2000,
+   "month": 7,
+   "days": 20,
+   "usd": 44.7825,
+   "gbp": 67.5654,
+   "eur": 42.1196,
+   "jpy": 41.5585
+  },
+  {
+   "year": 2000,
+   "month": 8,
+   "days": 21,
+   "usd": 45.6881,
+   "gbp": 68.0383,
+   "eur": 41.3826,
+   "jpy": 42.3143
+  },
+  {
+   "year": 2000,
+   "month": 9,
+   "days": 20,
+   "usd": 45.889,
+   "gbp": 65.7595,
+   "eur": 39.9356,
+   "jpy": 42.976
+  },
+  {
+   "year": 2000,
+   "month": 10,
+   "days": 20,
+   "usd": 46.3475,
+   "gbp": 67.3368,
+   "eur": 39.6565,
+   "jpy": 42.7615
+  },
+  {
+   "year": 2000,
+   "month": 11,
+   "days": 22,
+   "usd": 46.7823,
+   "gbp": 66.7308,
+   "eur": 40.0314,
+   "jpy": 42.9709
+  },
+  {
+   "year": 2000,
+   "month": 12,
+   "days": 19,
+   "usd": 46.7505,
+   "gbp": 68.2782,
+   "eur": 41.8721,
+   "jpy": 41.7321
+  },
+  {
+   "year": 2001,
+   "month": 1,
+   "days": 22,
+   "usd": 46.5455,
+   "gbp": 68.9199,
+   "eur": 43.7554,
+   "jpy": 39.9086
+  },
+  {
+   "year": 2001,
+   "month": 2,
+   "days": 18,
+   "usd": 46.5189,
+   "gbp": 67.6904,
+   "eur": 42.9605,
+   "jpy": 40.0439
+  },
+  {
+   "year": 2001,
+   "month": 3,
+   "days": 20,
+   "usd": 46.6205,
+   "gbp": 67.3878,
+   "eur": 42.4473,
+   "jpy": 38.4575
+  },
+  {
+   "year": 2001,
+   "month": 4,
+   "days": 17,
+   "usd": 46.7865,
+   "gbp": 67.2198,
+   "eur": 41.828,
+   "jpy": 37.8994
+  },
+  {
+   "year": 2001,
+   "month": 5,
+   "days": 21,
+   "usd": 46.92,
+   "gbp": 66.9288,
+   "eur": 41.06,
+   "jpy": 38.5271
+  },
+  {
+   "year": 2001,
+   "month": 6,
+   "days": 20,
+   "usd": 47.0045,
+   "gbp": 65.8969,
+   "eur": 40.1683,
+   "jpy": 38.4255
+  },
+  {
+   "year": 2001,
+   "month": 7,
+   "days": 22,
+   "usd": 47.1418,
+   "gbp": 66.6507,
+   "eur": 40.5521,
+   "jpy": 37.8418
+  },
+  {
+   "year": 2001,
+   "month": 8,
+   "days": 20,
+   "usd": 47.127,
+   "gbp": 67.6727,
+   "eur": 42.3735,
+   "jpy": 38.714
+  },
+  {
+   "year": 2001,
+   "month": 9,
+   "days": 20,
+   "usd": 47.646,
+   "gbp": 69.6957,
+   "eur": 43.4138,
+   "jpy": 40.1175
+  },
+  {
+   "year": 2001,
+   "month": 10,
+   "days": 21,
+   "usd": 48.0205,
+   "gbp": 69.7365,
+   "eur": 43.5466,
+   "jpy": 39.6233
+  },
+  {
+   "year": 2001,
+   "month": 11,
+   "days": 19,
+   "usd": 47.9974,
+   "gbp": 69.029,
+   "eur": 42.6632,
+   "jpy": 39.2263
+  },
+  {
+   "year": 2001,
+   "month": 12,
+   "days": 19,
+   "usd": 47.9226,
+   "gbp": 68.9896,
+   "eur": 42.7541,
+   "jpy": 37.6105
+  },
+  {
+   "year": 2002,
+   "month": 1,
+   "days": 23,
+   "usd": 48.3152,
+   "gbp": 69.3817,
+   "eur": 42.7661,
+   "jpy": 36.4826
+  },
+  {
+   "year": 2002,
+   "month": 2,
+   "days": 20,
+   "usd": 48.6915,
+   "gbp": 69.2881,
+   "eur": 42.3625,
+   "jpy": 36.4565
+  },
+  {
+   "year": 2002,
+   "month": 3,
+   "days": 18,
+   "usd": 48.7394,
+   "gbp": 69.3582,
+   "eur": 42.7233,
+   "jpy": 37.1889
+  },
+  {
+   "year": 2002,
+   "month": 4,
+   "days": 20,
+   "usd": 48.9195,
+   "gbp": 70.5423,
+   "eur": 43.3,
+   "jpy": 37.383
+  },
+  {
+   "year": 2002,
+   "month": 5,
+   "days": 22,
+   "usd": 49.0,
+   "gbp": 71.5413,
+   "eur": 44.9341,
+   "jpy": 38.76
+  },
+  {
+   "year": 2002,
+   "month": 6,
+   "days": 20,
+   "usd": 48.9665,
+   "gbp": 72.5811,
+   "eur": 46.739,
+   "jpy": 39.6555
+  },
+  {
+   "year": 2002,
+   "month": 7,
+   "days": 23,
+   "usd": 48.7639,
+   "gbp": 75.8495,
+   "eur": 48.4235,
+   "jpy": 41.3183
+  },
+  {
+   "year": 2002,
+   "month": 8,
+   "days": 21,
+   "usd": 48.5867,
+   "gbp": 74.7359,
+   "eur": 47.5195,
+   "jpy": 40.811
+  },
+  {
+   "year": 2002,
+   "month": 9,
+   "days": 19,
+   "usd": 48.4416,
+   "gbp": 75.3023,
+   "eur": 47.4895,
+   "jpy": 40.1326
+  },
+  {
+   "year": 2002,
+   "month": 10,
+   "days": 21,
+   "usd": 48.3729,
+   "gbp": 75.3335,
+   "eur": 47.4524,
+   "jpy": 39.05
+  },
+  {
+   "year": 2002,
+   "month": 11,
+   "days": 19,
+   "usd": 48.2553,
+   "gbp": 75.8737,
+   "eur": 48.3132,
+   "jpy": 39.71
+  },
+  {
+   "year": 2002,
+   "month": 12,
+   "days": 21,
+   "usd": 48.14,
+   "gbp": 76.3267,
+   "eur": 49.0414,
+   "jpy": 39.4619
+  },
+  {
+   "year": 2003,
+   "month": 1,
+   "days": 23,
+   "usd": 47.9326,
+   "gbp": 77.4828,
+   "eur": 50.883,
+   "jpy": 40.3609
+  },
+  {
+   "year": 2003,
+   "month": 2,
+   "days": 19,
+   "usd": 47.7358,
+   "gbp": 76.915,
+   "eur": 51.4289,
+   "jpy": 40.0095
+  },
+  {
+   "year": 2003,
+   "month": 3,
+   "days": 19,
+   "usd": 47.6411,
+   "gbp": 75.4309,
+   "eur": 51.5005,
+   "jpy": 40.1653
+  },
+  {
+   "year": 2003,
+   "month": 4,
+   "days": 16,
+   "usd": 47.3775,
+   "gbp": 74.6118,
+   "eur": 51.5294,
+   "jpy": 39.5087
+  },
+  {
+   "year": 2003,
+   "month": 5,
+   "days": 19,
+   "usd": 47.0832,
+   "gbp": 76.4185,
+   "eur": 54.5163,
+   "jpy": 40.1153
+  },
+  {
+   "year": 2003,
+   "month": 6,
+   "days": 21,
+   "usd": 46.709,
+   "gbp": 77.5298,
+   "eur": 54.5362,
+   "jpy": 39.4838
+  },
+  {
+   "year": 2003,
+   "month": 7,
+   "days": 23,
+   "usd": 46.2296,
+   "gbp": 75.1268,
+   "eur": 52.5996,
+   "jpy": 38.9591
+  },
+  {
+   "year": 2003,
+   "month": 8,
+   "days": 20,
+   "usd": 45.9355,
+   "gbp": 73.2217,
+   "eur": 51.1985,
+   "jpy": 38.668
+  },
+  {
+   "year": 2003,
+   "month": 9,
+   "days": 21,
+   "usd": 45.8505,
+   "gbp": 73.7109,
+   "eur": 51.3819,
+   "jpy": 39.7719
+  },
+  {
+   "year": 2003,
+   "month": 10,
+   "days": 22,
+   "usd": 45.3905,
+   "gbp": 76.1027,
+   "eur": 53.0955,
+   "jpy": 41.4609
+  },
+  {
+   "year": 2003,
+   "month": 11,
+   "days": 19,
+   "usd": 45.52,
+   "gbp": 76.8869,
+   "eur": 53.2553,
+   "jpy": 41.6847
+  },
+  {
+   "year": 2003,
+   "month": 12,
+   "days": 22,
+   "usd": 45.5909,
+   "gbp": 79.7606,
+   "eur": 55.9609,
+   "jpy": 42.2968
+  },
+  {
+   "year": 2004,
+   "month": 1,
+   "days": 21,
+   "usd": 45.4567,
+   "gbp": 82.6951,
+   "eur": 57.331,
+   "jpy": 42.6843
+  },
+  {
+   "year": 2004,
+   "month": 2,
+   "days": 18,
+   "usd": 45.2717,
+   "gbp": 84.5294,
+   "eur": 57.2189,
+   "jpy": 42.4639
+  },
+  {
+   "year": 2004,
+   "month": 3,
+   "days": 21,
+   "usd": 45.0148,
+   "gbp": 82.2813,
+   "eur": 55.2395,
+   "jpy": 41.4076
+  },
+  {
+   "year": 2004,
+   "month": 4,
+   "days": 18,
+   "usd": 43.9333,
+   "gbp": 79.239,
+   "eur": 52.6544,
+   "jpy": 40.8089
+  },
+  {
+   "year": 2004,
+   "month": 5,
+   "days": 20,
+   "usd": 45.258,
+   "gbp": 80.9003,
+   "eur": 54.3465,
+   "jpy": 40.375
+  },
+  {
+   "year": 2004,
+   "month": 6,
+   "days": 22,
+   "usd": 45.5159,
+   "gbp": 83.2464,
+   "eur": 55.2568,
+   "jpy": 41.6082
+  },
+  {
+   "year": 2004,
+   "month": 7,
+   "days": 22,
+   "usd": 46.0436,
+   "gbp": 84.8527,
+   "eur": 56.4973,
+   "jpy": 42.1168
+  },
+  {
+   "year": 2004,
+   "month": 8,
+   "days": 21,
+   "usd": 46.3424,
+   "gbp": 84.3387,
+   "eur": 56.4262,
+   "jpy": 41.959
+  },
+  {
+   "year": 2004,
+   "month": 9,
+   "days": 21,
+   "usd": 46.0981,
+   "gbp": 82.6157,
+   "eur": 56.2667,
+   "jpy": 41.921
+  },
+  {
+   "year": 2004,
+   "month": 10,
+   "days": 19,
+   "usd": 45.7837,
+   "gbp": 82.6939,
+   "eur": 57.1874,
+   "jpy": 42.0142
+  },
+  {
+   "year": 2004,
+   "month": 11,
+   "days": 19,
+   "usd": 45.1268,
+   "gbp": 83.7583,
+   "eur": 58.5032,
+   "jpy": 43.0205
+  },
+  {
+   "year": 2004,
+   "month": 12,
+   "days": 23,
+   "usd": 43.9804,
+   "gbp": 84.8421,
+   "eur": 58.9474,
+   "jpy": 42.3822
+  },
+  {
+   "year": 2005,
+   "month": 1,
+   "days": 19,
+   "usd": 43.7568,
+   "gbp": 82.2766,
+   "eur": 57.5174,
+   "jpy": 42.3732
+  },
+  {
+   "year": 2005,
+   "month": 2,
+   "days": 20,
+   "usd": 43.677,
+   "gbp": 82.4124,
+   "eur": 56.8625,
+   "jpy": 41.636
+  },
+  {
+   "year": 2005,
+   "month": 3,
+   "days": 21,
+   "usd": 43.69,
+   "gbp": 83.243,
+   "eur": 57.6524,
+   "jpy": 41.5157
+  },
+  {
+   "year": 2005,
+   "month": 4,
+   "days": 17,
+   "usd": 43.7412,
+   "gbp": 82.9125,
+   "eur": 56.6112,
+   "jpy": 40.7871
+  },
+  {
+   "year": 2005,
+   "month": 5,
+   "days": 21,
+   "usd": 43.4914,
+   "gbp": 80.8203,
+   "eur": 55.259,
+   "jpy": 40.8086
+  },
+  {
+   "year": 2005,
+   "month": 6,
+   "days": 22,
+   "usd": 43.5859,
+   "gbp": 79.3036,
+   "eur": 53.0314,
+   "jpy": 40.1286
+  },
+  {
+   "year": 2005,
+   "month": 7,
+   "days": 19,
+   "usd": 43.5374,
+   "gbp": 76.36,
+   "eur": 52.4568,
+   "jpy": 38.8147
+  },
+  {
+   "year": 2005,
+   "month": 8,
+   "days": 22,
+   "usd": 43.6259,
+   "gbp": 78.1523,
+   "eur": 53.5995,
+   "jpy": 39.395
+  },
+  {
+   "year": 2005,
+   "month": 9,
+   "days": 20,
+   "usd": 43.9165,
+   "gbp": 79.482,
+   "eur": 53.828,
+   "jpy": 39.553
+  },
+  {
+   "year": 2005,
+   "month": 10,
+   "days": 20,
+   "usd": 44.8225,
+   "gbp": 79.0885,
+   "eur": 53.907,
+   "jpy": 39.0455
+  },
+  {
+   "year": 2005,
+   "month": 11,
+   "days": 20,
+   "usd": 45.7285,
+   "gbp": 79.3215,
+   "eur": 53.929,
+   "jpy": 38.6115
+  },
+  {
+   "year": 2005,
+   "month": 12,
+   "days": 22,
+   "usd": 45.6455,
+   "gbp": 79.7005,
+   "eur": 54.1259,
+   "jpy": 38.5123
+  },
+  {
+   "year": 2006,
+   "month": 1,
+   "days": 20,
+   "usd": 44.3985,
+   "gbp": 78.2685,
+   "eur": 53.7475,
+   "jpy": 38.4225
+  },
+  {
+   "year": 2006,
+   "month": 2,
+   "days": 19,
+   "usd": 44.3311,
+   "gbp": 77.5574,
+   "eur": 52.9963,
+   "jpy": 37.6384
+  },
+  {
+   "year": 2006,
+   "month": 3,
+   "days": 21,
+   "usd": 44.4819,
+   "gbp": 77.6229,
+   "eur": 53.4614,
+   "jpy": 37.929
+  },
+  {
+   "year": 2006,
+   "month": 4,
+   "days": 17,
+   "usd": 44.9494,
+   "gbp": 79.3918,
+   "eur": 55.1571,
+   "jpy": 38.4441
+  },
+  {
+   "year": 2006,
+   "month": 5,
+   "days": 22,
+   "usd": 45.4091,
+   "gbp": 84.8327,
+   "eur": 57.9509,
+   "jpy": 40.6427
+  },
+  {
+   "year": 2006,
+   "month": 6,
+   "days": 22,
+   "usd": 46.0555,
+   "gbp": 84.9532,
+   "eur": 58.34,
+   "jpy": 40.2105
+  },
+  {
+   "year": 2006,
+   "month": 7,
+   "days": 21,
+   "usd": 46.4562,
+   "gbp": 85.6595,
+   "eur": 58.9576,
+   "jpy": 40.18
+  },
+  {
+   "year": 2006,
+   "month": 8,
+   "days": 22,
+   "usd": 46.5391,
+   "gbp": 88.0468,
+   "eur": 59.6191,
+   "jpy": 40.1645
+  },
+  {
+   "year": 2006,
+   "month": 9,
+   "days": 21,
+   "usd": 46.121,
+   "gbp": 87.0952,
+   "eur": 58.7576,
+   "jpy": 39.4
+  },
+  {
+   "year": 2006,
+   "month": 10,
+   "days": 19,
+   "usd": 45.4684,
+   "gbp": 85.2753,
+   "eur": 57.3879,
+   "jpy": 38.3405
+  },
+  {
+   "year": 2006,
+   "month": 11,
+   "days": 22,
+   "usd": 44.8505,
+   "gbp": 85.6859,
+   "eur": 57.745,
+   "jpy": 38.2455
+  },
+  {
+   "year": 2006,
+   "month": 12,
+   "days": 20,
+   "usd": 44.6345,
+   "gbp": 87.698,
+   "eur": 58.9865,
+   "jpy": 38.1
+  },
+  {
+   "year": 2007,
+   "month": 1,
+   "days": 20,
+   "usd": 44.333,
+   "gbp": 86.7785,
+   "eur": 57.674,
+   "jpy": 36.891
+  },
+  {
+   "year": 2007,
+   "month": 2,
+   "days": 18,
+   "usd": 44.1606,
+   "gbp": 86.5144,
+   "eur": 57.7422,
+   "jpy": 36.6211
+  },
+  {
+   "year": 2007,
+   "month": 3,
+   "days": 20,
+   "usd": 44.0255,
+   "gbp": 85.668,
+   "eur": 58.2645,
+   "jpy": 37.543
+  },
+  {
+   "year": 2007,
+   "month": 4,
+   "days": 19,
+   "usd": 42.1511,
+   "gbp": 83.8316,
+   "eur": 57.0116,
+   "jpy": 35.4605
+  },
+  {
+   "year": 2007,
+   "month": 5,
+   "days": 21,
+   "usd": 40.7795,
+   "gbp": 80.8938,
+   "eur": 55.1129,
+   "jpy": 33.7681
+  },
+  {
+   "year": 2007,
+   "month": 6,
+   "days": 21,
+   "usd": 40.7719,
+   "gbp": 80.9829,
+   "eur": 54.711,
+   "jpy": 33.2524
+  },
+  {
+   "year": 2007,
+   "month": 7,
+   "days": 22,
+   "usd": 40.4164,
+   "gbp": 82.18,
+   "eur": 55.4295,
+   "jpy": 33.2032
+  },
+  {
+   "year": 2007,
+   "month": 8,
+   "days": 21,
+   "usd": 40.8176,
+   "gbp": 82.1238,
+   "eur": 55.6448,
+   "jpy": 34.9605
+  },
+  {
+   "year": 2007,
+   "month": 9,
+   "days": 20,
+   "usd": 40.34,
+   "gbp": 81.378,
+   "eur": 56.021,
+   "jpy": 35.076
+  },
+  {
+   "year": 2007,
+   "month": 10,
+   "days": 22,
+   "usd": 39.5132,
+   "gbp": 80.725,
+   "eur": 56.2159,
+   "jpy": 34.1136
+  },
+  {
+   "year": 2007,
+   "month": 11,
+   "days": 21,
+   "usd": 39.44,
+   "gbp": 81.7062,
+   "eur": 57.9176,
+   "jpy": 35.5443
+  },
+  {
+   "year": 2007,
+   "month": 12,
+   "days": 19,
+   "usd": 39.44,
+   "gbp": 79.7747,
+   "eur": 57.5011,
+   "jpy": 35.1521
+  },
+  {
+   "year": 2008,
+   "month": 1,
+   "days": 23,
+   "usd": 39.3748,
+   "gbp": 77.54,
+   "eur": 57.917,
+   "jpy": 36.4535
+  },
+  {
+   "year": 2008,
+   "month": 2,
+   "days": 21,
+   "usd": 39.7295,
+   "gbp": 78.041,
+   "eur": 58.59,
+   "jpy": 37.0786
+  },
+  {
+   "year": 2008,
+   "month": 3,
+   "days": 18,
+   "usd": 40.3567,
+   "gbp": 80.86,
+   "eur": 62.6428,
+   "jpy": 40.0906
+  },
+  {
+   "year": 2008,
+   "month": 4,
+   "days": 18,
+   "usd": 40.0278,
+   "gbp": 79.2511,
+   "eur": 63.0028,
+   "jpy": 38.9317
+  },
+  {
+   "year": 2008,
+   "month": 5,
+   "days": 20,
+   "usd": 42.1255,
+   "gbp": 82.759,
+   "eur": 65.5315,
+   "jpy": 40.409
+  },
+  {
+   "year": 2008,
+   "month": 6,
+   "days": 21,
+   "usd": 42.82,
+   "gbp": 84.1276,
+   "eur": 66.6062,
+   "jpy": 40.0538
+  },
+  {
+   "year": 2008,
+   "month": 7,
+   "days": 23,
+   "usd": 42.8365,
+   "gbp": 85.1652,
+   "eur": 67.5661,
+   "jpy": 40.1422
+  },
+  {
+   "year": 2008,
+   "month": 8,
+   "days": 19,
+   "usd": 42.9389,
+   "gbp": 81.33,
+   "eur": 64.4647,
+   "jpy": 39.3368
+  },
+  {
+   "year": 2008,
+   "month": 9,
+   "days": 20,
+   "usd": 45.564,
+   "gbp": 82.0925,
+   "eur": 65.5485,
+   "jpy": 42.741
+  },
+  {
+   "year": 2008,
+   "month": 10,
+   "days": 18,
+   "usd": 48.6422,
+   "gbp": 82.5572,
+   "eur": 64.8128,
+   "jpy": 48.5906
+  },
+  {
+   "year": 2008,
+   "month": 11,
+   "days": 18,
+   "usd": 49.0033,
+   "gbp": 75.2533,
+   "eur": 62.3578,
+   "jpy": 50.4922
+  },
+  {
+   "year": 2008,
+   "month": 12,
+   "days": 21,
+   "usd": 48.6419,
+   "gbp": 72.6111,
+   "eur": 65.7033,
+   "jpy": 53.3429
+  },
+  {
+   "year": 2009,
+   "month": 1,
+   "days": 20,
+   "usd": 48.8345,
+   "gbp": 70.7537,
+   "eur": 65.0885,
+   "jpy": 54.013
+  },
+  {
+   "year": 2009,
+   "month": 2,
+   "days": 18,
+   "usd": 49.2222,
+   "gbp": 70.9139,
+   "eur": 62.97,
+   "jpy": 53.3817
+  },
+  {
+   "year": 2009,
+   "month": 3,
+   "days": 19,
+   "usd": 51.2316,
+   "gbp": 72.9241,
+   "eur": 66.9095,
+   "jpy": 52.5079
+  },
+  {
+   "year": 2009,
+   "month": 4,
+   "days": 16,
+   "usd": 50.0619,
+   "gbp": 73.6133,
+   "eur": 65.8519,
+   "jpy": 50.8212
+  },
+  {
+   "year": 2009,
+   "month": 5,
+   "days": 20,
+   "usd": 48.534,
+   "gbp": 74.8288,
+   "eur": 66.1895,
+   "jpy": 50.2315
+  },
+  {
+   "year": 2009,
+   "month": 6,
+   "days": 22,
+   "usd": 47.7736,
+   "gbp": 78.1762,
+   "eur": 67.0,
+   "jpy": 49.4795
+  },
+  {
+   "year": 2009,
+   "month": 7,
+   "days": 23,
+   "usd": 48.4765,
+   "gbp": 79.3417,
+   "eur": 68.2517,
+   "jpy": 51.3313
+  },
+  {
+   "year": 2009,
+   "month": 8,
+   "days": 20,
+   "usd": 48.337,
+   "gbp": 79.9526,
+   "eur": 68.951,
+   "jpy": 50.9615
+  },
+  {
+   "year": 2009,
+   "month": 9,
+   "days": 19,
+   "usd": 48.4389,
+   "gbp": 79.3562,
+   "eur": 70.47,
+   "jpy": 52.8779
+  },
+  {
+   "year": 2009,
+   "month": 10,
+   "days": 19,
+   "usd": 46.7211,
+   "gbp": 75.7343,
+   "eur": 69.2858,
+   "jpy": 51.7621
+  },
+  {
+   "year": 2009,
+   "month": 11,
+   "days": 20,
+   "usd": 46.569,
+   "gbp": 77.3585,
+   "eur": 69.5225,
+   "jpy": 52.276
+  },
+  {
+   "year": 2009,
+   "month": 12,
+   "days": 21,
+   "usd": 46.63,
+   "gbp": 75.7826,
+   "eur": 68.1786,
+   "jpy": 52.0452
+  },
+  {
+   "year": 2010,
+   "month": 1,
+   "days": 20,
+   "usd": 45.963,
+   "gbp": 74.3128,
+   "eur": 65.7125,
+   "jpy": 50.313
+  },
+  {
+   "year": 2010,
+   "month": 2,
+   "days": 19,
+   "usd": 46.3258,
+   "gbp": 72.4788,
+   "eur": 63.4189,
+   "jpy": 51.3132
+  },
+  {
+   "year": 2010,
+   "month": 3,
+   "days": 20,
+   "usd": 45.498,
+   "gbp": 68.4652,
+   "eur": 61.764,
+   "jpy": 50.209
+  },
+  {
+   "year": 2010,
+   "month": 4,
+   "days": 19,
+   "usd": 44.4989,
+   "gbp": 68.1824,
+   "eur": 59.6584,
+   "jpy": 47.6274
+  },
+  {
+   "year": 2010,
+   "month": 5,
+   "days": 20,
+   "usd": 45.8045,
+   "gbp": 67.2112,
+   "eur": 57.653,
+   "jpy": 49.6845
+  },
+  {
+   "year": 2010,
+   "month": 6,
+   "days": 22,
+   "usd": 46.5645,
+   "gbp": 68.6895,
+   "eur": 56.8964,
+   "jpy": 51.2391
+  },
+  {
+   "year": 2010,
+   "month": 7,
+   "days": 22,
+   "usd": 46.8364,
+   "gbp": 71.5209,
+   "eur": 59.7605,
+   "jpy": 53.4414
+  },
+  {
+   "year": 2010,
+   "month": 8,
+   "days": 21,
+   "usd": 46.5671,
+   "gbp": 72.9709,
+   "eur": 60.1324,
+   "jpy": 54.5081
+  },
+  {
+   "year": 2010,
+   "month": 9,
+   "days": 20,
+   "usd": 46.059,
+   "gbp": 71.678,
+   "eur": 60.076,
+   "jpy": 54.5355
+  },
+  {
+   "year": 2010,
+   "month": 10,
+   "days": 21,
+   "usd": 44.4119,
+   "gbp": 70.3823,
+   "eur": 61.71,
+   "jpy": 54.2876
+  },
+  {
+   "year": 2010,
+   "month": 11,
+   "days": 20,
+   "usd": 45.0165,
+   "gbp": 71.8465,
+   "eur": 61.485,
+   "jpy": 54.5935
+  },
+  {
+   "year": 2010,
+   "month": 12,
+   "days": 22,
+   "usd": 45.1591,
+   "gbp": 70.4664,
+   "eur": 59.6832,
+   "jpy": 54.2468
+  },
+  {
+   "year": 2011,
+   "month": 1,
+   "days": 20,
+   "usd": 45.3945,
+   "gbp": 71.5393,
+   "eur": 60.5315,
+   "jpy": 54.9655
+  },
+  {
+   "year": 2011,
+   "month": 2,
+   "days": 19,
+   "usd": 45.4368,
+   "gbp": 73.2942,
+   "eur": 62.0879,
+   "jpy": 55.0595
+  },
+  {
+   "year": 2011,
+   "month": 3,
+   "days": 22,
+   "usd": 44.9895,
+   "gbp": 72.7033,
+   "eur": 63.0314,
+   "jpy": 55.0232
+  },
+  {
+   "year": 2011,
+   "month": 4,
+   "days": 16,
+   "usd": 44.3681,
+   "gbp": 72.7215,
+   "eur": 64.2269,
+   "jpy": 53.3356
+  },
+  {
+   "year": 2011,
+   "month": 5,
+   "days": 21,
+   "usd": 44.9048,
+   "gbp": 73.431,
+   "eur": 64.4829,
+   "jpy": 55.3462
+  },
+  {
+   "year": 2011,
+   "month": 6,
+   "days": 22,
+   "usd": 44.8518,
+   "gbp": 72.7846,
+   "eur": 64.5373,
+   "jpy": 55.7182
+  },
+  {
+   "year": 2011,
+   "month": 7,
+   "days": 21,
+   "usd": 44.4159,
+   "gbp": 71.6372,
+   "eur": 63.4638,
+   "jpy": 55.9457
+  },
+  {
+   "year": 2011,
+   "month": 8,
+   "days": 20,
+   "usd": 45.2785,
+   "gbp": 74.0986,
+   "eur": 64.9367,
+   "jpy": 58.6815
+  },
+  {
+   "year": 2011,
+   "month": 9,
+   "days": 20,
+   "usd": 47.638,
+   "gbp": 75.1391,
+   "eur": 65.5019,
+   "jpy": 62.066
+  },
+  {
+   "year": 2011,
+   "month": 10,
+   "days": 18,
+   "usd": 49.2569,
+   "gbp": 77.4838,
+   "eur": 67.4731,
+   "jpy": 64.1167
+  },
+  {
+   "year": 2011,
+   "month": 11,
+   "days": 20,
+   "usd": 50.8433,
+   "gbp": 80.2699,
+   "eur": 68.8982,
+   "jpy": 65.6215
+  },
+  {
+   "year": 2011,
+   "month": 12,
+   "days": 21,
+   "usd": 52.6678,
+   "gbp": 82.1171,
+   "eur": 69.3126,
+   "jpy": 67.6681
+  },
+  {
+   "year": 2012,
+   "month": 1,
+   "days": 21,
+   "usd": 51.3461,
+   "gbp": 79.617,
+   "eur": 66.2137,
+   "jpy": 66.7895
+  },
+  {
+   "year": 2012,
+   "month": 2,
+   "days": 19,
+   "usd": 49.1635,
+   "gbp": 77.6228,
+   "eur": 65.0936,
+   "jpy": 62.7432
+  },
+  {
+   "year": 2012,
+   "month": 3,
+   "days": 20,
+   "usd": 50.323,
+   "gbp": 79.6491,
+   "eur": 66.5269,
+   "jpy": 61.0455
+  },
+  {
+   "year": 2012,
+   "month": 4,
+   "days": 18,
+   "usd": 51.8029,
+   "gbp": 82.9414,
+   "eur": 68.1617,
+   "jpy": 63.8139
+  },
+  {
+   "year": 2012,
+   "month": 5,
+   "days": 22,
+   "usd": 54.4735,
+   "gbp": 86.7202,
+   "eur": 69.6991,
+   "jpy": 68.3286
+  },
+  {
+   "year": 2012,
+   "month": 6,
+   "days": 21,
+   "usd": 56.0302,
+   "gbp": 87.1349,
+   "eur": 70.3087,
+   "jpy": 70.6743
+  },
+  {
+   "year": 2012,
+   "month": 7,
+   "days": 22,
+   "usd": 55.4948,
+   "gbp": 86.5173,
+   "eur": 68.252,
+   "jpy": 70.2809
+  },
+  {
+   "year": 2012,
+   "month": 8,
+   "days": 21,
+   "usd": 55.5598,
+   "gbp": 87.2492,
+   "eur": 68.875,
+   "jpy": 70.6814
+  },
+  {
+   "year": 2012,
+   "month": 9,
+   "days": 19,
+   "usd": 54.6055,
+   "gbp": 87.8663,
+   "eur": 70.1263,
+   "jpy": 69.9084
+  },
+  {
+   "year": 2012,
+   "month": 10,
+   "days": 20,
+   "usd": 53.0239,
+   "gbp": 85.2127,
+   "eur": 68.7522,
+   "jpy": 67.2305
+  },
+  {
+   "year": 2012,
+   "month": 11,
+   "days": 19,
+   "usd": 54.7758,
+   "gbp": 87.5369,
+   "eur": 70.3665,
+   "jpy": 67.6037
+  },
+  {
+   "year": 2012,
+   "month": 12,
+   "days": 20,
+   "usd": 54.6478,
+   "gbp": 88.191,
+   "eur": 71.6555,
+   "jpy": 65.2805
+  },
+  {
+   "year": 2013,
+   "month": 1,
+   "days": 22,
+   "usd": 54.3168,
+   "gbp": 86.8899,
+   "eur": 72.1286,
+   "jpy": 61.18
+  },
+  {
+   "year": 2013,
+   "month": 2,
+   "days": 19,
+   "usd": 53.7737,
+   "gbp": 83.351,
+   "eur": 71.8743,
+   "jpy": 57.8037
+  },
+  {
+   "year": 2013,
+   "month": 3,
+   "days": 19,
+   "usd": 54.4046,
+   "gbp": 82.019,
+   "eur": 70.5951,
+   "jpy": 57.4426
+  },
+  {
+   "year": 2013,
+   "month": 4,
+   "days": 18,
+   "usd": 54.3757,
+   "gbp": 83.2005,
+   "eur": 70.7652,
+   "jpy": 55.7067
+  },
+  {
+   "year": 2013,
+   "month": 5,
+   "days": 22,
+   "usd": 55.0108,
+   "gbp": 84.1087,
+   "eur": 71.3803,
+   "jpy": 54.5105
+  },
+  {
+   "year": 2013,
+   "month": 6,
+   "days": 21,
+   "usd": 58.4609,
+   "gbp": 90.5369,
+   "eur": 77.1235,
+   "jpy": 60.0224
+  },
+  {
+   "year": 2013,
+   "month": 7,
+   "days": 23,
+   "usd": 59.7902,
+   "gbp": 90.7811,
+   "eur": 78.2135,
+   "jpy": 60.0439
+  },
+  {
+   "year": 2013,
+   "month": 8,
+   "days": 20,
+   "usd": 63.2088,
+   "gbp": 97.8657,
+   "eur": 84.1814,
+   "jpy": 64.571
+  },
+  {
+   "year": 2013,
+   "month": 9,
+   "days": 20,
+   "usd": 63.7521,
+   "gbp": 101.0967,
+   "eur": 85.119,
+   "jpy": 64.267
+  },
+  {
+   "year": 2013,
+   "month": 10,
+   "days": 21,
+   "usd": 61.6156,
+   "gbp": 99.2048,
+   "eur": 84.1044,
+   "jpy": 62.9957
+  },
+  {
+   "year": 2013,
+   "month": 11,
+   "days": 19,
+   "usd": 62.633,
+   "gbp": 100.878,
+   "eur": 84.5334,
+   "jpy": 62.6268
+  },
+  {
+   "year": 2013,
+   "month": 12,
+   "days": 21,
+   "usd": 61.9103,
+   "gbp": 101.3961,
+   "eur": 84.8162,
+   "jpy": 59.8338
+  },
+  {
+   "year": 2014,
+   "month": 1,
+   "days": 22,
+   "usd": 62.076,
+   "gbp": 102.2901,
+   "eur": 84.5957,
+   "jpy": 59.66
+  },
+  {
+   "year": 2014,
+   "month": 2,
+   "days": 18,
+   "usd": 62.254,
+   "gbp": 102.9724,
+   "eur": 84.9656,
+   "jpy": 61.0194
+  },
+  {
+   "year": 2014,
+   "month": 3,
+   "days": 19,
+   "usd": 61.014,
+   "gbp": 101.4083,
+   "eur": 84.3621,
+   "jpy": 59.6458
+  },
+  {
+   "year": 2014,
+   "month": 4,
+   "days": 17,
+   "usd": 60.3566,
+   "gbp": 101.0794,
+   "eur": 83.3495,
+   "jpy": 58.8553
+  },
+  {
+   "year": 2014,
+   "month": 5,
+   "days": 20,
+   "usd": 59.305,
+   "gbp": 99.9398,
+   "eur": 81.4886,
+   "jpy": 58.278
+  },
+  {
+   "year": 2014,
+   "month": 6,
+   "days": 21,
+   "usd": 59.7307,
+   "gbp": 100.9836,
+   "eur": 81.241,
+   "jpy": 58.5348
+  },
+  {
+   "year": 2014,
+   "month": 7,
+   "days": 22,
+   "usd": 60.0586,
+   "gbp": 102.622,
+   "eur": 81.3943,
+   "jpy": 59.0668
+  },
+  {
+   "year": 2014,
+   "month": 8,
+   "days": 18,
+   "usd": 60.8952,
+   "gbp": 101.8085,
+   "eur": 81.1423,
+   "jpy": 59.1667
+  },
+  {
+   "year": 2014,
+   "month": 9,
+   "days": 22,
+   "usd": 60.8649,
+   "gbp": 99.3131,
+   "eur": 78.6014,
+   "jpy": 56.7655
+  },
+  {
+   "year": 2014,
+   "month": 10,
+   "days": 17,
+   "usd": 61.342,
+   "gbp": 98.7168,
+   "eur": 77.9117,
+   "jpy": 56.8665
+  },
+  {
+   "year": 2014,
+   "month": 11,
+   "days": 18,
+   "usd": 61.7042,
+   "gbp": 97.2826,
+   "eur": 76.9857,
+   "jpy": 53.0489
+  },
+  {
+   "year": 2014,
+   "month": 12,
+   "days": 22,
+   "usd": 62.7529,
+   "gbp": 98.1115,
+   "eur": 77.3553,
+   "jpy": 52.5955
+  },
+  {
+   "year": 2015,
+   "month": 1,
+   "days": 21,
+   "usd": 62.2259,
+   "gbp": 94.4827,
+   "eur": 72.6843,
+   "jpy": 52.5243
+  },
+  {
+   "year": 2015,
+   "month": 2,
+   "days": 18,
+   "usd": 62.0376,
+   "gbp": 95.0079,
+   "eur": 70.4671,
+   "jpy": 52.3272
+  },
+  {
+   "year": 2015,
+   "month": 3,
+   "days": 21,
+   "usd": 62.4498,
+   "gbp": 93.529,
+   "eur": 67.6303,
+   "jpy": 51.8905
+  },
+  {
+   "year": 2015,
+   "month": 4,
+   "days": 18,
+   "usd": 62.7532,
+   "gbp": 93.9083,
+   "eur": 67.7934,
+   "jpy": 52.5306
+  },
+  {
+   "year": 2015,
+   "month": 5,
+   "days": 19,
+   "usd": 63.8003,
+   "gbp": 98.8205,
+   "eur": 71.2135,
+   "jpy": 52.8268
+  },
+  {
+   "year": 2015,
+   "month": 6,
+   "days": 22,
+   "usd": 63.8607,
+   "gbp": 99.362,
+   "eur": 71.5874,
+   "jpy": 51.6473
+  },
+  {
+   "year": 2015,
+   "month": 7,
+   "days": 23,
+   "usd": 63.635,
+   "gbp": 99.0771,
+   "eur": 70.0292,
+   "jpy": 51.6143
+  },
+  {
+   "year": 2015,
+   "month": 8,
+   "days": 20,
+   "usd": 65.0723,
+   "gbp": 101.487,
+   "eur": 72.5145,
+   "jpy": 52.869
+  },
+  {
+   "year": 2015,
+   "month": 9,
+   "days": 20,
+   "usd": 66.2178,
+   "gbp": 101.6029,
+   "eur": 74.3909,
+   "jpy": 55.149
+  },
+  {
+   "year": 2015,
+   "month": 10,
+   "days": 20,
+   "usd": 65.058,
+   "gbp": 99.7563,
+   "eur": 73.0629,
+   "jpy": 54.192
+  },
+  {
+   "year": 2015,
+   "month": 11,
+   "days": 18,
+   "usd": 66.1171,
+   "gbp": 100.6188,
+   "eur": 71.0917,
+   "jpy": 54.0078
+  },
+  {
+   "year": 2015,
+   "month": 12,
+   "days": 21,
+   "usd": 66.5955,
+   "gbp": 99.9353,
+   "eur": 72.4567,
+   "jpy": 54.6752
+  },
+  {
+   "year": 2016,
+   "month": 1,
+   "days": 20,
+   "usd": 67.2523,
+   "gbp": 97.1132,
+   "eur": 73.0789,
+   "jpy": 56.865
+  },
+  {
+   "year": 2016,
+   "month": 2,
+   "days": 20,
+   "usd": 68.2377,
+   "gbp": 97.656,
+   "eur": 75.7678,
+   "jpy": 59.404
+  },
+  {
+   "year": 2016,
+   "month": 3,
+   "days": 20,
+   "usd": 67.0219,
+   "gbp": 95.3744,
+   "eur": 74.4863,
+   "jpy": 59.3395
+  },
+  {
+   "year": 2016,
+   "month": 4,
+   "days": 16,
+   "usd": 66.4695,
+   "gbp": 95.2721,
+   "eur": 75.4092,
+   "jpy": 60.6987
+  },
+  {
+   "year": 2016,
+   "month": 5,
+   "days": 22,
+   "usd": 66.9067,
+   "gbp": 97.2485,
+   "eur": 75.6918,
+   "jpy": 61.48
+  },
+  {
+   "year": 2016,
+   "month": 6,
+   "days": 22,
+   "usd": 67.2969,
+   "gbp": 95.5533,
+   "eur": 75.5728,
+   "jpy": 63.8868
+  },
+  {
+   "year": 2016,
+   "month": 7,
+   "days": 20,
+   "usd": 67.2076,
+   "gbp": 88.5198,
+   "eur": 74.3591,
+   "jpy": 64.499
+  },
+  {
+   "year": 2016,
+   "month": 8,
+   "days": 21,
+   "usd": 66.9396,
+   "gbp": 87.7976,
+   "eur": 75.0042,
+   "jpy": 66.0624
+  },
+  {
+   "year": 2016,
+   "month": 9,
+   "days": 20,
+   "usd": 66.7377,
+   "gbp": 87.7152,
+   "eur": 74.8257,
+   "jpy": 65.4885
+  },
+  {
+   "year": 2016,
+   "month": 10,
+   "days": 18,
+   "usd": 66.7477,
+   "gbp": 82.5178,
+   "eur": 73.607,
+   "jpy": 64.375
+  },
+  {
+   "year": 2016,
+   "month": 11,
+   "days": 21,
+   "usd": 67.6257,
+   "gbp": 83.9945,
+   "eur": 73.1042,
+   "jpy": 62.5719
+  },
+  {
+   "year": 2016,
+   "month": 12,
+   "days": 21,
+   "usd": 67.9004,
+   "gbp": 84.7352,
+   "eur": 71.598,
+   "jpy": 58.5376
+  },
+  {
+   "year": 2017,
+   "month": 1,
+   "days": 21,
+   "usd": 68.0804,
+   "gbp": 83.8615,
+   "eur": 72.3259,
+   "jpy": 59.1833
+  },
+  {
+   "year": 2017,
+   "month": 2,
+   "days": 18,
+   "usd": 67.0755,
+   "gbp": 83.8165,
+   "eur": 71.4646,
+   "jpy": 59.3417
+  },
+  {
+   "year": 2017,
+   "month": 3,
+   "days": 21,
+   "usd": 65.8767,
+   "gbp": 81.245,
+   "eur": 70.3416,
+   "jpy": 58.2952
+  },
+  {
+   "year": 2017,
+   "month": 4,
+   "days": 18,
+   "usd": 64.5071,
+   "gbp": 81.5426,
+   "eur": 69.1656,
+   "jpy": 58.5722
+  },
+  {
+   "year": 2017,
+   "month": 5,
+   "days": 21,
+   "usd": 64.4248,
+   "gbp": 83.2101,
+   "eur": 71.2258,
+   "jpy": 57.4481
+  },
+  {
+   "year": 2017,
+   "month": 6,
+   "days": 21,
+   "usd": 64.443,
+   "gbp": 82.5126,
+   "eur": 72.4139,
+   "jpy": 58.1433
+  },
+  {
+   "year": 2017,
+   "month": 7,
+   "days": 21,
+   "usd": 64.4559,
+   "gbp": 83.7544,
+   "eur": 74.2036,
+   "jpy": 57.3376
+  },
+  {
+   "year": 2017,
+   "month": 8,
+   "days": 20,
+   "usd": 63.9684,
+   "gbp": 83.0433,
+   "eur": 75.5956,
+   "jpy": 58.2245
+  },
+  {
+   "year": 2017,
+   "month": 9,
+   "days": 21,
+   "usd": 64.4409,
+   "gbp": 85.7254,
+   "eur": 76.7891,
+   "jpy": 58.2186
+  },
+  {
+   "year": 2017,
+   "month": 10,
+   "days": 19,
+   "usd": 65.0813,
+   "gbp": 85.9151,
+   "eur": 76.48,
+   "jpy": 57.6421
+  },
+  {
+   "year": 2017,
+   "month": 11,
+   "days": 22,
+   "usd": 64.8626,
+   "gbp": 85.7741,
+   "eur": 76.1211,
+   "jpy": 57.4936
+  },
+  {
+   "year": 2017,
+   "month": 12,
+   "days": 19,
+   "usd": 64.2423,
+   "gbp": 86.1115,
+   "eur": 75.9975,
+   "jpy": 56.8826
+  },
+  {
+   "year": 2018,
+   "month": 1,
+   "days": 22,
+   "usd": 63.6369,
+   "gbp": 87.6509,
+   "eur": 77.4493,
+   "jpy": 57.2555
+  },
+  {
+   "year": 2018,
+   "month": 2,
+   "days": 18,
+   "usd": 64.3738,
+   "gbp": 90.0763,
+   "eur": 79.5625,
+   "jpy": 59.63
+  },
+  {
+   "year": 2018,
+   "month": 3,
+   "days": 19,
+   "usd": 65.0213,
+   "gbp": 90.8382,
+   "eur": 80.2499,
+   "jpy": 61.3384
+  },
+  {
+   "year": 2018,
+   "month": 4,
+   "days": 19,
+   "usd": 65.6363,
+   "gbp": 92.5691,
+   "eur": 80.6612,
+   "jpy": 61.0211
+  },
+  {
+   "year": 2018,
+   "month": 5,
+   "days": 22,
+   "usd": 67.5394,
+   "gbp": 90.9732,
+   "eur": 79.8248,
+   "jpy": 61.5468
+  },
+  {
+   "year": 2018,
+   "month": 6,
+   "days": 21,
+   "usd": 67.7931,
+   "gbp": 90.0672,
+   "eur": 79.1619,
+   "jpy": 61.6119
+  },
+  {
+   "year": 2018,
+   "month": 7,
+   "days": 22,
+   "usd": 68.6934,
+   "gbp": 90.4956,
+   "eur": 80.2993,
+   "jpy": 61.6564
+  },
+  {
+   "year": 2018,
+   "month": 8,
+   "days": 20,
+   "usd": 69.5465,
+   "gbp": 89.6929,
+   "eur": 80.4388,
+   "jpy": 62.5925
+  },
+  {
+   "year": 2018,
+   "month": 9,
+   "days": 18,
+   "usd": 72.2153,
+   "gbp": 94.1887,
+   "eur": 84.2155,
+   "jpy": 64.4967
+  },
+  {
+   "year": 2018,
+   "month": 10,
+   "days": 21,
+   "usd": 73.6323,
+   "gbp": 95.87,
+   "eur": 84.6103,
+   "jpy": 65.2724
+  },
+  {
+   "year": 2018,
+   "month": 11,
+   "days": 18,
+   "usd": 71.8542,
+   "gbp": 92.6219,
+   "eur": 81.6155,
+   "jpy": 63.3722
+  },
+  {
+   "year": 2018,
+   "month": 12,
+   "days": 20,
+   "usd": 70.7311,
+   "gbp": 89.5832,
+   "eur": 80.4786,
+   "jpy": 62.9615
+  },
+  {
+   "year": 2019,
+   "month": 1,
+   "days": 23,
+   "usd": 70.7329,
+   "gbp": 91.1581,
+   "eur": 80.8306,
+   "jpy": 64.9613
+  },
+  {
+   "year": 2019,
+   "month": 2,
+   "days": 19,
+   "usd": 71.2218,
+   "gbp": 92.6679,
+   "eur": 80.8479,
+   "jpy": 64.5542
+  },
+  {
+   "year": 2019,
+   "month": 3,
+   "days": 19,
+   "usd": 69.4786,
+   "gbp": 91.5494,
+   "eur": 78.5121,
+   "jpy": 62.5147
+  },
+  {
+   "year": 2019,
+   "month": 4,
+   "days": 18,
+   "usd": 69.4274,
+   "gbp": 90.5274,
+   "eur": 78.0306,
+   "jpy": 62.2011
+  },
+  {
+   "year": 2019,
+   "month": 5,
+   "days": 22,
+   "usd": 69.7731,
+   "gbp": 89.6546,
+   "eur": 78.0492,
+   "jpy": 63.4395
+  },
+  {
+   "year": 2019,
+   "month": 6,
+   "days": 19,
+   "usd": 69.4389,
+   "gbp": 87.9945,
+   "eur": 78.4054,
+   "jpy": 64.2779
+  },
+  {
+   "year": 2019,
+   "month": 7,
+   "days": 23,
+   "usd": 68.8083,
+   "gbp": 85.8747,
+   "eur": 77.2293,
+   "jpy": 63.5909
+  },
+  {
+   "year": 2019,
+   "month": 8,
+   "days": 20,
+   "usd": 71.1457,
+   "gbp": 86.4887,
+   "eur": 79.1191,
+   "jpy": 66.936
+  },
+  {
+   "year": 2019,
+   "month": 9,
+   "days": 19,
+   "usd": 71.3337,
+   "gbp": 88.1391,
+   "eur": 78.5396,
+   "jpy": 66.3526
+  },
+  {
+   "year": 2019,
+   "month": 10,
+   "days": 19,
+   "usd": 71.0394,
+   "gbp": 89.7397,
+   "eur": 78.4973,
+   "jpy": 65.6789
+  },
+  {
+   "year": 2019,
+   "month": 11,
+   "days": 20,
+   "usd": 71.4517,
+   "gbp": 92.0928,
+   "eur": 78.998,
+   "jpy": 65.657
+  },
+  {
+   "year": 2019,
+   "month": 12,
+   "days": 21,
+   "usd": 71.1926,
+   "gbp": 93.3347,
+   "eur": 79.1004,
+   "jpy": 65.229
+  },
+  {
+   "year": 2020,
+   "month": 1,
+   "days": 23,
+   "usd": 71.3138,
+   "gbp": 93.2938,
+   "eur": 79.2199,
+   "jpy": 65.2635
+  },
+  {
+   "year": 2020,
+   "month": 2,
+   "days": 18,
+   "usd": 71.4885,
+   "gbp": 92.7474,
+   "eur": 78.0698,
+   "jpy": 65.0322
+  },
+  {
+   "year": 2020,
+   "month": 3,
+   "days": 20,
+   "usd": 74.3507,
+   "gbp": 92.0177,
+   "eur": 82.3379,
+   "jpy": 69.2715
+  },
+  {
+   "year": 2020,
+   "month": 4,
+   "days": 17,
+   "usd": 76.2365,
+   "gbp": 94.6333,
+   "eur": 82.7489,
+   "jpy": 70.7882
+  },
+  {
+   "year": 2020,
+   "month": 5,
+   "days": 18,
+   "usd": 75.6599,
+   "gbp": 93.0224,
+   "eur": 82.4752,
+   "jpy": 70.575
+  },
+  {
+   "year": 2020,
+   "month": 6,
+   "days": 22,
+   "usd": 75.7268,
+   "gbp": 94.8812,
+   "eur": 85.2511,
+   "jpy": 70.38
+  },
+  {
+   "year": 2020,
+   "month": 7,
+   "days": 23,
+   "usd": 74.9934,
+   "gbp": 94.9292,
+   "eur": 85.9289,
+   "jpy": 70.2426
+  },
+  {
+   "year": 2020,
+   "month": 8,
+   "days": 21,
+   "usd": 74.6719,
+   "gbp": 98.0765,
+   "eur": 88.3365,
+   "jpy": 70.4395
+  },
+  {
+   "year": 2020,
+   "month": 9,
+   "days": 21,
+   "usd": 73.4712,
+   "gbp": 95.3022,
+   "eur": 86.6595,
+   "jpy": 69.5652
+  },
+  {
+   "year": 2020,
+   "month": 10,
+   "days": 19,
+   "usd": 73.4751,
+   "gbp": 95.4039,
+   "eur": 86.5187,
+   "jpy": 69.8168
+  },
+  {
+   "year": 2020,
+   "month": 11,
+   "days": 19,
+   "usd": 74.2198,
+   "gbp": 97.8952,
+   "eur": 87.72,
+   "jpy": 71.1011
+  },
+  {
+   "year": 2020,
+   "month": 12,
+   "days": 22,
+   "usd": 73.5936,
+   "gbp": 98.8917,
+   "eur": 89.5534,
+   "jpy": 70.8905
+  },
+  {
+   "year": 2021,
+   "month": 1,
+   "days": 19,
+   "usd": 73.1036,
+   "gbp": 99.7497,
+   "eur": 89.0867,
+   "jpy": 70.5105
+  },
+  {
+   "year": 2021,
+   "month": 2,
+   "days": 19,
+   "usd": 72.7565,
+   "gbp": 100.806,
+   "eur": 88.0341,
+   "jpy": 69.1
+  },
+  {
+   "year": 2021,
+   "month": 3,
+   "days": 21,
+   "usd": 72.7928,
+   "gbp": 100.8833,
+   "eur": 86.7225,
+   "jpy": 67.0171
+  },
+  {
+   "year": 2021,
+   "month": 4,
+   "days": 17,
+   "usd": 74.4722,
+   "gbp": 103.1291,
+   "eur": 89.1994,
+   "jpy": 68.3471
+  },
+  {
+   "year": 2021,
+   "month": 5,
+   "days": 19,
+   "usd": 73.2677,
+   "gbp": 103.0902,
+   "eur": 88.9244,
+   "jpy": 67.1105
+  },
+  {
+   "year": 2021,
+   "month": 6,
+   "days": 22,
+   "usd": 73.5583,
+   "gbp": 103.2147,
+   "eur": 88.6642,
+   "jpy": 66.8173
+  },
+  {
+   "year": 2021,
+   "month": 7,
+   "days": 21,
+   "usd": 74.527,
+   "gbp": 102.9714,
+   "eur": 88.1296,
+   "jpy": 67.5743
+  },
+  {
+   "year": 2021,
+   "month": 8,
+   "days": 20,
+   "usd": 74.1846,
+   "gbp": 102.3972,
+   "eur": 87.3473,
+   "jpy": 67.528
+  },
+  {
+   "year": 2021,
+   "month": 9,
+   "days": 21,
+   "usd": 73.5634,
+   "gbp": 101.0523,
+   "eur": 86.6013,
+   "jpy": 66.7614
+  },
+  {
+   "year": 2021,
+   "month": 10,
+   "days": 19,
+   "usd": 74.9153,
+   "gbp": 102.4805,
+   "eur": 86.8975,
+   "jpy": 66.3068
+  },
+  {
+   "year": 2021,
+   "month": 11,
+   "days": 19,
+   "usd": 74.4965,
+   "gbp": 100.2397,
+   "eur": 84.9463,
+   "jpy": 65.3216
+  },
+  {
+   "year": 2021,
+   "month": 12,
+   "days": 23,
+   "usd": 75.3725,
+   "gbp": 100.2905,
+   "eur": 85.1921,
+   "jpy": 66.1557
+  },
+  {
+   "year": 2022,
+   "month": 1,
+   "days": 20,
+   "usd": 74.4416,
+   "gbp": 100.9567,
+   "eur": 84.3004,
+   "jpy": 64.7675
+  },
+  {
+   "year": 2022,
+   "month": 2,
+   "days": 19,
+   "usd": 75.0031,
+   "gbp": 101.5163,
+   "eur": 84.9742,
+   "jpy": 65.1016
+  },
+  {
+   "year": 2022,
+   "month": 3,
+   "days": 21,
+   "usd": 76.2445,
+   "gbp": 100.3905,
+   "eur": 83.9301,
+   "jpy": 64.2748
+  },
+  {
+   "year": 2022,
+   "month": 4,
+   "days": 18,
+   "usd": 76.1678,
+   "gbp": 98.4685,
+   "eur": 82.2865,
+   "jpy": 60.1967
+  },
+  {
+   "year": 2022,
+   "month": 5,
+   "days": 20,
+   "usd": 77.3193,
+   "gbp": 96.3058,
+   "eur": 81.8147,
+   "jpy": 60.0205
+  },
+  {
+   "year": 2022,
+   "month": 6,
+   "days": 22,
+   "usd": 78.0746,
+   "gbp": 96.2423,
+   "eur": 82.5586,
+   "jpy": 58.3236
+  },
+  {
+   "year": 2022,
+   "month": 7,
+   "days": 21,
+   "usd": 79.6016,
+   "gbp": 95.4947,
+   "eur": 81.1492,
+   "jpy": 58.2295
+  },
+  {
+   "year": 2022,
+   "month": 8,
+   "days": 19,
+   "usd": 79.555,
+   "gbp": 95.4108,
+   "eur": 80.501,
+   "jpy": 58.8463
+  },
+  {
+   "year": 2022,
+   "month": 9,
+   "days": 22,
+   "usd": 80.2316,
+   "gbp": 90.8547,
+   "eur": 79.459,
+   "jpy": 56.0705
+  },
+  {
+   "year": 2022,
+   "month": 10,
+   "days": 18,
+   "usd": 82.3401,
+   "gbp": 92.8193,
+   "eur": 80.8815,
+   "jpy": 55.9983
+  },
+  {
+   "year": 2022,
+   "month": 11,
+   "days": 21,
+   "usd": 81.8105,
+   "gbp": 96.086,
+   "eur": 83.4606,
+   "jpy": 57.5452
+  },
+  {
+   "year": 2022,
+   "month": 12,
+   "days": 22,
+   "usd": 82.4642,
+   "gbp": 100.3912,
+   "eur": 87.2945,
+   "jpy": 61.1405
+  },
+  {
+   "year": 2023,
+   "month": 1,
+   "days": 19,
+   "usd": 81.9327,
+   "gbp": 100.0029,
+   "eur": 88.1478,
+   "jpy": 62.8084
+  },
+  {
+   "year": 2023,
+   "month": 2,
+   "days": 20,
+   "usd": 82.6085,
+   "gbp": 99.8971,
+   "eur": 88.5322,
+   "jpy": 62.198
+  },
+  {
+   "year": 2023,
+   "month": 3,
+   "days": 20,
+   "usd": 82.2886,
+   "gbp": 99.8087,
+   "eur": 88.04,
+   "jpy": 61.522
+  },
+  {
+   "year": 2023,
+   "month": 4,
+   "days": 17,
+   "usd": 82.0208,
+   "gbp": 101.9777,
+   "eur": 89.872,
+   "jpy": 61.3647
+  },
+  {
+   "year": 2023,
+   "month": 5,
+   "days": 21,
+   "usd": 82.3433,
+   "gbp": 102.7272,
+   "eur": 89.4751,
+   "jpy": 60.0362
+  },
+  {
+   "year": 2023,
+   "month": 6,
+   "days": 21,
+   "usd": 82.2337,
+   "gbp": 103.806,
+   "eur": 89.0688,
+   "jpy": 58.2648
+  },
+  {
+   "year": 2023,
+   "month": 7,
+   "days": 21,
+   "usd": 82.1519,
+   "gbp": 105.8135,
+   "eur": 90.8398,
+   "jpy": 58.2619
+  },
+  {
+   "year": 2023,
+   "month": 8,
+   "days": 21,
+   "usd": 82.7854,
+   "gbp": 105.2534,
+   "eur": 90.3695,
+   "jpy": 57.2267
+  },
+  {
+   "year": 2023,
+   "month": 9,
+   "days": 20,
+   "usd": 83.0475,
+   "gbp": 103.0288,
+   "eur": 88.7431,
+   "jpy": 56.2595
+  },
+  {
+   "year": 2023,
+   "month": 10,
+   "days": 20,
+   "usd": 83.2353,
+   "gbp": 101.2307,
+   "eur": 87.8361,
+   "jpy": 55.6465
+  },
+  {
+   "year": 2023,
+   "month": 11,
+   "days": 20,
+   "usd": 83.298,
+   "gbp": 103.3649,
+   "eur": 89.9942,
+   "jpy": 55.61
+  },
+  {
+   "year": 2023,
+   "month": 12,
+   "days": 20,
+   "usd": 83.2787,
+   "gbp": 105.4188,
+   "eur": 90.8405,
+   "jpy": 57.8055
+  },
+  {
+   "year": 2024,
+   "month": 1,
+   "days": 21,
+   "usd": 83.121,
+   "gbp": 105.6041,
+   "eur": 90.7675,
+   "jpy": 57.061
+  },
+  {
+   "year": 2024,
+   "month": 2,
+   "days": 20,
+   "usd": 82.9636,
+   "gbp": 104.7995,
+   "eur": 89.5511,
+   "jpy": 55.527
+  },
+  {
+   "year": 2024,
+   "month": 3,
+   "days": 18,
+   "usd": 82.9976,
+   "gbp": 105.5369,
+   "eur": 90.2684,
+   "jpy": 55.4244
+  },
+  {
+   "year": 2024,
+   "month": 4,
+   "days": 18,
+   "usd": 83.406,
+   "gbp": 104.375,
+   "eur": 89.4364,
+   "jpy": 54.2072
+  },
+  {
+   "year": 2024,
+   "month": 5,
+   "days": 20,
+   "usd": 83.3929,
+   "gbp": 105.2983,
+   "eur": 90.1018,
+   "jpy": 53.5265
+  },
+  {
+   "year": 2024,
+   "month": 6,
+   "days": 19,
+   "usd": 83.4709,
+   "gbp": 106.1642,
+   "eur": 89.8949,
+   "jpy": 52.8642
+  },
+  {
+   "year": 2024,
+   "month": 7,
+   "days": 22,
+   "usd": 83.5947,
+   "gbp": 107.3732,
+   "eur": 90.5941,
+   "jpy": 52.9245
+  },
+  {
+   "year": 2024,
+   "month": 8,
+   "days": 21,
+   "usd": 83.8963,
+   "gbp": 108.5658,
+   "eur": 92.4101,
+   "jpy": 57.3881
+  },
+  {
+   "year": 2024,
+   "month": 9,
+   "days": 20,
+   "usd": 83.8082,
+   "gbp": 110.7432,
+   "eur": 93.0684,
+   "jpy": 58.5845
+  },
+  {
+   "year": 2024,
+   "month": 10,
+   "days": 22,
+   "usd": 84.0295,
+   "gbp": 109.6486,
+   "eur": 91.5743,
+   "jpy": 56.0932
+  },
+  {
+   "year": 2024,
+   "month": 11,
+   "days": 18,
+   "usd": 84.3644,
+   "gbp": 107.5732,
+   "eur": 89.6349,
+   "jpy": 54.9428
+  },
+  {
+   "year": 2024,
+   "month": 12,
+   "days": 21,
+   "usd": 84.9862,
+   "gbp": 107.4811,
+   "eur": 89.0267,
+   "jpy": 55.359
+  },
+  {
+   "year": 2025,
+   "month": 1,
+   "days": 23,
+   "usd": 86.2657,
+   "gbp": 106.6133,
+   "eur": 89.2996,
+   "jpy": 55.0909
+  },
+  {
+   "year": 2025,
+   "month": 2,
+   "days": 18,
+   "usd": 87.0547,
+   "gbp": 108.9841,
+   "eur": 90.5784,
+   "jpy": 57.305
+  },
+  {
+   "year": 2025,
+   "month": 3,
+   "days": 19,
+   "usd": 86.6377,
+   "gbp": 111.7308,
+   "eur": 93.5058,
+   "jpy": 58.0763
+  },
+  {
+   "year": 2025,
+   "month": 4,
+   "days": 18,
+   "usd": 85.5612,
+   "gbp": 112.695,
+   "eur": 96.2296,
+   "jpy": 59.4517
+  },
+  {
+   "year": 2025,
+   "month": 5,
+   "days": 20,
+   "usd": 85.1897,
+   "gbp": 113.9189,
+   "eur": 96.1497,
+   "jpy": 58.9195
+  },
+  {
+   "year": 2025,
+   "month": 6,
+   "days": 21,
+   "usd": 85.9034,
+   "gbp": 116.426,
+   "eur": 98.9201,
+   "jpy": 59.47
+  },
+  {
+   "year": 2025,
+   "month": 7,
+   "days": 23,
+   "usd": 86.1146,
+   "gbp": 116.3466,
+   "eur": 100.64,
+   "jpy": 58.6465
+  },
+  {
+   "year": 2025,
+   "month": 8,
+   "days": 19,
+   "usd": 87.5184,
+   "gbp": 117.5731,
+   "eur": 101.7976,
+   "jpy": 59.2905
+  },
+  {
+   "year": 2025,
+   "month": 9,
+   "days": 21,
+   "usd": 88.3226,
+   "gbp": 119.2773,
+   "eur": 103.6437,
+   "jpy": 59.7305
+  },
+  {
+   "year": 2025,
+   "month": 10,
+   "days": 20,
+   "usd": 88.4164,
+   "gbp": 118.1072,
+   "eur": 102.954,
+   "jpy": 58.361
+  },
+  {
+   "year": 2025,
+   "month": 11,
+   "days": 8,
+   "usd": 88.6831,
+   "gbp": 116.4302,
+   "eur": 102.4177,
+   "jpy": 57.5487
+  }
+ ]
+}

@@ -33,11 +33,29 @@ CANDIDATES = {
 }
 
 
+FALLBACK = {'serif': '/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf',
+            'serif-italic': '/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf'}
+
+
 def font(kind, size):
     for path in CANDIDATES[kind]:
         if Path(path).exists():
             return ImageFont.truetype(str(path), size)
     return ImageFont.load_default(size)
+
+
+def draw_text(d, xy, text, kind, size, fill):
+    """Draw text, using a fallback font for the rupee sign, which Liberation Serif lacks. Returns the width."""
+    x, y = xy
+    main = font(kind, size)
+    for i, part in enumerate(text.split('₹')):
+        if i:
+            f = ImageFont.truetype(FALLBACK[kind], int(size * 0.9)) if kind in FALLBACK and Path(FALLBACK[kind]).exists() else main
+            d.text((x, y + size * 0.08), '₹', font=f, fill=fill)
+            x += d.textlength('₹', font=f)
+        d.text((x, y), part, font=main, fill=fill)
+        x += d.textlength(part, font=main)
+    return x - xy[0]
 
 
 class Card:
@@ -51,13 +69,11 @@ class Card:
         d.text((44, 38), eyebrow.upper(), font=font('sans-bold', 17), fill=SIGNAL)
         x = 44
         for text, kind, colour in ((headline + ' ', 'serif', INK), (accent, 'serif-italic', SIGNAL), ('.', 'serif', INK)):
-            f = font(kind, 50)
-            d.text((x, 66), text, font=f, fill=colour)
-            x += d.textlength(text, font=f)
+            x += draw_text(d, (x, 66), text, kind, 50, colour)
         d.text((44, 134), subtitle, font=font('sans', 21), fill=MUTED)
         y = 196
         for big, label, note in stats[:3]:
-            d.text((44, y), big, font=font('serif', 44), fill=SIGNAL)
+            draw_text(d, (44, y), big, 'serif', 44, SIGNAL)
             d.text((44, y + 54), label, font=font('sans-bold', 19), fill=INK)
             d.text((44, y + 80), note, font=font('sans', 16), fill=MUTED)
             y += 128
