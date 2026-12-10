@@ -16,6 +16,7 @@ describe('one list of projects and data stories', () => {
     const ids = dataProjects(catalog).map((item: { id: string }) => item.id);
     expect(ids).toEqual(catalog.filter((item) => item.kind === 'data').map((item) => item.id));
     for (const id of [
+      'india-trade',
       'seats-taxes-money',
       'india-gdp',
       'delimitation',
@@ -30,7 +31,7 @@ describe('one list of projects and data stories', () => {
 
   it('lists the newest data stories first', () => {
     const ids = dataProjects(catalog).map((item: { id: string }) => item.id);
-    expect(ids.slice(0, 3)).toEqual(['seats-taxes-money', 'india-gdp', 'delimitation']);
+    expect(ids.slice(0, 3)).toEqual(['india-trade', 'seats-taxes-money', 'india-gdp']);
   });
 
   it('gives every project a known kind', () => {
@@ -64,9 +65,9 @@ describe('one list of projects and data stories', () => {
   });
 
   it('links each story to the next newer and older story', () => {
-    const first = storyNav(catalog, '/portfolio/seats-taxes-money/');
+    const first = storyNav(catalog, '/portfolio/india-trade/');
     expect(first?.newer).toBeNull();
-    expect(first?.older?.id).toBe('india-gdp');
+    expect(first?.older?.id).toBe('seats-taxes-money');
     const middle = storyNav(catalog, '/portfolio/india-gdp/');
     expect(middle?.newer?.id).toBe('seats-taxes-money');
     expect(middle?.older?.id).toBe('delimitation');

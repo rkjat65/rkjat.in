@@ -1,0 +1,30 @@
+/* Charts for the data stories built with scripts/data/story_charts.py. Colours mix the site tokens, so dark mode follows. */
+.st-figure{margin:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.st-svg{display:block;width:100%;min-width:680px;height:auto}
+.st-svg text{font-family:var(--sans);fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.st-grid line{stroke:var(--line);stroke-width:1}
+.st-grid line.zero{stroke:var(--ink);stroke-width:1.2}
+.st-xtick{stroke:var(--line-strong);stroke-width:1}
+.st-bars rect{fill:color-mix(in srgb,var(--ink) 50%,var(--surface))}
+.st-bars rect.neg{fill:var(--signal)}
+.st-bars rect.hi{fill:var(--teal)}
+.st-bars rect.soft{fill:color-mix(in srgb,var(--ink) 22%,var(--surface))}
+.st-bars rect:hover{fill:var(--ink)}
+.st-line{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.st-line.signal{stroke:var(--signal)}
+.st-line.teal{stroke:var(--teal)}
+.st-line.soft{stroke:color-mix(in srgb,var(--ink) 35%,var(--surface));stroke-width:1.5}
+.st-dot{fill:var(--signal)}
+.st-svg .st-notes text{fill:var(--signal);font-weight:650;font-size:11px}
+.st-key{display:inline-block;width:14px;height:14px;border-radius:3px;margin-left:12px;vertical-align:-2px;background:color-mix(in srgb,var(--ink) 50%,var(--surface))}
+.st-key:first-child{margin-left:0}
+.st-key.neg,.st-key.signal{background:var(--signal)}
+.st-key.hi,.st-key.teal{background:var(--teal)}
+.st-key.soft{background:color-mix(in srgb,var(--ink) 22%,var(--surface))}
+.st-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.st-subhead{font-family:var(--sans);font-size:1rem;font-weight:650;margin:0 0 14px;color:var(--ink)}
+.st-scroll{max-height:560px;overflow-y:auto}
+.st-scroll thead th{position:sticky;top:0;z-index:1;background:var(--surface)}
+.bar-list.neg .bar-fill{background:var(--signal)}
+.bar-list.ink .bar-fill{background:color-mix(in srgb,var(--ink) 55%,var(--surface))}
+@media(max-width:960px){.st-two{grid-template-columns:1fr}}
