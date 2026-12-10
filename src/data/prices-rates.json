@@ -1,0 +1,1867 @@
+{
+ "source": "RBI Database on Indian Economy (CPI from NSO, WPI from DPIIT, policy rates) and MoSPI's Index of Industrial Production",
+ "cpi_first_month": "2013-01",
+ "cpi_last_month": "2026-04",
+ "wpi_last_month": "2026-04",
+ "iip_first_month": "2012-04",
+ "iip_last_month": "2025-09",
+ "repo_last_change": "2025-12-05",
+ "rates_as_of": "2026-05-23",
+ "repo_now": 5.25,
+ "latest": {
+  "month": "2026-04",
+  "cpi": 199.6,
+  "cpi_inflation": 3.63,
+  "wpi": 167.0,
+  "wpi_inflation": 8.3,
+  "iip": null,
+  "iip_growth": null,
+  "repo": 5.25,
+  "wpi_fuel_inflation": 24.71
+ },
+ "peak_cpi": {
+  "month": "2014-01",
+  "cpi": 113.6,
+  "cpi_inflation": 8.6,
+  "wpi": 113.6,
+  "wpi_inflation": 5.19,
+  "iip": 112.3,
+  "iip_growth": 4.76,
+  "repo": 8.0
+ },
+ "low_cpi": {
+  "month": "2025-10",
+  "cpi": 197.3,
+  "cpi_inflation": 0.25,
+  "wpi": 154.8,
+  "wpi_inflation": -1.21,
+  "iip": null,
+  "iip_growth": null,
+  "repo": 5.5
+ },
+ "peak_wpi": {
+  "month": "2022-05",
+  "cpi": 171.7,
+  "cpi_inflation": 7.04,
+  "wpi": 155.0,
+  "wpi_inflation": 16.63,
+  "iip": 137.8,
+  "iip_growth": 19.72,
+  "repo": 4.4
+ },
+ "target_months": 115,
+ "months_above_6": 28,
+ "months_below_2": 7,
+ "hikes": 15,
+ "cuts": 22,
+ "repo_moves": [
+  {
+   "date": "2011-05-03",
+   "repo": 7.25,
+   "change_bps": null
+  },
+  {
+   "date": "2011-06-16",
+   "repo": 7.5,
+   "change_bps": 25
+  },
+  {
+   "date": "2011-07-26",
+   "repo": 8.0,
+   "change_bps": 50
+  },
+  {
+   "date": "2011-09-16",
+   "repo": 8.25,
+   "change_bps": 25
+  },
+  {
+   "date": "2011-10-25",
+   "repo": 8.5,
+   "change_bps": 25
+  },
+  {
+   "date": "2012-04-17",
+   "repo": 8.0,
+   "change_bps": -50
+  },
+  {
+   "date": "2013-01-29",
+   "repo": 7.75,
+   "change_bps": -25
+  },
+  {
+   "date": "2013-03-19",
+   "repo": 7.5,
+   "change_bps": -25
+  },
+  {
+   "date": "2013-05-03",
+   "repo": 7.25,
+   "change_bps": -25
+  },
+  {
+   "date": "2013-09-20",
+   "repo": 7.5,
+   "change_bps": 25
+  },
+  {
+   "date": "2013-10-29",
+   "repo": 7.75,
+   "change_bps": 25
+  },
+  {
+   "date": "2014-01-28",
+   "repo": 8.0,
+   "change_bps": 25
+  },
+  {
+   "date": "2015-01-15",
+   "repo": 7.75,
+   "change_bps": -25
+  },
+  {
+   "date": "2015-03-04",
+   "repo": 7.5,
+   "change_bps": -25
+  },
+  {
+   "date": "2015-06-02",
+   "repo": 7.25,
+   "change_bps": -25
+  },
+  {
+   "date": "2015-09-29",
+   "repo": 6.75,
+   "change_bps": -50
+  },
+  {
+   "date": "2016-04-05",
+   "repo": 6.5,
+   "change_bps": -25
+  },
+  {
+   "date": "2016-10-04",
+   "repo": 6.25,
+   "change_bps": -25
+  },
+  {
+   "date": "2017-08-02",
+   "repo": 6.0,
+   "change_bps": -25
+  },
+  {
+   "date": "2018-06-06",
+   "repo": 6.25,
+   "change_bps": 25
+  },
+  {
+   "date": "2018-08-01",
+   "repo": 6.5,
+   "change_bps": 25
+  },
+  {
+   "date": "2019-02-07",
+   "repo": 6.25,
+   "change_bps": -25
+  },
+  {
+   "date": "2019-04-04",
+   "repo": 6.0,
+   "change_bps": -25
+  },
+  {
+   "date": "2019-06-06",
+   "repo": 5.75,
+   "change_bps": -25
+  },
+  {
+   "date": "2019-08-07",
+   "repo": 5.4,
+   "change_bps": -35
+  },
+  {
+   "date": "2019-10-04",
+   "repo": 5.15,
+   "change_bps": -25
+  },
+  {
+   "date": "2020-03-27",
+   "repo": 4.4,
+   "change_bps": -75
+  },
+  {
+   "date": "2020-05-22",
+   "repo": 4.0,
+   "change_bps": -40
+  },
+  {
+   "date": "2022-05-04",
+   "repo": 4.4,
+   "change_bps": 40
+  },
+  {
+   "date": "2022-06-08",
+   "repo": 4.9,
+   "change_bps": 50
+  },
+  {
+   "date": "2022-08-05",
+   "repo": 5.4,
+   "change_bps": 50
+  },
+  {
+   "date": "2022-09-30",
+   "repo": 5.9,
+   "change_bps": 50
+  },
+  {
+   "date": "2022-12-07",
+   "repo": 6.25,
+   "change_bps": 35
+  },
+  {
+   "date": "2023-02-08",
+   "repo": 6.5,
+   "change_bps": 25
+  },
+  {
+   "date": "2025-02-07",
+   "repo": 6.25,
+   "change_bps": -25
+  },
+  {
+   "date": "2025-04-09",
+   "repo": 6.0,
+   "change_bps": -25
+  },
+  {
+   "date": "2025-06-06",
+   "repo": 5.5,
+   "change_bps": -50
+  },
+  {
+   "date": "2025-12-05",
+   "repo": 5.25,
+   "change_bps": -25
+  }
+ ],
+ "years": [
+  {
+   "fy": "2013-14",
+   "cpi_inflation": null,
+   "wpi_inflation": 5.2,
+   "iip_growth": 3.3,
+   "repo_at_year_end": 8.0
+  },
+  {
+   "fy": "2014-15",
+   "cpi_inflation": 5.9,
+   "wpi_inflation": 1.3,
+   "iip_growth": 4.0,
+   "repo_at_year_end": 7.5
+  },
+  {
+   "fy": "2015-16",
+   "cpi_inflation": 4.9,
+   "wpi_inflation": -3.7,
+   "iip_growth": 3.3,
+   "repo_at_year_end": 6.75
+  },
+  {
+   "fy": "2016-17",
+   "cpi_inflation": 4.5,
+   "wpi_inflation": 1.7,
+   "iip_growth": 4.6,
+   "repo_at_year_end": 6.25
+  },
+  {
+   "fy": "2017-18",
+   "cpi_inflation": 3.6,
+   "wpi_inflation": 2.9,
+   "iip_growth": 4.4,
+   "repo_at_year_end": 6.0
+  },
+  {
+   "fy": "2018-19",
+   "cpi_inflation": 3.4,
+   "wpi_inflation": 4.3,
+   "iip_growth": 3.8,
+   "repo_at_year_end": 6.25
+  },
+  {
+   "fy": "2019-20",
+   "cpi_inflation": 4.8,
+   "wpi_inflation": 1.7,
+   "iip_growth": -0.8,
+   "repo_at_year_end": 4.4
+  },
+  {
+   "fy": "2020-21",
+   "cpi_inflation": 6.2,
+   "wpi_inflation": 1.3,
+   "iip_growth": -8.5,
+   "repo_at_year_end": 4.0
+  },
+  {
+   "fy": "2021-22",
+   "cpi_inflation": 5.5,
+   "wpi_inflation": 13.0,
+   "iip_growth": 11.4,
+   "repo_at_year_end": 4.0
+  },
+  {
+   "fy": "2022-23",
+   "cpi_inflation": 6.7,
+   "wpi_inflation": 9.4,
+   "iip_growth": 5.3,
+   "repo_at_year_end": 6.5
+  },
+  {
+   "fy": "2023-24",
+   "cpi_inflation": 5.4,
+   "wpi_inflation": -0.7,
+   "iip_growth": 5.9,
+   "repo_at_year_end": 6.5
+  },
+  {
+   "fy": "2024-25",
+   "cpi_inflation": 4.6,
+   "wpi_inflation": 2.3,
+   "iip_growth": 4.1,
+   "repo_at_year_end": 6.25
+  },
+  {
+   "fy": "2025-26",
+   "cpi_inflation": 2.1,
+   "wpi_inflation": 0.7,
+   "iip_growth": null,
+   "repo_at_year_end": 5.25
+  }
+ ],
+ "use_based": [
+  {
+   "group": "Infrastructure and construction goods",
+   "index_2012_13": 105.4,
+   "index_latest": 188.2,
+   "rise_pct": 78.6
+  },
+  {
+   "group": "Intermediate goods",
+   "index_2012_13": 105.1,
+   "index_latest": 164.0,
+   "rise_pct": 56.0
+  },
+  {
+   "group": "Primary goods",
+   "index_2012_13": 100.5,
+   "index_latest": 153.5,
+   "rise_pct": 52.7
+  },
+  {
+   "group": "Consumer non-durables",
+   "index_2012_13": 106.1,
+   "index_latest": 151.4,
+   "rise_pct": 42.7
+  },
+  {
+   "group": "Consumer durables",
+   "index_2012_13": 104.9,
+   "index_latest": 128.0,
+   "rise_pct": 22.1
+  },
+  {
+   "group": "Capital goods",
+   "index_2012_13": 100.3,
+   "index_latest": 112.6,
+   "rise_pct": 12.2
+  }
+ ],
+ "use_based_years": [
+  "2012-13",
+  "2024-25"
+ ],
+ "months": [
+  {
+   "month": "2014-01",
+   "cpi": 113.6,
+   "cpi_inflation": 8.6,
+   "wpi": 113.6,
+   "wpi_inflation": 5.19,
+   "iip": 112.3,
+   "iip_growth": 4.76,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-02",
+   "cpi": 113.6,
+   "cpi_inflation": 7.88,
+   "wpi": 113.6,
+   "wpi_inflation": 4.8,
+   "iip": 106.7,
+   "iip_growth": 5.23,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-03",
+   "cpi": 114.2,
+   "cpi_inflation": 8.25,
+   "wpi": 114.3,
+   "wpi_inflation": 5.25,
+   "iip": 118.5,
+   "iip_growth": 2.86,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-04",
+   "cpi": 115.1,
+   "cpi_inflation": 8.48,
+   "wpi": 114.1,
+   "wpi_inflation": 5.06,
+   "iip": 106.6,
+   "iip_growth": 3.9,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-05",
+   "cpi": 115.8,
+   "cpi_inflation": 8.33,
+   "wpi": 114.8,
+   "wpi_inflation": 5.71,
+   "iip": 111.0,
+   "iip_growth": 4.72,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-06",
+   "cpi": 116.7,
+   "cpi_inflation": 6.77,
+   "wpi": 115.2,
+   "wpi_inflation": 4.63,
+   "iip": 109.7,
+   "iip_growth": 8.29,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-07",
+   "cpi": 119.2,
+   "cpi_inflation": 7.39,
+   "wpi": 116.7,
+   "wpi_inflation": 4.95,
+   "iip": 110.4,
+   "iip_growth": 5.44,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-08",
+   "cpi": 120.3,
+   "cpi_inflation": 7.03,
+   "wpi": 117.2,
+   "wpi_inflation": 3.81,
+   "iip": 108.0,
+   "iip_growth": 3.55,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-09",
+   "cpi": 120.1,
+   "cpi_inflation": 5.63,
+   "wpi": 116.4,
+   "wpi_inflation": 1.84,
+   "iip": 110.2,
+   "iip_growth": 4.26,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-10",
+   "cpi": 120.1,
+   "cpi_inflation": 4.62,
+   "wpi": 115.6,
+   "wpi_inflation": 0.87,
+   "iip": 106.0,
+   "iip_growth": 0.28,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-11",
+   "cpi": 120.1,
+   "cpi_inflation": 3.27,
+   "wpi": 114.1,
+   "wpi_inflation": -0.17,
+   "iip": 109.4,
+   "iip_growth": 7.36,
+   "repo": 8.0
+  },
+  {
+   "month": "2014-12",
+   "cpi": 119.4,
+   "cpi_inflation": 4.28,
+   "wpi": 112.1,
+   "wpi_inflation": -1.15,
+   "iip": 115.3,
+   "iip_growth": 3.97,
+   "repo": 8.0
+  },
+  {
+   "month": "2015-01",
+   "cpi": 119.5,
+   "cpi_inflation": 5.19,
+   "wpi": 110.8,
+   "wpi_inflation": -2.46,
+   "iip": 114.3,
+   "iip_growth": 1.78,
+   "repo": 7.75
+  },
+  {
+   "month": "2015-02",
+   "cpi": 119.7,
+   "cpi_inflation": 5.37,
+   "wpi": 109.6,
+   "wpi_inflation": -3.52,
+   "iip": 109.9,
+   "iip_growth": 3.0,
+   "repo": 7.75
+  },
+  {
+   "month": "2015-03",
+   "cpi": 120.2,
+   "cpi_inflation": 5.25,
+   "wpi": 109.9,
+   "wpi_inflation": -3.85,
+   "iip": 121.3,
+   "iip_growth": 2.36,
+   "repo": 7.5
+  },
+  {
+   "month": "2015-04",
+   "cpi": 120.7,
+   "cpi_inflation": 4.87,
+   "wpi": 110.2,
+   "wpi_inflation": -3.42,
+   "iip": 107.3,
+   "iip_growth": 0.66,
+   "repo": 7.5
+  },
+  {
+   "month": "2015-05",
+   "cpi": 121.6,
+   "cpi_inflation": 5.01,
+   "wpi": 111.4,
+   "wpi_inflation": -2.96,
+   "iip": 113.0,
+   "iip_growth": 1.8,
+   "repo": 7.5
+  },
+  {
+   "month": "2015-06",
+   "cpi": 123.0,
+   "cpi_inflation": 5.4,
+   "wpi": 111.8,
+   "wpi_inflation": -2.95,
+   "iip": 110.8,
+   "iip_growth": 1.0,
+   "repo": 7.25
+  },
+  {
+   "month": "2015-07",
+   "cpi": 123.6,
+   "cpi_inflation": 3.69,
+   "wpi": 111.1,
+   "wpi_inflation": -4.8,
+   "iip": 111.8,
+   "iip_growth": 1.27,
+   "repo": 7.25
+  },
+  {
+   "month": "2015-08",
+   "cpi": 124.8,
+   "cpi_inflation": 3.74,
+   "wpi": 110.0,
+   "wpi_inflation": -6.14,
+   "iip": 112.0,
+   "iip_growth": 3.7,
+   "repo": 7.25
+  },
+  {
+   "month": "2015-09",
+   "cpi": 125.4,
+   "cpi_inflation": 4.41,
+   "wpi": 109.9,
+   "wpi_inflation": -5.58,
+   "iip": 112.6,
+   "iip_growth": 2.18,
+   "repo": 6.75
+  },
+  {
+   "month": "2015-10",
+   "cpi": 126.1,
+   "cpi_inflation": 5.0,
+   "wpi": 110.1,
+   "wpi_inflation": -4.76,
+   "iip": 115.5,
+   "iip_growth": 8.96,
+   "repo": 6.75
+  },
+  {
+   "month": "2015-11",
+   "cpi": 126.6,
+   "cpi_inflation": 5.41,
+   "wpi": 109.9,
+   "wpi_inflation": -3.68,
+   "iip": 110.3,
+   "iip_growth": 0.82,
+   "repo": 6.75
+  },
+  {
+   "month": "2015-12",
+   "cpi": 126.1,
+   "cpi_inflation": 5.61,
+   "wpi": 109.4,
+   "wpi_inflation": -2.41,
+   "iip": 118.9,
+   "iip_growth": 3.12,
+   "repo": 6.75
+  },
+  {
+   "month": "2016-01",
+   "cpi": 126.3,
+   "cpi_inflation": 5.69,
+   "wpi": 108.0,
+   "wpi_inflation": -2.53,
+   "iip": 118.9,
+   "iip_growth": 4.02,
+   "repo": 6.75
+  },
+  {
+   "month": "2016-02",
+   "cpi": 126.0,
+   "cpi_inflation": 5.26,
+   "wpi": 107.1,
+   "wpi_inflation": -2.28,
+   "iip": 117.8,
+   "iip_growth": 7.19,
+   "repo": 6.75
+  },
+  {
+   "month": "2016-03",
+   "cpi": 126.0,
+   "cpi_inflation": 4.83,
+   "wpi": 107.7,
+   "wpi_inflation": -2.0,
+   "iip": 127.6,
+   "iip_growth": 5.19,
+   "repo": 6.75
+  },
+  {
+   "month": "2016-04",
+   "cpi": 127.3,
+   "cpi_inflation": 5.47,
+   "wpi": 109.0,
+   "wpi_inflation": -1.09,
+   "iip": 113.7,
+   "iip_growth": 5.96,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-05",
+   "cpi": 128.6,
+   "cpi_inflation": 5.76,
+   "wpi": 110.4,
+   "wpi_inflation": -0.9,
+   "iip": 121.3,
+   "iip_growth": 7.35,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-06",
+   "cpi": 130.1,
+   "cpi_inflation": 5.77,
+   "wpi": 111.7,
+   "wpi_inflation": -0.09,
+   "iip": 119.7,
+   "iip_growth": 8.03,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-07",
+   "cpi": 131.1,
+   "cpi_inflation": 6.07,
+   "wpi": 111.8,
+   "wpi_inflation": 0.63,
+   "iip": 116.8,
+   "iip_growth": 4.47,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-08",
+   "cpi": 131.1,
+   "cpi_inflation": 5.05,
+   "wpi": 111.2,
+   "wpi_inflation": 1.09,
+   "iip": 116.5,
+   "iip_growth": 4.02,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-09",
+   "cpi": 130.9,
+   "cpi_inflation": 4.39,
+   "wpi": 111.4,
+   "wpi_inflation": 1.36,
+   "iip": 118.2,
+   "iip_growth": 4.97,
+   "repo": 6.5
+  },
+  {
+   "month": "2016-10",
+   "cpi": 131.4,
+   "cpi_inflation": 4.2,
+   "wpi": 111.5,
+   "wpi_inflation": 1.27,
+   "iip": 120.3,
+   "iip_growth": 4.16,
+   "repo": 6.25
+  },
+  {
+   "month": "2016-11",
+   "cpi": 131.2,
+   "cpi_inflation": 3.63,
+   "wpi": 111.9,
+   "wpi_inflation": 1.82,
+   "iip": 115.9,
+   "iip_growth": 5.08,
+   "repo": 6.25
+  },
+  {
+   "month": "2016-12",
+   "cpi": 130.4,
+   "cpi_inflation": 3.41,
+   "wpi": 111.7,
+   "wpi_inflation": 2.1,
+   "iip": 121.7,
+   "iip_growth": 2.35,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-01",
+   "cpi": 130.3,
+   "cpi_inflation": 3.17,
+   "wpi": 112.6,
+   "wpi_inflation": 4.26,
+   "iip": 123.1,
+   "iip_growth": 3.53,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-02",
+   "cpi": 130.6,
+   "cpi_inflation": 3.65,
+   "wpi": 113.0,
+   "wpi_inflation": 5.51,
+   "iip": 119.2,
+   "iip_growth": 1.19,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-03",
+   "cpi": 130.9,
+   "cpi_inflation": 3.89,
+   "wpi": 113.2,
+   "wpi_inflation": 5.11,
+   "iip": 133.2,
+   "iip_growth": 4.39,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-04",
+   "cpi": 131.1,
+   "cpi_inflation": 2.99,
+   "wpi": 113.2,
+   "wpi_inflation": 3.85,
+   "iip": 117.3,
+   "iip_growth": 3.17,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-05",
+   "cpi": 131.4,
+   "cpi_inflation": 2.18,
+   "wpi": 112.9,
+   "wpi_inflation": 2.26,
+   "iip": 124.8,
+   "iip_growth": 2.89,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-06",
+   "cpi": 132.0,
+   "cpi_inflation": 1.46,
+   "wpi": 112.7,
+   "wpi_inflation": 0.9,
+   "iip": 119.3,
+   "iip_growth": -0.33,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-07",
+   "cpi": 134.2,
+   "cpi_inflation": 2.36,
+   "wpi": 113.9,
+   "wpi_inflation": 1.88,
+   "iip": 118.0,
+   "iip_growth": 1.03,
+   "repo": 6.25
+  },
+  {
+   "month": "2017-08",
+   "cpi": 135.4,
+   "cpi_inflation": 3.28,
+   "wpi": 114.8,
+   "wpi_inflation": 3.24,
+   "iip": 122.1,
+   "iip_growth": 4.81,
+   "repo": 6.0
+  },
+  {
+   "month": "2017-09",
+   "cpi": 135.2,
+   "cpi_inflation": 3.28,
+   "wpi": 114.9,
+   "wpi_inflation": 3.14,
+   "iip": 123.1,
+   "iip_growth": 4.15,
+   "repo": 6.0
+  },
+  {
+   "month": "2017-10",
+   "cpi": 136.1,
+   "cpi_inflation": 3.58,
+   "wpi": 115.6,
+   "wpi_inflation": 3.68,
+   "iip": 122.5,
+   "iip_growth": 1.83,
+   "repo": 6.0
+  },
+  {
+   "month": "2017-11",
+   "cpi": 137.6,
+   "cpi_inflation": 4.88,
+   "wpi": 116.4,
+   "wpi_inflation": 4.02,
+   "iip": 125.8,
+   "iip_growth": 8.54,
+   "repo": 6.0
+  },
+  {
+   "month": "2017-12",
+   "cpi": 137.2,
+   "cpi_inflation": 5.21,
+   "wpi": 115.7,
+   "wpi_inflation": 3.58,
+   "iip": 130.6,
+   "iip_growth": 7.31,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-01",
+   "cpi": 136.9,
+   "cpi_inflation": 5.07,
+   "wpi": 116.0,
+   "wpi_inflation": 3.02,
+   "iip": 132.3,
+   "iip_growth": 7.47,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-02",
+   "cpi": 136.4,
+   "cpi_inflation": 4.44,
+   "wpi": 116.1,
+   "wpi_inflation": 2.74,
+   "iip": 127.4,
+   "iip_growth": 6.88,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-03",
+   "cpi": 136.5,
+   "cpi_inflation": 4.28,
+   "wpi": 116.3,
+   "wpi_inflation": 2.74,
+   "iip": 140.3,
+   "iip_growth": 5.33,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-04",
+   "cpi": 137.1,
+   "cpi_inflation": 4.58,
+   "wpi": 117.3,
+   "wpi_inflation": 3.62,
+   "iip": 122.6,
+   "iip_growth": 4.52,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-05",
+   "cpi": 137.8,
+   "cpi_inflation": 4.87,
+   "wpi": 118.3,
+   "wpi_inflation": 4.78,
+   "iip": 129.6,
+   "iip_growth": 3.85,
+   "repo": 6.0
+  },
+  {
+   "month": "2018-06",
+   "cpi": 138.5,
+   "cpi_inflation": 4.92,
+   "wpi": 119.1,
+   "wpi_inflation": 5.68,
+   "iip": 127.7,
+   "iip_growth": 7.04,
+   "repo": 6.25
+  },
+  {
+   "month": "2018-07",
+   "cpi": 139.8,
+   "cpi_inflation": 4.17,
+   "wpi": 119.9,
+   "wpi_inflation": 5.27,
+   "iip": 125.7,
+   "iip_growth": 6.53,
+   "repo": 6.25
+  },
+  {
+   "month": "2018-08",
+   "cpi": 140.4,
+   "cpi_inflation": 3.69,
+   "wpi": 120.1,
+   "wpi_inflation": 4.62,
+   "iip": 128.0,
+   "iip_growth": 4.83,
+   "repo": 6.5
+  },
+  {
+   "month": "2018-09",
+   "cpi": 140.2,
+   "cpi_inflation": 3.7,
+   "wpi": 120.9,
+   "wpi_inflation": 5.22,
+   "iip": 128.8,
+   "iip_growth": 4.63,
+   "repo": 6.5
+  },
+  {
+   "month": "2018-10",
+   "cpi": 140.7,
+   "cpi_inflation": 3.38,
+   "wpi": 122.0,
+   "wpi_inflation": 5.54,
+   "iip": 132.8,
+   "iip_growth": 8.41,
+   "repo": 6.5
+  },
+  {
+   "month": "2018-11",
+   "cpi": 140.8,
+   "cpi_inflation": 2.33,
+   "wpi": 121.6,
+   "wpi_inflation": 4.47,
+   "iip": 126.1,
+   "iip_growth": 0.24,
+   "repo": 6.5
+  },
+  {
+   "month": "2018-12",
+   "cpi": 140.1,
+   "cpi_inflation": 2.11,
+   "wpi": 119.7,
+   "wpi_inflation": 3.46,
+   "iip": 133.9,
+   "iip_growth": 2.53,
+   "repo": 6.5
+  },
+  {
+   "month": "2019-01",
+   "cpi": 139.6,
+   "cpi_inflation": 1.97,
+   "wpi": 119.2,
+   "wpi_inflation": 2.76,
+   "iip": 134.4,
+   "iip_growth": 1.59,
+   "repo": 6.5
+  },
+  {
+   "month": "2019-02",
+   "cpi": 139.9,
+   "cpi_inflation": 2.57,
+   "wpi": 119.5,
+   "wpi_inflation": 2.93,
+   "iip": 127.6,
+   "iip_growth": 0.16,
+   "repo": 6.25
+  },
+  {
+   "month": "2019-03",
+   "cpi": 140.4,
+   "cpi_inflation": 2.86,
+   "wpi": 119.9,
+   "wpi_inflation": 3.1,
+   "iip": 144.1,
+   "iip_growth": 2.71,
+   "repo": 6.25
+  },
+  {
+   "month": "2019-04",
+   "cpi": 141.2,
+   "cpi_inflation": 2.99,
+   "wpi": 121.1,
+   "wpi_inflation": 3.24,
+   "iip": 126.5,
+   "iip_growth": 3.18,
+   "repo": 6.0
+  },
+  {
+   "month": "2019-05",
+   "cpi": 142.0,
+   "cpi_inflation": 3.05,
+   "wpi": 121.6,
+   "wpi_inflation": 2.79,
+   "iip": 135.4,
+   "iip_growth": 4.48,
+   "repo": 6.0
+  },
+  {
+   "month": "2019-06",
+   "cpi": 142.9,
+   "cpi_inflation": 3.18,
+   "wpi": 121.5,
+   "wpi_inflation": 2.02,
+   "iip": 129.3,
+   "iip_growth": 1.25,
+   "repo": 5.75
+  },
+  {
+   "month": "2019-07",
+   "cpi": 144.2,
+   "cpi_inflation": 3.15,
+   "wpi": 121.3,
+   "wpi_inflation": 1.17,
+   "iip": 131.8,
+   "iip_growth": 4.85,
+   "repo": 5.75
+  },
+  {
+   "month": "2019-08",
+   "cpi": 145.0,
+   "cpi_inflation": 3.28,
+   "wpi": 121.5,
+   "wpi_inflation": 1.17,
+   "iip": 126.2,
+   "iip_growth": -1.41,
+   "repo": 5.4
+  },
+  {
+   "month": "2019-09",
+   "cpi": 145.8,
+   "cpi_inflation": 3.99,
+   "wpi": 121.3,
+   "wpi_inflation": 0.33,
+   "iip": 122.9,
+   "iip_growth": -4.58,
+   "repo": 5.4
+  },
+  {
+   "month": "2019-10",
+   "cpi": 147.2,
+   "cpi_inflation": 4.62,
+   "wpi": 122.0,
+   "wpi_inflation": 0.0,
+   "iip": 124.0,
+   "iip_growth": -6.63,
+   "repo": 5.15
+  },
+  {
+   "month": "2019-11",
+   "cpi": 148.6,
+   "cpi_inflation": 5.54,
+   "wpi": 122.3,
+   "wpi_inflation": 0.58,
+   "iip": 128.8,
+   "iip_growth": 2.14,
+   "repo": 5.15
+  },
+  {
+   "month": "2019-12",
+   "cpi": 150.4,
+   "cpi_inflation": 7.35,
+   "wpi": 123.0,
+   "wpi_inflation": 2.76,
+   "iip": 134.5,
+   "iip_growth": 0.45,
+   "repo": 5.15
+  },
+  {
+   "month": "2020-01",
+   "cpi": 150.2,
+   "cpi_inflation": 7.59,
+   "wpi": 123.4,
+   "wpi_inflation": 3.52,
+   "iip": 137.4,
+   "iip_growth": 2.23,
+   "repo": 5.15
+  },
+  {
+   "month": "2020-02",
+   "cpi": 149.1,
+   "cpi_inflation": 6.58,
+   "wpi": 122.2,
+   "wpi_inflation": 2.26,
+   "iip": 134.2,
+   "iip_growth": 5.17,
+   "repo": 5.15
+  },
+  {
+   "month": "2020-03",
+   "cpi": 148.6,
+   "cpi_inflation": 5.84,
+   "wpi": 120.4,
+   "wpi_inflation": 0.42,
+   "iip": 117.2,
+   "iip_growth": -18.67,
+   "repo": 4.4
+  },
+  {
+   "month": "2020-04",
+   "cpi": 151.4,
+   "cpi_inflation": 7.22,
+   "wpi": 119.2,
+   "wpi_inflation": -1.57,
+   "iip": 54.0,
+   "iip_growth": -57.31,
+   "repo": 4.4
+  },
+  {
+   "month": "2020-05",
+   "cpi": 150.9,
+   "cpi_inflation": 6.27,
+   "wpi": 117.5,
+   "wpi_inflation": -3.37,
+   "iip": 90.2,
+   "iip_growth": -33.38,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-06",
+   "cpi": 151.8,
+   "cpi_inflation": 6.23,
+   "wpi": 119.3,
+   "wpi_inflation": -1.81,
+   "iip": 107.9,
+   "iip_growth": -16.55,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-07",
+   "cpi": 153.9,
+   "cpi_inflation": 6.73,
+   "wpi": 121.0,
+   "wpi_inflation": -0.25,
+   "iip": 117.9,
+   "iip_growth": -10.55,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-08",
+   "cpi": 154.7,
+   "cpi_inflation": 6.69,
+   "wpi": 122.0,
+   "wpi_inflation": 0.41,
+   "iip": 117.2,
+   "iip_growth": -7.13,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-09",
+   "cpi": 156.4,
+   "cpi_inflation": 7.27,
+   "wpi": 122.9,
+   "wpi_inflation": 1.32,
+   "iip": 124.1,
+   "iip_growth": 0.98,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-10",
+   "cpi": 158.4,
+   "cpi_inflation": 7.61,
+   "wpi": 123.6,
+   "wpi_inflation": 1.31,
+   "iip": 129.6,
+   "iip_growth": 4.52,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-11",
+   "cpi": 158.9,
+   "cpi_inflation": 6.93,
+   "wpi": 125.1,
+   "wpi_inflation": 2.29,
+   "iip": 126.7,
+   "iip_growth": -1.63,
+   "repo": 4.0
+  },
+  {
+   "month": "2020-12",
+   "cpi": 157.3,
+   "cpi_inflation": 4.59,
+   "wpi": 125.4,
+   "wpi_inflation": 1.95,
+   "iip": 137.4,
+   "iip_growth": 2.16,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-01",
+   "cpi": 156.3,
+   "cpi_inflation": 4.06,
+   "wpi": 126.5,
+   "wpi_inflation": 2.51,
+   "iip": 136.6,
+   "iip_growth": -0.58,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-02",
+   "cpi": 156.6,
+   "cpi_inflation": 5.03,
+   "wpi": 128.1,
+   "wpi_inflation": 4.83,
+   "iip": 129.9,
+   "iip_growth": -3.2,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-03",
+   "cpi": 156.8,
+   "cpi_inflation": 5.52,
+   "wpi": 129.9,
+   "wpi_inflation": 7.89,
+   "iip": 145.6,
+   "iip_growth": 24.23,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-04",
+   "cpi": 157.8,
+   "cpi_inflation": 4.23,
+   "wpi": 132.0,
+   "wpi_inflation": 10.74,
+   "iip": 126.1,
+   "iip_growth": 133.52,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-05",
+   "cpi": 160.4,
+   "cpi_inflation": 6.3,
+   "wpi": 132.9,
+   "wpi_inflation": 13.11,
+   "iip": 115.1,
+   "iip_growth": 27.61,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-06",
+   "cpi": 161.3,
+   "cpi_inflation": 6.26,
+   "wpi": 133.7,
+   "wpi_inflation": 12.07,
+   "iip": 122.8,
+   "iip_growth": 13.81,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-07",
+   "cpi": 162.5,
+   "cpi_inflation": 5.59,
+   "wpi": 135.0,
+   "wpi_inflation": 11.57,
+   "iip": 131.5,
+   "iip_growth": 11.54,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-08",
+   "cpi": 162.9,
+   "cpi_inflation": 5.3,
+   "wpi": 136.2,
+   "wpi_inflation": 11.64,
+   "iip": 132.4,
+   "iip_growth": 12.97,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-09",
+   "cpi": 163.2,
+   "cpi_inflation": 4.35,
+   "wpi": 137.4,
+   "wpi_inflation": 11.8,
+   "iip": 129.5,
+   "iip_growth": 4.35,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-10",
+   "cpi": 165.5,
+   "cpi_inflation": 4.48,
+   "wpi": 140.7,
+   "wpi_inflation": 13.83,
+   "iip": 135.0,
+   "iip_growth": 4.17,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-11",
+   "cpi": 166.7,
+   "cpi_inflation": 4.91,
+   "wpi": 143.7,
+   "wpi_inflation": 14.87,
+   "iip": 128.0,
+   "iip_growth": 1.03,
+   "repo": 4.0
+  },
+  {
+   "month": "2021-12",
+   "cpi": 166.2,
+   "cpi_inflation": 5.66,
+   "wpi": 143.3,
+   "wpi_inflation": 14.27,
+   "iip": 138.8,
+   "iip_growth": 1.02,
+   "repo": 4.0
+  },
+  {
+   "month": "2022-01",
+   "cpi": 165.7,
+   "cpi_inflation": 6.01,
+   "wpi": 143.8,
+   "wpi_inflation": 13.68,
+   "iip": 139.3,
+   "iip_growth": 1.98,
+   "repo": 4.0
+  },
+  {
+   "month": "2022-02",
+   "cpi": 166.1,
+   "cpi_inflation": 6.07,
+   "wpi": 145.3,
+   "wpi_inflation": 13.43,
+   "iip": 131.4,
+   "iip_growth": 1.15,
+   "repo": 4.0
+  },
+  {
+   "month": "2022-03",
+   "cpi": 167.7,
+   "cpi_inflation": 6.95,
+   "wpi": 148.9,
+   "wpi_inflation": 14.63,
+   "iip": 148.8,
+   "iip_growth": 2.2,
+   "repo": 4.0
+  },
+  {
+   "month": "2022-04",
+   "cpi": 170.1,
+   "cpi_inflation": 7.79,
+   "wpi": 152.3,
+   "wpi_inflation": 15.38,
+   "iip": 134.5,
+   "iip_growth": 6.66,
+   "repo": 4.0
+  },
+  {
+   "month": "2022-05",
+   "cpi": 171.7,
+   "cpi_inflation": 7.04,
+   "wpi": 155.0,
+   "wpi_inflation": 16.63,
+   "iip": 137.8,
+   "iip_growth": 19.72,
+   "repo": 4.4
+  },
+  {
+   "month": "2022-06",
+   "cpi": 172.6,
+   "cpi_inflation": 7.01,
+   "wpi": 155.4,
+   "wpi_inflation": 16.23,
+   "iip": 138.3,
+   "iip_growth": 12.62,
+   "repo": 4.9
+  },
+  {
+   "month": "2022-07",
+   "cpi": 173.4,
+   "cpi_inflation": 6.71,
+   "wpi": 154.0,
+   "wpi_inflation": 14.07,
+   "iip": 134.4,
+   "iip_growth": 2.21,
+   "repo": 4.9
+  },
+  {
+   "month": "2022-08",
+   "cpi": 174.3,
+   "cpi_inflation": 7.0,
+   "wpi": 153.2,
+   "wpi_inflation": 12.48,
+   "iip": 131.5,
+   "iip_growth": -0.68,
+   "repo": 5.4
+  },
+  {
+   "month": "2022-09",
+   "cpi": 175.3,
+   "cpi_inflation": 7.41,
+   "wpi": 151.9,
+   "wpi_inflation": 10.55,
+   "iip": 133.8,
+   "iip_growth": 3.32,
+   "repo": 5.9
+  },
+  {
+   "month": "2022-10",
+   "cpi": 176.7,
+   "cpi_inflation": 6.77,
+   "wpi": 152.9,
+   "wpi_inflation": 8.67,
+   "iip": 129.5,
+   "iip_growth": -4.07,
+   "repo": 5.9
+  },
+  {
+   "month": "2022-11",
+   "cpi": 176.5,
+   "cpi_inflation": 5.88,
+   "wpi": 152.5,
+   "wpi_inflation": 6.12,
+   "iip": 137.7,
+   "iip_growth": 7.58,
+   "repo": 5.9
+  },
+  {
+   "month": "2022-12",
+   "cpi": 175.7,
+   "cpi_inflation": 5.72,
+   "wpi": 150.5,
+   "wpi_inflation": 5.02,
+   "iip": 145.9,
+   "iip_growth": 5.12,
+   "repo": 6.25
+  },
+  {
+   "month": "2023-01",
+   "cpi": 176.5,
+   "cpi_inflation": 6.52,
+   "wpi": 150.7,
+   "wpi_inflation": 4.8,
+   "iip": 147.4,
+   "iip_growth": 5.81,
+   "repo": 6.25
+  },
+  {
+   "month": "2023-02",
+   "cpi": 176.8,
+   "cpi_inflation": 6.44,
+   "wpi": 150.9,
+   "wpi_inflation": 3.85,
+   "iip": 139.3,
+   "iip_growth": 6.01,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-03",
+   "cpi": 177.2,
+   "cpi_inflation": 5.66,
+   "wpi": 151.0,
+   "wpi_inflation": 1.41,
+   "iip": 151.7,
+   "iip_growth": 1.95,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-04",
+   "cpi": 178.1,
+   "cpi_inflation": 4.7,
+   "wpi": 151.1,
+   "wpi_inflation": -0.79,
+   "iip": 140.7,
+   "iip_growth": 4.61,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-05",
+   "cpi": 179.1,
+   "cpi_inflation": 4.31,
+   "wpi": 149.4,
+   "wpi_inflation": -3.61,
+   "iip": 145.6,
+   "iip_growth": 5.66,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-06",
+   "cpi": 181.0,
+   "cpi_inflation": 4.87,
+   "wpi": 148.9,
+   "wpi_inflation": -4.18,
+   "iip": 143.9,
+   "iip_growth": 4.05,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-07",
+   "cpi": 186.3,
+   "cpi_inflation": 7.44,
+   "wpi": 152.1,
+   "wpi_inflation": -1.23,
+   "iip": 142.7,
+   "iip_growth": 6.18,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-08",
+   "cpi": 186.2,
+   "cpi_inflation": 6.83,
+   "wpi": 152.5,
+   "wpi_inflation": -0.46,
+   "iip": 145.8,
+   "iip_growth": 10.87,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-09",
+   "cpi": 184.1,
+   "cpi_inflation": 5.02,
+   "wpi": 151.8,
+   "wpi_inflation": -0.07,
+   "iip": 142.3,
+   "iip_growth": 6.35,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-10",
+   "cpi": 185.3,
+   "cpi_inflation": 4.87,
+   "wpi": 152.5,
+   "wpi_inflation": -0.26,
+   "iip": 144.9,
+   "iip_growth": 11.89,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-11",
+   "cpi": 186.3,
+   "cpi_inflation": 5.55,
+   "wpi": 153.1,
+   "wpi_inflation": 0.39,
+   "iip": 141.1,
+   "iip_growth": 2.47,
+   "repo": 6.5
+  },
+  {
+   "month": "2023-12",
+   "cpi": 185.7,
+   "cpi_inflation": 5.69,
+   "wpi": 151.8,
+   "wpi_inflation": 0.86,
+   "iip": 152.3,
+   "iip_growth": 4.39,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-01",
+   "cpi": 185.5,
+   "cpi_inflation": 5.1,
+   "wpi": 151.2,
+   "wpi_inflation": 0.33,
+   "iip": 153.6,
+   "iip_growth": 4.21,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-02",
+   "cpi": 185.8,
+   "cpi_inflation": 5.09,
+   "wpi": 151.2,
+   "wpi_inflation": 0.2,
+   "iip": 147.1,
+   "iip_growth": 5.6,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-03",
+   "cpi": 185.8,
+   "cpi_inflation": 4.85,
+   "wpi": 151.4,
+   "wpi_inflation": 0.26,
+   "iip": 160.0,
+   "iip_growth": 5.47,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-04",
+   "cpi": 186.7,
+   "cpi_inflation": 4.83,
+   "wpi": 152.9,
+   "wpi_inflation": 1.19,
+   "iip": 148.0,
+   "iip_growth": 5.19,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-05",
+   "cpi": 187.7,
+   "cpi_inflation": 4.8,
+   "wpi": 153.5,
+   "wpi_inflation": 2.74,
+   "iip": 154.7,
+   "iip_growth": 6.25,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-06",
+   "cpi": 190.2,
+   "cpi_inflation": 5.08,
+   "wpi": 154.0,
+   "wpi_inflation": 3.43,
+   "iip": 151.0,
+   "iip_growth": 4.93,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-07",
+   "cpi": 193.0,
+   "cpi_inflation": 3.6,
+   "wpi": 155.3,
+   "wpi_inflation": 2.1,
+   "iip": 149.8,
+   "iip_growth": 4.98,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-08",
+   "cpi": 193.0,
+   "cpi_inflation": 3.65,
+   "wpi": 154.4,
+   "wpi_inflation": 1.25,
+   "iip": 145.8,
+   "iip_growth": 0.0,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-09",
+   "cpi": 194.2,
+   "cpi_inflation": 5.49,
+   "wpi": 154.7,
+   "wpi_inflation": 1.91,
+   "iip": 146.9,
+   "iip_growth": 3.23,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-10",
+   "cpi": 196.8,
+   "cpi_inflation": 6.21,
+   "wpi": 156.7,
+   "wpi_inflation": 2.75,
+   "iip": 150.3,
+   "iip_growth": 3.73,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-11",
+   "cpi": 196.5,
+   "cpi_inflation": 5.48,
+   "wpi": 156.4,
+   "wpi_inflation": 2.16,
+   "iip": 148.1,
+   "iip_growth": 4.96,
+   "repo": 6.5
+  },
+  {
+   "month": "2024-12",
+   "cpi": 195.4,
+   "cpi_inflation": 5.22,
+   "wpi": 155.7,
+   "wpi_inflation": 2.57,
+   "iip": 158.0,
+   "iip_growth": 3.74,
+   "repo": 6.5
+  },
+  {
+   "month": "2025-01",
+   "cpi": 193.4,
+   "cpi_inflation": 4.26,
+   "wpi": 155.0,
+   "wpi_inflation": 2.51,
+   "iip": 161.6,
+   "iip_growth": 5.21,
+   "repo": 6.5
+  },
+  {
+   "month": "2025-02",
+   "cpi": 192.5,
+   "cpi_inflation": 3.61,
+   "wpi": 154.9,
+   "wpi_inflation": 2.45,
+   "iip": 151.1,
+   "iip_growth": 2.72,
+   "repo": 6.25
+  },
+  {
+   "month": "2025-03",
+   "cpi": 192.0,
+   "cpi_inflation": 3.34,
+   "wpi": 154.8,
+   "wpi_inflation": 2.25,
+   "iip": 166.3,
+   "iip_growth": 3.94,
+   "repo": 6.25
+  },
+  {
+   "month": "2025-04",
+   "cpi": 192.6,
+   "cpi_inflation": 3.16,
+   "wpi": 154.2,
+   "wpi_inflation": 0.85,
+   "iip": 151.8,
+   "iip_growth": 2.57,
+   "repo": 6.0
+  },
+  {
+   "month": "2025-05",
+   "cpi": 193.0,
+   "cpi_inflation": 2.82,
+   "wpi": 153.7,
+   "wpi_inflation": 0.13,
+   "iip": 157.6,
+   "iip_growth": 1.87,
+   "repo": 6.0
+  },
+  {
+   "month": "2025-06",
+   "cpi": 194.2,
+   "cpi_inflation": 2.1,
+   "wpi": 153.7,
+   "wpi_inflation": -0.19,
+   "iip": 153.3,
+   "iip_growth": 1.52,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-07",
+   "cpi": 196.1,
+   "cpi_inflation": 1.61,
+   "wpi": 154.4,
+   "wpi_inflation": -0.58,
+   "iip": 156.2,
+   "iip_growth": 4.27,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-08",
+   "cpi": 197.0,
+   "cpi_inflation": 2.07,
+   "wpi": 155.2,
+   "wpi_inflation": 0.52,
+   "iip": 151.8,
+   "iip_growth": 4.12,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-09",
+   "cpi": 197.0,
+   "cpi_inflation": 1.44,
+   "wpi": 154.9,
+   "wpi_inflation": 0.13,
+   "iip": 152.8,
+   "iip_growth": 4.02,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-10",
+   "cpi": 197.3,
+   "cpi_inflation": 0.25,
+   "wpi": 154.8,
+   "wpi_inflation": -1.21,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-11",
+   "cpi": 197.9,
+   "cpi_inflation": 0.71,
+   "wpi": 156.4,
+   "wpi_inflation": 0.0,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.5
+  },
+  {
+   "month": "2025-12",
+   "cpi": 198.9,
+   "cpi_inflation": 1.79,
+   "wpi": 157.4,
+   "wpi_inflation": 1.09,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.25
+  },
+  {
+   "month": "2026-01",
+   "cpi": 198.3,
+   "cpi_inflation": 2.53,
+   "wpi": 157.6,
+   "wpi_inflation": 1.68,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.25
+  },
+  {
+   "month": "2026-02",
+   "cpi": 198.5,
+   "cpi_inflation": 3.12,
+   "wpi": 158.4,
+   "wpi_inflation": 2.26,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.25
+  },
+  {
+   "month": "2026-03",
+   "cpi": 199.1,
+   "cpi_inflation": 3.7,
+   "wpi": 160.8,
+   "wpi_inflation": 3.88,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.25
+  },
+  {
+   "month": "2026-04",
+   "cpi": 199.6,
+   "cpi_inflation": 3.63,
+   "wpi": 167.0,
+   "wpi_inflation": 8.3,
+   "iip": null,
+   "iip_growth": null,
+   "repo": 5.25,
+   "wpi_fuel_inflation": 24.71
+  }
+ ]
+}
